@@ -25,8 +25,11 @@ class Cockpit:
     def __init__(self,state=None):
         self.state=Path(state or os.environ.get("EVENTLAB_STATE",Path.home()/".ztrader-eventlab")).expanduser().resolve()
         self.jobs=None;self.last=None;self.catalog_entries=[]
+        self.snapshot=self.state==Path(__file__).resolve().parent/"snapshots/v23"
+        self.catalog_state=Path(os.environ.get("EVENTLAB_STATE",Path.home()/".ztrader-eventlab")).expanduser().resolve() if self.snapshot else self.state
+        v23=available(self.state,REGISTRY["23/DEBIT/DEPTH"])
         options=[(s.title+(" [data missing]" if not available(self.state,s) else ""),s.id) for s in REGISTRY.values()]
-        self.strategy=W.Dropdown(options=options,value="22/DEBIT/ROBUST",description="策略",layout=W.Layout(width="100%"))
+        self.strategy=W.Dropdown(options=options,value="23/DEBIT/DEPTH" if v23 else "22/DEBIT/ROBUST",description="策略",layout=W.Layout(width="100%"))
         self.start=W.DatePicker(description="开始",value=date(2023,1,1));self.end=W.DatePicker(description="结束",value=date(2025,12,31))
         self.tickers=W.SelectMultiple(options=TICKERS,value=TICKERS,description="资产",rows=3)
         self.families=W.SelectMultiple(options=FAMILIES,value=FAMILIES,description="事件",rows=5)
@@ -36,14 +39,14 @@ class Cockpit:
         self.run=W.Button(description="运行历史筛选",button_style="success",icon="play");self.check=W.Button(description="核查证据",icon="check")
         self.save=W.Button(description="保存研究预设",icon="save");self.presets=W.Dropdown(description="已保存",options=[]);self.load=W.Button(description="加载预设")
         self.result=W.HTML();self.detail=W.Output();self.notice=W.HTML();self.frozen=W.HTML();self.status=W.HTML()
-        self.compare_ids=W.SelectMultiple(options=options,value=("22/DEBIT/BASE","22/DEBIT/ROBUST"),rows=7,layout=W.Layout(width="99%"))
+        self.compare_ids=W.SelectMultiple(options=options,value=("23/DEBIT/BASE","23/DEBIT/DEPTH") if v23 else ("22/DEBIT/BASE","22/DEBIT/ROBUST"),rows=7,layout=W.Layout(width="99%"))
         self.compare_btn=W.Button(description="同参数比较",button_style="info");self.compare_out=W.Output()
         self.query=W.Text(description="搜索",placeholder="Calendar, volatility, QSI-...",layout=W.Layout(width="100%"));self.search_btn=W.Button(description="读取最新本地索引")
         self.cat_out=W.Output();self.cat_choice=W.Dropdown(description="源码",options=[],layout=W.Layout(width="100%"));self.preview_btn=W.Button(description="只读源码预览")
         self.code=W.Textarea(layout=W.Layout(width="100%",height="250px"),disabled=True)
-        self.ver=W.Dropdown(description="报告版本",options=[(f"V{v//10}.{v%10}",v) for v in range(12,23)],value=22)
+        self.ver=W.Dropdown(description="报告版本",options=[(f"V{v//10}.{v%10}",v) for v in range(12,24)],value=23 if v23 else 22)
         self.report_btn=W.Button(description="读取报告");self.report_out=W.Textarea(layout=W.Layout(width="100%",height="290px"),disabled=True)
-        self.job=W.Dropdown(description="冻结回测",options=[("V2.0 离线",20),("V2.1 离线",21),("V2.2 重新统计",22)],value=22)
+        self.job=W.Dropdown(description="冻结回测",options=[("V2.0 离线",20),("V2.1 离线",21),("V2.2 重新统计",22),("V2.3 重新统计",23)],value=23 if v23 else 22)
         self.job_btn=W.Button(description="明确启动冻结回测",button_style="warning");self.poll=W.Button(description="刷新运行状态");self.job_out=W.Textarea(disabled=True,layout=W.Layout(width="100%",height="180px"))
         self.question=W.Textarea(description="研究问题",placeholder="例如：这个策略盈利主要来自哪里？证据是否完整？",layout=W.Layout(width="100%",height="85px"))
         self.ask=W.Button(description="本地证据核查",button_style="success")
@@ -59,12 +62,13 @@ class Cockpit:
         for w in (self.start,self.end,self.tickers,self.families,self.fee,self.iv,self.friction):
             w.observe(self._mark_stale,names="value")
         self._preset_list()
+        self.save.disabled=self.snapshot;self.load.disabled=self.snapshot;self.job_btn.disabled=self.snapshot
         self._strategy_changed()
         filters=W.VBox([self.strategy,W.HBox([self.start,self.end],layout=W.Layout(flex_flow="row wrap")),W.HBox([self.tickers,self.families]),self.fee,self.iv,self.friction,self.frozen,W.HBox([self.run,self.check,self.save],layout=W.Layout(flex_flow="row wrap")),W.HBox([self.presets,self.load]),self.notice,self.result,self.detail])
         tabs=W.Tab(children=[filters,W.VBox([self.compare_ids,self.compare_btn,self.compare_out]),W.VBox([self.query,self.search_btn,self.cat_out,self.cat_choice,self.preview_btn,self.code]),W.VBox([self.ver,self.report_btn,self.report_out,self.job,self.job_btn,self.poll,self.job_out]),W.VBox([self.question,self.ask,self.url,W.HBox([self.probe,self.ask_ai]),self.model,self.answer])])
         for i,name in enumerate(("策略交易台","对比研究","每日策略库","证据与回测","Copilot")):tabs.set_title(i,name)
         self.panel=W.VBox([W.HTML(value=CSS+'<div class="zel-card"><div class="zel-title">Z EVENT LAB · RESEARCH TERMINAL</div><div class="zel-sub">Local research workspace — Z-QCC frozen · historic data only</div></div>'),self.status,tabs])
-        self.status.value=f"<small>状态目录：{esc(self.state)} ｜ {len(REGISTRY)} 个注册模式 ｜ 不自动联网、不执行订单</small>"
+        self.status.value=f"<small>{"只读历史快照" if self.snapshot else "状态目录"}：{esc(self.state)} ｜ {len(REGISTRY)} 个注册模式 ｜ 不自动联网、不执行订单</small>"
     def _guard(self,fn):
         def call(_):
             try:fn()
@@ -104,11 +108,11 @@ class Cockpit:
         rows=compare(self.state,self.compare_ids.value,self.params())
         with self.compare_out:self.compare_out.clear_output();display(HTML(table(pd.DataFrame(rows))))
     def on_search(self):
-        r=catalog_search(self.state,self.query.value);self.catalog_entries=r["entries"];self.cat_choice.options=[(str(z.get("catalog_id"))+" "+str(z.get("name") or z.get("title") or ""),i) for i,z in enumerate(self.catalog_entries)]
+        r=catalog_search(self.catalog_state,self.query.value);self.catalog_entries=r["entries"];self.cat_choice.options=[(str(z.get("catalog_id"))+" "+str(z.get("name") or z.get("title") or ""),i) for i,z in enumerate(self.catalog_entries)]
         with self.cat_out:
             self.cat_out.clear_output();display(HTML(f"<p>{esc(r['status'])} / {esc(r.get('asof_jst'))} — indexed {esc(r.get('count'))}</p>"+table(pd.DataFrame(self.catalog_entries))))
     def on_preview(self):
-        x=catalog_source(self.state,self.catalog_entries[self.cat_choice.value]);self.code.value=x["reference"]+"\n\n"+x["content"]
+        x=catalog_source(self.catalog_state,self.catalog_entries[self.cat_choice.value]);self.code.value=x["reference"]+"\n\n"+x["content"]
     def on_report(self):
         self.report_out.value=json.dumps(report_snapshot(self.state,self.ver.value),ensure_ascii=False,indent=2)[:160000]
     def on_job(self):
@@ -118,14 +122,14 @@ class Cockpit:
         if not self.jobs:raise ValueError("尚未启动任务")
         p,l=self.jobs;self.job_out.value=f"PID {p.pid}; exit={p.poll()}\n"+l.read_text(errors="replace")[-16000:]
     def on_ask(self):
-        self.answer.value=explain(evidence(self.state,self.strategy.value,self.params(),self.question.value))
+        b=evidence(self.state,self.strategy.value,self.params(),self.question.value);b["related_catalog"]=catalog_search(self.catalog_state,self.question.value,limit=6);self.answer.value=explain(b)
     def on_probe(self):
         self._invalidate_probe();m=models(self.url.value)
         if not m:raise ValueError("本地接口无可用模型")
         self.model.options=m;self.probed_url=self.url.value;self.ask_ai.disabled=False;self.answer.value="已核查本地模型列表。请选择自有模型；本面板无法证明服务端不会代理外部付费模型。"
     def on_ai(self):
         if self.probed_url!=self.url.value:raise ValueError("先核查模型")
-        b=evidence(self.state,self.strategy.value,self.params(),self.question.value)
+        b=evidence(self.state,self.strategy.value,self.params(),self.question.value);b["related_catalog"]=catalog_search(self.catalog_state,self.question.value,limit=6)
         self.answer.value=explain(b)+"\n\n【本地模型回答，需核查】\n"+ask_local(self.url.value,self.model.value,b)
 
 def show_cockpit(state=None):
