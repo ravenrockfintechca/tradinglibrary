@@ -1,0 +1,165 @@
+{
+  "version": "Research Terminal 1.0",
+  "registered_modes": 32,
+  "unit_tests": "----------------------------------------------------------------------\nRan 110 tests in 0.713s\n\nOK\n",
+  "actual_tests": "NOTEBOOK_SCHEMA_CELL_AND_WIDGET_MIME_PASS\nREAL_WIDGET_CALLBACKS_RUN_COMPARE_CHECK_COPILOT_PARAMETER_CHANGE_ABSTENTION_PASS\nREAL_REGISTERED_MODES_PASS 32\nISOLATED_FROZEN_JOB_PASS 0\n",
+  "default_strategy": {
+    "strategy": {
+      "id": "22/DEBIT/ROBUST",
+      "title": "V2.2 · FOMC/ECB Debit · ROBUST",
+      "version": 22,
+      "mode": "ROBUST",
+      "structure": "DEBIT",
+      "gate": false,
+      "legacy": false
+    },
+    "params": {
+      "start": "2023-01-01",
+      "end": "2025-12-31",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "IWM"
+      ],
+      "families": [
+        "CPI",
+        "NFP",
+        "FOMC",
+        "ECB",
+        "BOJ"
+      ],
+      "extra_cost_per_leg_side": 0.0,
+      "min_iv_premium_pp": 0.0,
+      "max_signal_friction_pct": 100.0
+    },
+    "metrics": {
+      "n": 43,
+      "event_dates": 16,
+      "unresolved": 0,
+      "net_pnl": 2140.2,
+      "cum_debit": 9189.899999999998,
+      "return_on_debit": 0.2328861032220155,
+      "win_rate": 0.6511627906976745,
+      "mean_unit_return": 0.23184146428525418,
+      "payoff_ratio": 1.3705560654511033,
+      "es10": -0.747160508070019,
+      "loss_of_debit_stress_pnl": 2140.2,
+      "before_parameter_filters": 43
+    },
+    "sources": [
+      {
+        "path": "backtest_v22/selections.csv",
+        "sha256": "85c54f9a198069c26ad9a7c8f0a283d474eef8cfab9c3a9ea0ba4b0db159a6c8"
+      }
+    ],
+    "qualification": "RESEARCH_ONLY",
+    "note": "Stored historical selections; filters and extra fees are exploratory, not model retraining, independent holdout or portfolio returns. Legacy settled-only tables omit unresolved entries."
+  },
+  "fee_stress": {
+    "strategy": {
+      "id": "22/DEBIT/ROBUST",
+      "title": "V2.2 · FOMC/ECB Debit · ROBUST",
+      "version": 22,
+      "mode": "ROBUST",
+      "structure": "DEBIT",
+      "gate": false,
+      "legacy": false
+    },
+    "params": {
+      "start": "2023-01-01",
+      "end": "2025-12-31",
+      "tickers": [
+        "SPY",
+        "QQQ",
+        "IWM"
+      ],
+      "families": [
+        "CPI",
+        "NFP",
+        "FOMC",
+        "ECB",
+        "BOJ"
+      ],
+      "extra_cost_per_leg_side": 1,
+      "min_iv_premium_pp": 0.0,
+      "max_signal_friction_pct": 100.0
+    },
+    "metrics": {
+      "n": 43,
+      "event_dates": 16,
+      "unresolved": 0,
+      "net_pnl": 1968.2,
+      "cum_debit": 9189.899999999998,
+      "return_on_debit": 0.21416990391625595,
+      "win_rate": 0.6511627906976745,
+      "mean_unit_return": 0.20625963077362716,
+      "payoff_ratio": 1.2349853399152635,
+      "es10": -0.7754137601222613,
+      "loss_of_debit_stress_pnl": 1968.2,
+      "before_parameter_filters": 43
+    },
+    "sources": [
+      {
+        "path": "backtest_v22/selections.csv",
+        "sha256": "85c54f9a198069c26ad9a7c8f0a283d474eef8cfab9c3a9ea0ba4b0db159a6c8"
+      }
+    ],
+    "qualification": "RESEARCH_ONLY",
+    "note": "Stored historical selections; filters and extra fees are exploratory, not model retraining, independent holdout or portfolio returns. Legacy settled-only tables omit unresolved entries."
+  },
+  "verification": {
+    "strategy": "22/DEBIT/ROBUST",
+    "evidence": "V22_EVIDENCE.json",
+    "evidence_sha256": "d3e6459fbf78c99d2f056fda166e03f966aa06e2afe992bcd32dba2f72310891",
+    "files": [
+      {
+        "path": "backtest_v22/selections.csv",
+        "actual": "85c54f9a198069c26ad9a7c8f0a283d474eef8cfab9c3a9ea0ba4b0db159a6c8",
+        "expected": "85c54f9a198069c26ad9a7c8f0a283d474eef8cfab9c3a9ea0ba4b0db159a6c8",
+        "status": "MATCH"
+      },
+      {
+        "path": "backtest_v22/report.json",
+        "actual": "1aca43702862197e93871f60a4718e7c790dbcc643b91a83be4eff5882cee1be",
+        "expected": "1aca43702862197e93871f60a4718e7c790dbcc643b91a83be4eff5882cee1be",
+        "status": "MATCH"
+      }
+    ],
+    "status": "CHECKED",
+    "qualification": "RESEARCH_ONLY"
+  },
+  "github_qsi": {
+    "day": "2026-12-30",
+    "qsi_count": 280,
+    "legacy_count": 5,
+    "test_search_calendar": [
+      "QSI-084",
+      "QSI-094",
+      "QSI-275"
+    ],
+    "note": "remote catalog fetched through connector; reduced QSI metadata searched in isolated scratch, local Mac mirror not accessed"
+  },
+  "self_owned_model": {
+    "status": "UNVERIFIED_LIVE_ENDPOINT",
+    "adapter_mock_test": "PASS",
+    "network_policy": "explicit literal loopback only, no redirect, no paid fallback",
+    "repositories_checked": [
+      "tradinglibrary",
+      "ravenrock-stack",
+      "ravengpt",
+      "ravengpt2",
+      "ztrader-agent-recovery"
+    ]
+  },
+  "notebook_kernel_e2e": "BLOCKED by TCP and IPC socket sandbox; direct cell, widget MIME and callbacks passed; Mac render pending",
+  "state_changes": "isolated temp runner only; no production scheduler, Z-QCC, main, live orders, data onboarding",
+  "code_sha256": {
+    "cockpit_core.py": "659aa0f928fe37d781cbe615a6891f91584c02e0a4b8205569c16b9c9e06b2d3",
+    "cockpit_copilot.py": "378a3acdaea0b99fc16dd40cd29a7ba7cfafbc35f84873de0ea65e2ffd9c5a6e",
+    "cockpit_ui.py": "0651550576257e7a55dd150d663d5aa85afe98391fde91e51fc103226aab914b",
+    "requirements-cockpit.txt": "289cec7def1a1c20cba4ac775bd58b8a8532b10eb13dc08a804394b9dcf32335",
+    "notebooks/17_research_terminal.ipynb": "a99e7411b0222e0a9201d2f7663b2b481ba5fab65bf9d81910ed79aeffdbed65",
+    "tests/test_cockpit.py": "d38a3df1f2abbd753b4869954e5f75f95dda0a015e7a679567bd8786ecccccaa",
+    "COCKPIT_RUNBOOK.md": "a20d82086a9e60e318ca870a2d4434ab1052a1b27e650df975f20771bd399150"
+  }
+}
