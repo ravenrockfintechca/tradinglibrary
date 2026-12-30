@@ -1,0 +1,832 @@
+{
+  "version": "1.3",
+  "utc": "2026-12-30T02:29:16.498905+00:00",
+  "live_orders": false,
+  "archive_rows": 24681665,
+  "archive_commit": "4b8be62fb9bfa8463f49d82639ba39bb22c95478",
+  "window": {
+    "start": "2011-01-01",
+    "holdout": "2020-01-01",
+    "end": "2025-12-31"
+  },
+  "event_calendar": {
+    "FOMC": {
+      "source": "SF Fed scheduled flag",
+      "dates": 119,
+      "first": "2011-01-26",
+      "last": "2025-12-10"
+    },
+    "CPI": {
+      "source": "https://www.bls.gov/bls/news-release/cpi.htm",
+      "dates": 179,
+      "first": "2011-01-14",
+      "last": "2025-12-18"
+    },
+    "NFP": {
+      "source": "https://www.bls.gov/bls/news-release/empsit.htm",
+      "dates": 179,
+      "first": "2011-01-07",
+      "last": "2025-12-16"
+    },
+    "ECB": {
+      "source": "https://www.ecb.europa.eu/pub/pdf/annex/Dataset_EA-MPD.xlsx",
+      "dates": 135,
+      "first": "2011-01-13",
+      "last": "2025-10-30"
+    },
+    "BOJ": {
+      "source": "BOJ official statement dates; historical schedule publication not verified",
+      "dates": 152,
+      "first": "2011-01-25",
+      "last": "2025-12-19"
+    }
+  },
+  "calendar_rows": 764,
+  "options": {
+    "status": "REPLAY_RESEARCH",
+    "feature_count": 18,
+    "audit": {
+      "NO_VALID_BRACKETING_SURFACE": 643,
+      "MULTI_EVENT_COLLISION": 45,
+      "MISSING_PRE_EVENT_CHAIN": 1,
+      "COMPLETED_BASELINE": 13,
+      "NO_FEASIBLE_BOUNDED_RND_QUANTILES": 1,
+      "UNRESOLVED_EXIT": 1,
+      "COMPLETED_SELECTED": 3,
+      "INVALID_ENTRY": 1
+    },
+    "surface_example": {
+      "signal": "2025-05-09",
+      "event": "2025-05-13",
+      "expiry": "2025-05-14",
+      "grid_nodes": 9,
+      "cdf_intervals": 60,
+      "interior_mass": 0.9689091985621525,
+      "left_unresolved": 0.021084854464744285,
+      "right_unresolved": 0.010005946973103197,
+      "fit_mae": 0.00028688524590164916,
+      "selection": "latest eligible signal; not P&L based"
+    },
+    "baseline": {
+      "development": {
+        "trades": 1,
+        "mean_net_return": 0.07968608511922722,
+        "win_rate": 1.0,
+        "worst_trade": 0.07968608511922722,
+        "pnl_usd_one_straddle_sum": 26.399999999999977,
+        "debit_usd_sum": 331.3,
+        "median_net_return": 0.07968608511922722
+      },
+      "holdout": {
+        "trades": 15,
+        "mean_net_return": 0.09379617344046479,
+        "win_rate": 0.4,
+        "worst_trade": -0.924434638720353,
+        "pnl_usd_one_straddle_sum": 1426.9999999999995,
+        "debit_usd_sum": 6041.5,
+        "median_net_return": -0.26626924987580736
+      }
+    },
+    "selected": {
+      "development": {
+        "trades": 0,
+        "mean_net_return": null,
+        "win_rate": null,
+        "worst_trade": null,
+        "pnl_usd_one_straddle_sum": null,
+        "debit_usd_sum": null,
+        "median_net_return": null
+      },
+      "holdout": {
+        "trades": 3,
+        "mean_net_return": -0.47991903466875124,
+        "win_rate": 0.3333333333333333,
+        "worst_trade": -0.924434638720353,
+        "pnl_usd_one_straddle_sum": -210.80000000000007,
+        "debit_usd_sum": 1503.9,
+        "median_net_return": -0.750347898691901
+      }
+    },
+    "baseline_by_event": {
+      "BOJ": {
+        "development": {
+          "trades": 1,
+          "mean_net_return": 0.07968608511922722,
+          "win_rate": 1.0,
+          "worst_trade": 0.07968608511922722,
+          "pnl_usd_one_straddle_sum": 26.399999999999977,
+          "debit_usd_sum": 331.3,
+          "median_net_return": 0.07968608511922722
+        },
+        "holdout": {
+          "trades": 3,
+          "mean_net_return": 0.022795786861261436,
+          "win_rate": 0.6666666666666666,
+          "worst_trade": -0.26626924987580736,
+          "pnl_usd_one_straddle_sum": 23.199999999999903,
+          "debit_usd_sum": 657.9000000000001,
+          "median_net_return": 0.15937038858829292
+        }
+      },
+      "CPI": {
+        "development": {
+          "trades": 0,
+          "mean_net_return": null,
+          "win_rate": null,
+          "worst_trade": null,
+          "pnl_usd_one_straddle_sum": null,
+          "debit_usd_sum": null,
+          "median_net_return": null
+        },
+        "holdout": {
+          "trades": 5,
+          "mean_net_return": -0.37665527155002676,
+          "win_rate": 0.2,
+          "worst_trade": -0.8107373428474346,
+          "pnl_usd_one_straddle_sum": -483.0000000000001,
+          "debit_usd_sum": 2424.5,
+          "median_net_return": -0.49699398797595196
+        }
+      },
+      "ECB": {
+        "development": {
+          "trades": 0,
+          "mean_net_return": null,
+          "win_rate": null,
+          "worst_trade": null,
+          "pnl_usd_one_straddle_sum": null,
+          "debit_usd_sum": null,
+          "median_net_return": null
+        },
+        "holdout": {
+          "trades": 5,
+          "mean_net_return": 0.6445959619789892,
+          "win_rate": 0.4,
+          "worst_trade": -0.7163480296527507,
+          "pnl_usd_one_straddle_sum": 1850.9999999999995,
+          "debit_usd_sum": 2557.5,
+          "median_net_return": -0.4220465006491208
+        }
+      },
+      "FOMC": {
+        "development": {
+          "trades": 0,
+          "mean_net_return": null,
+          "win_rate": null,
+          "worst_trade": null,
+          "pnl_usd_one_straddle_sum": null,
+          "debit_usd_sum": null,
+          "median_net_return": null
+        },
+        "holdout": {
+          "trades": 2,
+          "mean_net_return": -0.0005741055608121104,
+          "win_rate": 0.5,
+          "worst_trade": -0.924434638720353,
+          "pnl_usd_one_straddle_sum": 35.799999999999955,
+          "debit_usd_sum": 401.6,
+          "median_net_return": -0.0005741055608121104
+        }
+      }
+    },
+    "selected_by_event": {
+      "CPI": {
+        "development": {
+          "trades": 0,
+          "mean_net_return": null,
+          "win_rate": null,
+          "worst_trade": null,
+          "pnl_usd_one_straddle_sum": null,
+          "debit_usd_sum": null,
+          "median_net_return": null
+        },
+        "holdout": {
+          "trades": 2,
+          "mean_net_return": -0.25766123264295043,
+          "win_rate": 0.5,
+          "worst_trade": -0.750347898691901,
+          "pnl_usd_one_straddle_sum": -43.200000000000045,
+          "debit_usd_sum": 1322.6000000000001,
+          "median_net_return": -0.25766123264295043
+        }
+      },
+      "FOMC": {
+        "development": {
+          "trades": 0,
+          "mean_net_return": null,
+          "win_rate": null,
+          "worst_trade": null,
+          "pnl_usd_one_straddle_sum": null,
+          "debit_usd_sum": null,
+          "median_net_return": null
+        },
+        "holdout": {
+          "trades": 1,
+          "mean_net_return": -0.924434638720353,
+          "win_rate": 0.0,
+          "worst_trade": -0.924434638720353,
+          "pnl_usd_one_straddle_sum": -167.60000000000002,
+          "debit_usd_sum": 181.3,
+          "median_net_return": -0.924434638720353
+        }
+      }
+    }
+  },
+  "macro_close_proxy": {
+    "metrics": {
+      "development": {
+        "trades": 22,
+        "mean_net_return": -0.0006938664693461757,
+        "win_rate": 0.45454545454545453,
+        "worst_trade": -0.027422933111757475
+      },
+      "holdout": {
+        "trades": 39,
+        "mean_net_return": -0.0025874528503849917,
+        "win_rate": 0.5128205128205128,
+        "worst_trade": -0.11042373384821358
+      }
+    },
+    "by_event": {
+      "BOJ": {
+        "development": {
+          "trades": 4,
+          "mean_net_return": 0.0007840456438354959,
+          "win_rate": 0.75,
+          "worst_trade": -0.027422933111757475
+        },
+        "holdout": {
+          "trades": 1,
+          "mean_net_return": -0.05163291139240567,
+          "win_rate": 0.0,
+          "worst_trade": -0.05163291139240567
+        }
+      },
+      "CPI": {
+        "development": {
+          "trades": 5,
+          "mean_net_return": -0.003654973576898168,
+          "win_rate": 0.0,
+          "worst_trade": -0.006616959594130999
+        },
+        "holdout": {
+          "trades": 11,
+          "mean_net_return": 0.007605738564588501,
+          "win_rate": 0.5454545454545454,
+          "worst_trade": -0.026696949361071032
+        }
+      },
+      "ECB": {
+        "development": {
+          "trades": 2,
+          "mean_net_return": 0.009020736483706271,
+          "win_rate": 1.0,
+          "worst_trade": 0.004540270606413156
+        },
+        "holdout": {
+          "trades": 4,
+          "mean_net_return": -0.040770213937039834,
+          "win_rate": 0.0,
+          "worst_trade": -0.11042373384821358
+        }
+      },
+      "FOMC": {
+        "development": {
+          "trades": 1,
+          "mean_net_return": -0.021368976817572993,
+          "win_rate": 0.0,
+          "worst_trade": -0.021368976817572993
+        },
+        "holdout": {
+          "trades": 12,
+          "mean_net_return": -2.820090807725828e-05,
+          "win_rate": 0.5833333333333334,
+          "worst_trade": -0.021019595900750754
+        }
+      },
+      "NFP": {
+        "development": {
+          "trades": 10,
+          "mean_net_return": 0.0003201126833693446,
+          "win_rate": 0.5,
+          "worst_trade": -0.01722192359378083
+        },
+        "holdout": {
+          "trades": 11,
+          "mean_net_return": 0.002770762969273083,
+          "win_rate": 0.6363636363636364,
+          "worst_trade": -0.01666279392521519
+        }
+      }
+    },
+    "ecb_ois_equity_residual": {
+      "development": {
+        "trades": 16,
+        "mean_net_return": -0.008103124623695848,
+        "win_rate": 0.3125,
+        "worst_trade": -0.06612325116588924
+      },
+      "holdout": {
+        "trades": 6,
+        "mean_net_return": -0.030547010185434154,
+        "win_rate": 0.0,
+        "worst_trade": -0.11042373384821358
+      }
+    }
+  },
+  "fundamental_pool": {
+    "metrics": {
+      "development": {
+        "trades": 15,
+        "mean_net_return": -0.013971590876213625,
+        "win_rate": 0.4666666666666667,
+        "worst_trade": -0.08216428354122296
+      },
+      "holdout": {
+        "trades": 31,
+        "mean_net_return": -0.00034355657505802384,
+        "win_rate": 0.5483870967741935,
+        "worst_trade": -0.08361044613710567
+      }
+    },
+    "symbols": {
+      "AAPL": {
+        "status": "REPLAYED",
+        "price_rows": 11603,
+        "first": "1980-12-12",
+        "last": "2026-12-28",
+        "metrics": {
+          "development": {
+            "trades": 1,
+            "mean_net_return": -0.025989099353253886,
+            "win_rate": 0.0,
+            "worst_trade": -0.025989099353253886
+          },
+          "holdout": {
+            "trades": 5,
+            "mean_net_return": 0.019052904606809418,
+            "win_rate": 0.8,
+            "worst_trade": -0.011508595770576611
+          }
+        },
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "eligible_revisions": 32,
+        "quarterly_revisions": 25
+      },
+      "MSFT": {
+        "status": "REPLAYED",
+        "price_rows": 10277,
+        "first": "1986-03-13",
+        "last": "2026-12-28",
+        "metrics": {
+          "development": {
+            "trades": 0,
+            "mean_net_return": null,
+            "win_rate": null,
+            "worst_trade": null
+          },
+          "holdout": {
+            "trades": 3,
+            "mean_net_return": -0.004696207375570194,
+            "win_rate": 0.6666666666666666,
+            "worst_trade": -0.056511564211807586
+          }
+        },
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "eligible_revisions": 35,
+        "quarterly_revisions": 27
+      },
+      "NVDA": {
+        "status": "REPLAYED",
+        "price_rows": 7026,
+        "first": "1999-01-22",
+        "last": "2026-12-28",
+        "metrics": {
+          "development": {
+            "trades": 0,
+            "mean_net_return": null,
+            "win_rate": null,
+            "worst_trade": null
+          },
+          "holdout": {
+            "trades": 1,
+            "mean_net_return": -0.08361044613710567,
+            "win_rate": 0.0,
+            "worst_trade": -0.08361044613710567
+          }
+        },
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "eligible_revisions": 4,
+        "quarterly_revisions": 1
+      },
+      "META": {
+        "status": "REPLAYED",
+        "price_rows": 3673,
+        "first": "2012-05-18",
+        "last": "2026-12-28",
+        "metrics": {
+          "development": {
+            "trades": 0,
+            "mean_net_return": null,
+            "win_rate": null,
+            "worst_trade": null
+          },
+          "holdout": {
+            "trades": 7,
+            "mean_net_return": 0.00909172845616757,
+            "win_rate": 0.5714285714285714,
+            "worst_trade": -0.04731768465036257
+          }
+        },
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "eligible_revisions": 33,
+        "quarterly_revisions": 26
+      },
+      "GOOG": {
+        "status": "REPLAYED",
+        "price_rows": 5625,
+        "first": "2004-08-19",
+        "last": "2026-12-28",
+        "metrics": {
+          "development": {
+            "trades": 0,
+            "mean_net_return": null,
+            "win_rate": null,
+            "worst_trade": null
+          },
+          "holdout": {
+            "trades": 3,
+            "mean_net_return": 0.020398585190795848,
+            "win_rate": 0.6666666666666666,
+            "worst_trade": -0.02197629512568533
+          }
+        },
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "eligible_revisions": 25,
+        "quarterly_revisions": 21
+      },
+      "ORCL": {
+        "status": "REPLAYED",
+        "price_rows": 10278,
+        "first": "1986-03-12",
+        "last": "2026-12-28",
+        "metrics": {
+          "development": {
+            "trades": 0,
+            "mean_net_return": null,
+            "win_rate": null,
+            "worst_trade": null
+          },
+          "holdout": {
+            "trades": 2,
+            "mean_net_return": -0.05748466830169907,
+            "win_rate": 0.0,
+            "worst_trade": -0.07645923460898507
+          }
+        },
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "eligible_revisions": 32,
+        "quarterly_revisions": 25
+      },
+      "CRM": {
+        "status": "REPLAYED",
+        "price_rows": 5665,
+        "first": "2004-06-23",
+        "last": "2026-12-28",
+        "metrics": {
+          "development": {
+            "trades": 1,
+            "mean_net_return": 0.0003385159903932528,
+            "win_rate": 1.0,
+            "worst_trade": 0.0003385159903932528
+          },
+          "holdout": {
+            "trades": 0,
+            "mean_net_return": null,
+            "win_rate": null,
+            "worst_trade": null
+          }
+        },
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "eligible_revisions": 35,
+        "quarterly_revisions": 28
+      },
+      "ADBE": {
+        "status": "REPLAYED",
+        "price_rows": 10171,
+        "first": "1986-08-13",
+        "last": "2026-12-28",
+        "metrics": {
+          "development": {
+            "trades": 7,
+            "mean_net_return": -0.001418478680762867,
+            "win_rate": 0.7142857142857143,
+            "worst_trade": -0.08216428354122296
+          },
+          "holdout": {
+            "trades": 2,
+            "mean_net_return": 0.05134815326581166,
+            "win_rate": 1.0,
+            "worst_trade": 0.04082699548971758
+          }
+        },
+        "revenue_tag": "Revenues",
+        "eligible_revisions": 79,
+        "quarterly_revisions": 63
+      },
+      "ACN": {
+        "status": "REPLAYED",
+        "price_rows": 6398,
+        "first": "2001-07-19",
+        "last": "2026-12-28",
+        "metrics": {
+          "development": {
+            "trades": 1,
+            "mean_net_return": -0.005687768899815591,
+            "win_rate": 0.0,
+            "worst_trade": -0.005687768899815591
+          },
+          "holdout": {
+            "trades": 3,
+            "mean_net_return": -0.011337653804693279,
+            "win_rate": 0.3333333333333333,
+            "worst_trade": -0.039885198023855706
+          }
+        },
+        "revenue_tag": "Revenues",
+        "eligible_revisions": 84,
+        "quarterly_revisions": 68
+      },
+      "NFLX": {
+        "status": "REPLAYED",
+        "price_rows": 6189,
+        "first": "2002-05-23",
+        "last": "2026-12-28",
+        "metrics": {
+          "development": {
+            "trades": 5,
+            "mean_net_return": -0.03366123202303761,
+            "win_rate": 0.2,
+            "worst_trade": -0.08023575741664479
+          },
+          "holdout": {
+            "trades": 2,
+            "mean_net_return": -0.021479795539545044,
+            "win_rate": 0.5,
+            "worst_trade": -0.04892340977931631
+          }
+        },
+        "revenue_tag": "Revenues",
+        "eligible_revisions": 78,
+        "quarterly_revisions": 62
+      },
+      "TSLA": {
+        "status": "REPLAYED",
+        "price_rows": 4150,
+        "first": "2010-06-29",
+        "last": "2026-12-28",
+        "metrics": {
+          "development": {
+            "trades": 0,
+            "mean_net_return": null,
+            "win_rate": null,
+            "worst_trade": null
+          },
+          "holdout": {
+            "trades": 3,
+            "mean_net_return": -0.014602660265881787,
+            "win_rate": 0.3333333333333333,
+            "worst_trade": -0.07707708310115535
+          }
+        },
+        "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "eligible_revisions": 11,
+        "quarterly_revisions": 9
+      },
+      "AMZN": {
+        "status": "DATA_GATED"
+      }
+    }
+  },
+  "source_manifest": [
+    {
+      "name": "ACN.csv",
+      "sha256": "5e5344c6dfb898c45665ee7b62db0dc435ff1d5683c58c1a8e0c978666e68090",
+      "bytes": 279880
+    },
+    {
+      "name": "ACN.json",
+      "sha256": "aafa8f1a1fa49d7a71cb38a8628c520cb5e55ee31eea833294ddc7e91d2127a9",
+      "bytes": 4551194
+    },
+    {
+      "name": "ADBE.csv",
+      "sha256": "9300ce8fbac054f4635dc59ef5a10e045e4acf6e8ce12b544b85a91c8811cdaf",
+      "bytes": 444769
+    },
+    {
+      "name": "ADBE.json",
+      "sha256": "86a5689aa9aa7b0f9e95be21b48b0305376e014c8dbf3b8bb3b4b131f1b6a0c4",
+      "bytes": 4334956
+    },
+    {
+      "name": "AMZN.json",
+      "sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd",
+      "bytes": 4554378
+    },
+    {
+      "name": "CRM.csv",
+      "sha256": "09f2766d21bb5cc1e2917bcf926b982cc28dc2b999ca074f21511d8154fafed7",
+      "bytes": 253184
+    },
+    {
+      "name": "CRM.json",
+      "sha256": "b3dcfe9190ea38765fe8752e5cf2a9727b1ee31e9586595521f09dde5fcc29e4",
+      "bytes": 4797628
+    },
+    {
+      "name": "ECB.xlsx",
+      "sha256": "f417fb861a305e3cbb871a7571c4899ba6bca003d9e087024d2f3f0744426cef",
+      "bytes": 377116
+    },
+    {
+      "name": "GOOG.csv",
+      "sha256": "f54e3492750947b38ad5a914b2208fac60141cdd5fdb2014427dde69e69d6f51",
+      "bytes": 267095
+    },
+    {
+      "name": "GOOG.json",
+      "sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6",
+      "bytes": 3251685
+    },
+    {
+      "name": "GOOGL.json",
+      "sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6",
+      "bytes": 3251685
+    },
+    {
+      "name": "META.csv",
+      "sha256": "81f30fcbb6c81de10f6ed738223fa2f4dd0f4f624d912b1f96ca7a0caa464796",
+      "bytes": 169177
+    },
+    {
+      "name": "META.json",
+      "sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7",
+      "bytes": 2810958
+    },
+    {
+      "name": "MSFT.csv",
+      "sha256": "8a02bc6087306f8708cc26ac7f7ff90ba9701ecbe25a6be69fd5b944d53763d0",
+      "bytes": 459542
+    },
+    {
+      "name": "MSFT.json",
+      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+      "bytes": 4938072
+    },
+    {
+      "name": "NFLX.csv",
+      "sha256": "5f13b2f8246f9c5ccc21aa4caa477687af3e8d5a1f533a47f91da17e1a3f4d2d",
+      "bytes": 280977
+    },
+    {
+      "name": "NFLX.json",
+      "sha256": "fd31bc147b36495f6912e063188aea71434077236f4e995268620b47fda99e61",
+      "bytes": 3648572
+    },
+    {
+      "name": "NVDA.csv",
+      "sha256": "9189d2e3f51f3dd4c9ac28f95c6c0607dc4d5813fad64fd1a9c9ed9a7ef6d576",
+      "bytes": 319444
+    },
+    {
+      "name": "NVDA.json",
+      "sha256": "7988499a02062e73c52c5e49154dcd9c69f82a1d0809af3b5432f087e701de66",
+      "bytes": 4146627
+    },
+    {
+      "name": "ORCL.csv",
+      "sha256": "cd2d8ab168b0134660c8077e69ec34daee9a7162314d685b1b0ea62d66eb2d4d",
+      "bytes": 448980
+    },
+    {
+      "name": "ORCL.json",
+      "sha256": "715c9a7a161d9f14ee25ac532fc037304b9aa56eb9eb51ec609aa89b6e6fc785",
+      "bytes": 4016780
+    },
+    {
+      "name": "TSLA.csv",
+      "sha256": "fb92b8a2a221940959fab9889e1a96f9038d2a814a9c704f58d8eb60aba32927",
+      "bytes": 195354
+    },
+    {
+      "name": "TSLA.json",
+      "sha256": "c951e0ae2402dd8cf8f39319928adccc4196b997941fe40b0d4d6b8060802db1",
+      "bytes": 3700279
+    },
+    {
+      "name": "boj_2011.html",
+      "sha256": "302a2a56b64f170183bcf5ed6df324f98858a45ea4b7f7149b180e1b0ac1869c",
+      "bytes": 39742
+    },
+    {
+      "name": "boj_2012.html",
+      "sha256": "eb056edcb0d37f583d800594663c5542ff48438977dc2fd02dc876ef8d97ad92",
+      "bytes": 39924
+    },
+    {
+      "name": "boj_2013.html",
+      "sha256": "12c661b5fdcbb59b0ec24aa904726d7a25dc608c7bd99b7ae5a0970671fdced7",
+      "bytes": 39755
+    },
+    {
+      "name": "boj_2014.html",
+      "sha256": "6d2b2bfe762b2898468c378e9f05f1352b1c71d5824c80e6daf2779d280973a2",
+      "bytes": 39292
+    },
+    {
+      "name": "boj_2015.html",
+      "sha256": "4e8bd29fc15867fe6a0f6a8ade5d7de842e0eaad53323cf2f2dd2b228ea1eb83",
+      "bytes": 39329
+    },
+    {
+      "name": "boj_2016.html",
+      "sha256": "0da5a70658b764f0b5d3c7339de635162e98be3ff0ac28cb9dadd54014f577f9",
+      "bytes": 38331
+    },
+    {
+      "name": "boj_2017.html",
+      "sha256": "ebeb187c762f0a322d87722fddcbce5dfd04c93877be382786449ccf0e80a4ae",
+      "bytes": 37734
+    },
+    {
+      "name": "boj_2018.html",
+      "sha256": "babf0dbb0be29a639ae3f8278d5c504c3ffec10c2f2d17527dfab618f183332c",
+      "bytes": 37674
+    },
+    {
+      "name": "boj_2019.html",
+      "sha256": "e6de502c4a548fa18877147ae1b4d6372acca12b245b925159bf1137c7b124ae",
+      "bytes": 37630
+    },
+    {
+      "name": "boj_2020.html",
+      "sha256": "4e05b9209769d947a120b2d3e362378a0b76bce511ffd1906974bccfbb5e0ce2",
+      "bytes": 38106
+    },
+    {
+      "name": "boj_2021.html",
+      "sha256": "3f128bd9bd3852d83a65fc583944324d4d771d84dda5c1029efcb302423f80ed",
+      "bytes": 37654
+    },
+    {
+      "name": "boj_2022.html",
+      "sha256": "a2bdeecaa39cf1b5d9e6ec39341b61247e0cd27bec4ba02c4cb4f008cb418325",
+      "bytes": 37632
+    },
+    {
+      "name": "boj_2023.html",
+      "sha256": "82b670bc0586ea72df80ac172e975a1274c5d7c1adde21cf68a3343d3e152686",
+      "bytes": 37633
+    },
+    {
+      "name": "boj_2024.html",
+      "sha256": "2a5742c0602ee86cc4e2fad1c86a4c22a748503af6793354fd48b5f63ad00eba",
+      "bytes": 38412
+    },
+    {
+      "name": "boj_2025.html",
+      "sha256": "0fcd98b2f17f96fc5754c0fcde00c204910ecba266a37eef1c29abf1b5238ecc",
+      "bytes": 38511
+    },
+    {
+      "name": "cpi.html",
+      "sha256": "80c17c5ee8a521783c96825cb57c5bf15f024f4187e6d0563507163962a5b325",
+      "bytes": 128856
+    },
+    {
+      "name": "nfp.html",
+      "sha256": "9d0d07e9d76121e5f88b97afa72692ad8c123202a533d23d89267300578420ec",
+      "bytes": 132276
+    },
+    {
+      "name": "rates.csv",
+      "sha256": "90b57a5492aed594b2376ea66fda12833a4e559b02066b4dd55be56a40ffc385",
+      "bytes": 187619
+    }
+  ],
+  "limitations": [
+    "SPY American-style quotes, vendor IV and local put-call forward/European convex CDF are proxies; no full density or exact probability; no global surface arbitrage guarantee",
+    "Event calendars are ex-post, not archived announcement availability; BOJ dates may include unscheduled releases; no consensus surprise for CPI/NFP/BOJ",
+    "Returns are research quote replay or daily close proxy; no portfolio metrics, no live qualification",
+    "2020\u20132025 is historical temporal holdout, not prospectively unseen after project design; fixed rules not tuned on results",
+    "Stock pool selected from currently surviving names; accession-based reported revenue changes, not analyst revisions"
+  ],
+  "verification": {
+    "unit_tests_passed": 32,
+    "research_replay_exit": 0,
+    "mac_install": "PENDING",
+    "raw_data_published": false,
+    "zqcc_touched": false
+  }
+}
