@@ -1,0 +1,29 @@
+{
+  "commit": "4b8be62fb9bfa8463f49d82639ba39bb22c95478",
+  "files": {
+    "iwm/options_2016.parquet": {
+      "bytes": 31289602,
+      "git_blob_sha1": "ee64e9a51d11cf3984162324eecbf8d04d06add5"
+    },
+    "iwm/options_2017.parquet": {
+      "bytes": 29281991,
+      "git_blob_sha1": "b7b4d796a1e7885ea039883c732b108306f69bca"
+    },
+    "iwm/options_2018.parquet": {
+      "bytes": 26186310,
+      "git_blob_sha1": "022c372b226e872f28377f6c5705f147490d515d"
+    },
+    "qqq/options_2016.parquet": {
+      "bytes": 17307631,
+      "git_blob_sha1": "b695a8a8d04809fa650f746c825609a855643349"
+    },
+    "qqq/options_2017.parquet": {
+      "bytes": 22352523,
+      "git_blob_sha1": "cddbca28253fc96455e9cc6f756e8c0d8f43385e"
+    },
+    "qqq/options_2018.parquet": {
+      "bytes": 29215815,
+      "git_blob_sha1": "4a130fe579ee141c5836ccaaf093c0cb752ebb19"
+    }
+  }
+}
