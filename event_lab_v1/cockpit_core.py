@@ -24,6 +24,9 @@ class Strategy:
 def registry():
     out=[]
     for s,f in (("CALENDAR","CPI/NFP Calendar"),("DEBIT","FOMC/ECB Debit")):
+        for m in ("BASE_H3","FAMILY_SURFACE","ADAPTIVE_EXIT","STRICT_GATE"):
+            out.append(Strategy(f"25/{s}/{m}",f"V2.5 · {f} · {m}",25,m,s))
+    for s,f in (("CALENDAR","CPI/NFP Calendar"),("DEBIT","FOMC/ECB Debit")):
         for m in ("E1_H3","E2_H3","ENTRY_RANK","STOPPING","RISK_EXIT","CONDITIONAL_GATE"):
             out.append(Strategy(f"24/{s}/{m}",f"V2.4 · {f} · {m}",24,m,s))
     for s,f in (("CALENDAR","CPI/NFP Calendar"),("DEBIT","FOMC/ECB Debit")):
@@ -45,7 +48,7 @@ def registry():
     if len(d)!=len(out):raise ValueError("duplicate strategy id")
     return d
 REGISTRY=registry()
-RUNNERS={20:"backtest_v20.py",21:"backtest_v21.py",22:"qualify_v22.py",23:"qualify_v23.py",24:"qualify_v24.py"}
+RUNNERS={20:"backtest_v20.py",21:"backtest_v21.py",22:"qualify_v22.py",23:"qualify_v23.py",24:"qualify_v24.py",25:"qualify_v25.py"}
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def _within(root,relative):
     root=Path(root).resolve();p=(root/relative).resolve()
@@ -54,11 +57,17 @@ def _within(root,relative):
 def _json(p):
     if p.stat().st_size>30_000_000:raise ValueError("oversized metadata")
     return json.loads(p.read_text())
-def available(state,s):
+def _available(state,s):
     d=Path(state)/f"backtest_v{s.version}"
     return all((d/f"{t}_trades.csv").is_file() for t in TICKERS) if s.legacy else (d/"selections.csv").is_file()
+def data_state(state,s):
+    state=Path(state)
+    if _available(state,s):return state
+    fallback=APP/f"snapshots/v{s.version}"
+    return fallback if _available(fallback,s) else state
+def available(state,s):return _available(data_state(state,s),s)
 def raw_rows(state,strategy_id):
-    s=REGISTRY[strategy_id];root=Path(state);v=f"backtest_v{s.version}"
+    s=REGISTRY[strategy_id];root=data_state(state,s);v=f"backtest_v{s.version}"
     files=[_within(root,f"{v}/{t}_trades.csv") for t in TICKERS] if s.legacy else [_within(root,f"{v}/selections.csv")]
     if not all(p.is_file() for p in files):raise FileNotFoundError("Run or stage required historical reports first. No automatic download.")
     d=pd.concat([pd.read_csv(p) for p in files],ignore_index=True)
@@ -92,7 +101,7 @@ class Params:
         vals=(self.extra_cost_per_leg_side,self.min_iv_premium_pp,self.max_signal_friction_pct)
         if not all(math.isfinite(x) and x>=0 for x in vals) or vals[0]>100 or vals[1]>100 or vals[2]>100:raise ValueError("invalid parameters")
 def evaluate(state,strategy_id,p=Params()):
-    p.validate();s=REGISTRY[strategy_id];d,files=raw_rows(state,strategy_id)
+    p.validate();s=REGISTRY[strategy_id];state=data_state(state,s);d,files=raw_rows(state,strategy_id)
     d=d[d["ticker"].isin(p.tickers)&d["family"].isin(p.families)&d["event"].ge(p.start)&d["exit"].le(p.end)].copy()
     pre=len(d)
     if p.min_iv_premium_pp>0:
@@ -112,9 +121,9 @@ def evaluate(state,strategy_id,p=Params()):
         "mean_unit_return":float(u.mean()) if n else None,"payoff_ratio":float(wins.mean()/-loss.mean()) if len(wins) and len(loss) else None,"es10":float(np.sort(u)[:max(1,math.ceil(.1*n))].mean()) if n else None,
         "loss_of_debit_stress_pnl":float(net-d.loc[d.status.eq("UNRESOLVED_EXIT"),"risk"].sum()-4*p.extra_cost_per_leg_side*(len(d)-n)),"before_parameter_filters":pre}
     source=[{"path":str(x.relative_to(Path(state).resolve())),"sha256":sha(x)} for x in files]
-    return {"strategy":asdict(s),"params":asdict(p),"metrics":metrics,"sources":source,"qualification":"RESEARCH_ONLY","note":"Stored historical selections; filters and extra fees are exploratory, not model retraining, independent holdout or portfolio returns. Legacy settled-only tables omit unresolved entries."},q
+    return {"strategy":asdict(s),"params":asdict(p),"metrics":metrics,"sources":source,"qualification":"RESEARCH_ONLY","data_root":str(Path(state).resolve()),"note":"Stored historical selections; filters and extra fees are exploratory, not model retraining, independent holdout or portfolio returns. Legacy settled-only tables omit unresolved entries."},q
 def verify(state,strategy_id):
-    s=REGISTRY[strategy_id];base=_within(state,f"backtest_v{s.version}");ep=APP/f"V{s.version}_EVIDENCE.json"
+    s=REGISTRY[strategy_id];state=data_state(state,s);base=_within(state,f"backtest_v{s.version}");ep=APP/f"V{s.version}_EVIDENCE.json"
     evidence=_json(ep) if ep.is_file() else {}
     snapshot=(Path(state).resolve()==(APP/f"snapshots/v{s.version}").resolve())
     expected=evidence.get("snapshot_sha256" if snapshot else "output_sha256",{})
@@ -150,7 +159,8 @@ def load_preset(state,name):
     if sid not in REGISTRY:raise ValueError("unregistered strategy")
     p=Params(**x["params"]);p.validate();return sid,p
 def report_snapshot(state,version):
-    if version not in range(12,25):raise ValueError("unknown report")
+    if version not in range(12,26):raise ValueError("unknown report")
+    if not (Path(state)/f"backtest_v{version}/report.json").is_file():state=APP/f"snapshots/v{version}"
     p=_within(state,f"backtest_v{version}/report.json")
     return {"file":str(p.relative_to(Path(state).resolve())),"sha256":sha(p),"report":_json(p)}
 def launch_frozen(state,version):

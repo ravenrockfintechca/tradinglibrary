@@ -6,7 +6,7 @@ from cockpit_copilot import models,ask_local,evidence
 def main():
     p=argparse.ArgumentParser();p.add_argument("--state",type=Path,default=Path.home()/".ztrader-eventlab");p.add_argument("--model-url");p.add_argument("--model");p.add_argument("--confirm-local-model",action="store_true");a=p.parse_args()
     snapshot=APP/"snapshots/v23";sid="23/DEBIT/DEPTH"
-    state=a.state if available(a.state,REGISTRY[sid]) else snapshot
+    state=a.state if (a.state/f"backtest_v{REGISTRY[sid].version}/selections.csv").is_file() else snapshot
     result={"host":platform.system(),"local_data":str(state)==str(a.state),"state":str(state),"catalog_present":(a.state/"catalog.json").is_file(),"model":"NOT_TESTED","browser_render":"USER_CONFIRMATION_REQUIRED"}
     from cockpit_ui import Cockpit
     c=Cockpit(state);c.strategy.value=sid;c.run.click();assert c.last is not None

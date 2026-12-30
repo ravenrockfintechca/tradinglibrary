@@ -1,0 +1,5249 @@
+{
+  "version": "2.5",
+  "qualification": "RESEARCH_ONLY",
+  "promoted": 0,
+  "input_sha256": {
+    "paths.csv": "9005c59df810192865da00393aeb792f34fc22a0c117619a478f516c8c5e220b",
+    "opportunities.csv": "d804394e58d8a7bc21a8883c411e914fb4e7dd48cc61ce20a9f75df52a2becdb",
+    "replay.json": "b3773652835b222642595efc9d24b6f43549ea3ed4e5581dbe348464d516b367"
+  },
+  "folds": {
+    "2019/CALENDAR/CPI": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.36708401198147245,
+            "local_mean": -0.3325068414493552,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.3725566272392349,
+            "local_mean": -0.34202060754990216,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.3903790194844481,
+            "local_mean": -0.22120138648284335,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.3218710523543671,
+            "local_mean": -0.17848843944718537,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 1
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 3
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 1
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 2
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 1
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 2
+        }
+      }
+    },
+    "2019/CALENDAR/NFP": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.6606931045123543,
+            "local_mean": -0.6059144513235705,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.5083616800285571,
+            "local_mean": -0.4688202735132024,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.6293250564669965,
+            "local_mean": -0.5436723085684846,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.46990924645374554,
+            "local_mean": -0.396772050223158,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 0
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 2
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 0
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 3
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 0
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 3
+        }
+      }
+    },
+    "2019/DEBIT/ECB": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 4,
+            "family_dates": 1,
+            "ce": null,
+            "local_ce": -0.012781793562793908,
+            "local_mean": -0.012781793562793908,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 4,
+            "family_dates": 1,
+            "ce": null,
+            "local_ce": -0.33079551055667505,
+            "local_mean": -0.33079551055667505,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 4,
+            "family_dates": 1,
+            "ce": null,
+            "local_ce": -0.8794417934799309,
+            "local_mean": -0.8794417934799309,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 4,
+            "family_dates": 1,
+            "ce": null,
+            "local_ce": -0.7267654719965017,
+            "local_mean": -0.7267654719965017,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 0
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 4,
+          "family_dates": 1
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 1
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 4,
+          "family_dates": 1
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 3,
+          "family_dates": 1
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 4,
+          "family_dates": 1
+        }
+      }
+    },
+    "2019/DEBIT/FOMC": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 4,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.17130649921221064,
+            "local_mean": -0.16427180576385828,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 4,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.27412522153089225,
+            "local_mean": -0.2415812358231849,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 4,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.40668676523294334,
+            "local_mean": -0.330094347235913,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 4,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.3990488586993346,
+            "local_mean": -0.33836476405843907,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 1
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 4,
+          "family_dates": 3
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 1
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 4,
+          "family_dates": 3
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 3,
+          "family_dates": 2
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 4,
+          "family_dates": 3
+        }
+      }
+    },
+    "2020/CALENDAR/CPI": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.36708401198147245,
+            "local_mean": -0.3325068414493552,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.3725566272392349,
+            "local_mean": -0.34202060754990216,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.3903790194844481,
+            "local_mean": -0.22120138648284335,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.3218710523543671,
+            "local_mean": -0.17848843944718537,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 1
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 3
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 1
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 2
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 1
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 2
+        }
+      }
+    },
+    "2020/CALENDAR/NFP": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.6606931045123543,
+            "local_mean": -0.6059144513235705,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.5083616800285571,
+            "local_mean": -0.4688202735132024,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.6293250564669965,
+            "local_mean": -0.5436723085684846,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 6,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.46990924645374554,
+            "local_mean": -0.396772050223158,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 0
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 2
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 0
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 3
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 0
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 3
+        }
+      }
+    },
+    "2020/DEBIT/ECB": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 11,
+            "family_dates": 2,
+            "ce": null,
+            "local_ce": -0.2211713742838758,
+            "local_mean": -0.2031582031619964,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 11,
+            "family_dates": 2,
+            "ce": null,
+            "local_ce": -0.3906741049391761,
+            "local_mean": -0.3889822131415004,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 11,
+            "family_dates": 2,
+            "ce": null,
+            "local_ce": -0.7719054608521941,
+            "local_mean": -0.7654188865383817,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 11,
+            "family_dates": 2,
+            "ce": null,
+            "local_ce": -0.6492989650931255,
+            "local_mean": -0.6460445645494294,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 3,
+          "family_dates": 0
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 2
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 1
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 10,
+          "family_dates": 2
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 7,
+          "family_dates": 1
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 8,
+          "family_dates": 2
+        }
+      }
+    },
+    "2020/DEBIT/FOMC": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 11,
+            "family_dates": 9,
+            "ce": null,
+            "local_ce": -0.19407142505566766,
+            "local_mean": -0.12058893028819237,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.47368421052631576
+          },
+          "E1_H3": {
+            "pool_dates": 11,
+            "family_dates": 9,
+            "ce": null,
+            "local_ce": -0.16757416310427642,
+            "local_mean": -0.032733021136471536,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.47368421052631576
+          },
+          "E1_H5": {
+            "pool_dates": 11,
+            "family_dates": 9,
+            "ce": null,
+            "local_ce": -0.23747619231667727,
+            "local_mean": -0.05315065808113281,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.47368421052631576
+          },
+          "E2_H3": {
+            "pool_dates": 11,
+            "family_dates": 9,
+            "ce": null,
+            "local_ce": -0.18783331073095777,
+            "local_mean": 0.13619601657221814,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.47368421052631576
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 3,
+          "family_dates": 3
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 9
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 4
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 10,
+          "family_dates": 8
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 7,
+          "family_dates": 6
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 8,
+          "family_dates": 6
+        }
+      }
+    },
+    "2021/CALENDAR/CPI": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 10,
+            "family_dates": 6,
+            "ce": null,
+            "local_ce": -0.43591292933185377,
+            "local_mean": -0.37284204884707145,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 10,
+            "family_dates": 6,
+            "ce": null,
+            "local_ce": -0.31700973154058154,
+            "local_mean": -0.2824953162206872,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 10,
+            "family_dates": 6,
+            "ce": null,
+            "local_ce": -0.4354192803866517,
+            "local_mean": -0.2818009268235349,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 10,
+            "family_dates": 6,
+            "ce": null,
+            "local_ce": -0.354337237040633,
+            "local_mean": -0.19873916461766913,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 1
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 9,
+          "family_dates": 6
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 1
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 9,
+          "family_dates": 5
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 1
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 8,
+          "family_dates": 4
+        }
+      }
+    },
+    "2021/CALENDAR/NFP": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 10,
+            "family_dates": 4,
+            "ce": null,
+            "local_ce": -0.6825700398141248,
+            "local_mean": -0.6408028249868126,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 10,
+            "family_dates": 4,
+            "ce": null,
+            "local_ce": -1.419722971978316,
+            "local_mean": -0.9634207828084083,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 10,
+            "family_dates": 4,
+            "ce": null,
+            "local_ce": -1.1213380101927524,
+            "local_mean": -0.8812881093469738,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 10,
+            "family_dates": 4,
+            "ce": null,
+            "local_ce": -0.8800886030536492,
+            "local_mean": -0.6920610157184752,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 1
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 9,
+          "family_dates": 3
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 0
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 9,
+          "family_dates": 4
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 1,
+          "family_dates": 0
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 8,
+          "family_dates": 4
+        }
+      }
+    },
+    "2021/DEBIT/ECB": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 12,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.22886379525890543,
+            "local_mean": -0.21679658917933295,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 12,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.7387620105970254,
+            "local_mean": -0.659718479956454,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 12,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.43420126016328164,
+            "local_mean": -0.11273077933563173,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 12,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.9877248960310092,
+            "local_mean": -0.9111906428258708,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 3,
+          "family_dates": 0
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 12,
+          "family_dates": 3
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 1
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 3
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 7,
+          "family_dates": 1
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 9,
+          "family_dates": 3
+        }
+      }
+    },
+    "2021/DEBIT/FOMC": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 12,
+            "family_dates": 9,
+            "ce": null,
+            "local_ce": -0.19407142505566766,
+            "local_mean": -0.12058893028819237,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.47368421052631576
+          },
+          "E1_H3": {
+            "pool_dates": 12,
+            "family_dates": 9,
+            "ce": null,
+            "local_ce": -0.16757416310427642,
+            "local_mean": -0.032733021136471536,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.47368421052631576
+          },
+          "E1_H5": {
+            "pool_dates": 12,
+            "family_dates": 9,
+            "ce": null,
+            "local_ce": -0.23747619231667727,
+            "local_mean": -0.05315065808113281,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.47368421052631576
+          },
+          "E2_H3": {
+            "pool_dates": 12,
+            "family_dates": 9,
+            "ce": null,
+            "local_ce": -0.18783331073095777,
+            "local_mean": 0.13619601657221814,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.47368421052631576
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 3,
+          "family_dates": 3
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 12,
+          "family_dates": 9
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 4
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 8
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 7,
+          "family_dates": 6
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 9,
+          "family_dates": 6
+        }
+      }
+    },
+    "2022/CALENDAR/CPI": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 13,
+            "family_dates": 8,
+            "ce": null,
+            "local_ce": -0.3931305780877552,
+            "local_mean": -0.33586004058829516,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.4444444444444444
+          },
+          "E1_H3": {
+            "pool_dates": 13,
+            "family_dates": 8,
+            "ce": null,
+            "local_ce": -0.24701994389982485,
+            "local_mean": -0.21230327138821226,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.4444444444444444
+          },
+          "E1_H5": {
+            "pool_dates": 13,
+            "family_dates": 8,
+            "ce": null,
+            "local_ce": -0.31726028540493445,
+            "local_mean": -0.1549330903268171,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.4444444444444444
+          },
+          "E2_H3": {
+            "pool_dates": 13,
+            "family_dates": 8,
+            "ce": null,
+            "local_ce": -0.26388253983513676,
+            "local_mean": -0.11029411481289736,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.4444444444444444
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 3,
+          "family_dates": 2
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 7
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 2
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 6
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 2
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 10,
+          "family_dates": 6
+        }
+      }
+    },
+    "2022/CALENDAR/NFP": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 13,
+            "family_dates": 5,
+            "ce": null,
+            "local_ce": -0.6322239585395437,
+            "local_mean": -0.5928166372708261,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 13,
+            "family_dates": 5,
+            "ce": null,
+            "local_ce": -1.2549435617019375,
+            "local_mean": -0.7695941723932738,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 13,
+            "family_dates": 5,
+            "ce": null,
+            "local_ce": -0.9765072528522707,
+            "local_mean": -0.705030487477579,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 13,
+            "family_dates": 5,
+            "ce": null,
+            "local_ce": -0.7265767784499333,
+            "local_mean": -0.4810219868664287,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 3,
+          "family_dates": 1
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 4
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 0
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 5
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 0
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 10,
+          "family_dates": 4
+        }
+      }
+    },
+    "2022/DEBIT/ECB": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 12,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.22886379525890543,
+            "local_mean": -0.21679658917933295,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 12,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.7387620105970254,
+            "local_mean": -0.659718479956454,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 12,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.43420126016328164,
+            "local_mean": -0.11273077933563173,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 12,
+            "family_dates": 3,
+            "ce": null,
+            "local_ce": -0.9877248960310092,
+            "local_mean": -0.9111906428258708,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 3,
+          "family_dates": 0
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 12,
+          "family_dates": 3
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 1
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 3
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 7,
+          "family_dates": 1
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 9,
+          "family_dates": 3
+        }
+      }
+    },
+    "2022/DEBIT/FOMC": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 12,
+            "family_dates": 9,
+            "ce": null,
+            "local_ce": -0.19407142505566766,
+            "local_mean": -0.12058893028819237,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.47368421052631576
+          },
+          "E1_H3": {
+            "pool_dates": 12,
+            "family_dates": 9,
+            "ce": null,
+            "local_ce": -0.16757416310427642,
+            "local_mean": -0.032733021136471536,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.47368421052631576
+          },
+          "E1_H5": {
+            "pool_dates": 12,
+            "family_dates": 9,
+            "ce": null,
+            "local_ce": -0.23747619231667727,
+            "local_mean": -0.05315065808113281,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.47368421052631576
+          },
+          "E2_H3": {
+            "pool_dates": 12,
+            "family_dates": 9,
+            "ce": null,
+            "local_ce": -0.18783331073095777,
+            "local_mean": 0.13619601657221814,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.47368421052631576
+          }
+        },
+        "chosen": [
+          1,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 3,
+          "family_dates": 3
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 12,
+          "family_dates": 9
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 5,
+          "family_dates": 4
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 8
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 7,
+          "family_dates": 6
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 9,
+          "family_dates": 6
+        }
+      }
+    },
+    "2023/CALENDAR/CPI": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 18,
+            "family_dates": 13,
+            "ce": -0.3446734981368189,
+            "local_ce": -0.29942251036049816,
+            "local_mean": -0.2413259837747271,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5652173913043478
+          },
+          "E1_H3": {
+            "pool_dates": 18,
+            "family_dates": 13,
+            "ce": -0.40842413694574553,
+            "local_ce": -0.23411190558680328,
+            "local_mean": -0.1808056791103336,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5652173913043478
+          },
+          "E1_H5": {
+            "pool_dates": 18,
+            "family_dates": 13,
+            "ce": -0.3115732741969139,
+            "local_ce": -0.1861066726065994,
+            "local_mean": -0.06479877108257576,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5652173913043478
+          },
+          "E2_H3": {
+            "pool_dates": 18,
+            "family_dates": 13,
+            "ce": -0.31285377922632296,
+            "local_ce": -0.24368924599381492,
+            "local_mean": -0.09580877398246243,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5652173913043478
+          }
+        },
+        "chosen": [
+          1,
+          5
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 6,
+          "family_dates": 5
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 14,
+          "family_dates": 10
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 6,
+          "family_dates": 6
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 14,
+          "family_dates": 9
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 2
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 7
+        }
+      }
+    },
+    "2023/CALENDAR/NFP": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 18,
+            "family_dates": 5,
+            "ce": -0.403499782246036,
+            "local_ce": -0.6322239585395437,
+            "local_mean": -0.5928166372708261,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 18,
+            "family_dates": 5,
+            "ce": -0.6350300377123705,
+            "local_ce": -1.2549435617019375,
+            "local_mean": -0.7695941723932738,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 18,
+            "family_dates": 5,
+            "ce": -0.47467985626432263,
+            "local_ce": -0.9765072528522707,
+            "local_mean": -0.705030487477579,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 18,
+            "family_dates": 5,
+            "ce": -0.40276767242858336,
+            "local_ce": -0.7265767784499333,
+            "local_mean": -0.4810219868664287,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          2,
+          3
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 6,
+          "family_dates": 1
+        },
+        "1/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 14,
+          "family_dates": 4
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 6,
+          "family_dates": 0
+        },
+        "2/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 14,
+          "family_dates": 5
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 0
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 4
+        }
+      }
+    },
+    "2023/DEBIT/ECB": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 26,
+            "family_dates": 10,
+            "ce": -0.1388413499985559,
+            "local_ce": -0.06687278637902283,
+            "local_mean": -0.0009399799770173717,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5
+          },
+          "E1_H3": {
+            "pool_dates": 26,
+            "family_dates": 10,
+            "ce": -0.3820967780483515,
+            "local_ce": -0.4025906548741647,
+            "local_mean": -0.2521602979312969,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5
+          },
+          "E1_H5": {
+            "pool_dates": 26,
+            "family_dates": 10,
+            "ce": -0.2366864334229284,
+            "local_ce": -0.16605079547320134,
+            "local_mean": 0.1904076255686686,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5
+          },
+          "E2_H3": {
+            "pool_dates": 26,
+            "family_dates": 10,
+            "ce": -0.43128210641828657,
+            "local_ce": -0.4958977889903027,
+            "local_mean": -0.0404024334765757,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5
+          }
+        },
+        "chosen": [
+          1,
+          2
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 8,
+          "family_dates": 3
+        },
+        "1/DOWN": {
+          "ce_increment": -0.22058420338098106,
+          "pool_dates": 23,
+          "family_dates": 8
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 13,
+          "family_dates": 6
+        },
+        "2/DOWN": {
+          "ce_increment": -0.06857746378683327,
+          "pool_dates": 20,
+          "family_dates": 7
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 13,
+          "family_dates": 4
+        },
+        "3/DOWN": {
+          "ce_increment": 0.14480022166352208,
+          "pool_dates": 19,
+          "family_dates": 8
+        }
+      }
+    },
+    "2023/DEBIT/FOMC": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 26,
+            "family_dates": 16,
+            "ce": -0.2603241212211786,
+            "local_ce": -0.2912705009731096,
+            "local_mean": -0.19656539416243882,
+            "mean_ci": [
+              -0.47296065483098565,
+              0.07662030629212398
+            ],
+            "weight": 0.6153846153846154
+          },
+          "E1_H3": {
+            "pool_dates": 26,
+            "family_dates": 16,
+            "ce": -0.345296703034689,
+            "local_ce": -0.3351053291672832,
+            "local_mean": -0.19501456915640838,
+            "mean_ci": [
+              -0.5293965839378912,
+              0.13202566110062214
+            ],
+            "weight": 0.6153846153846154
+          },
+          "E1_H5": {
+            "pool_dates": 26,
+            "family_dates": 16,
+            "ce": -0.3560154049269124,
+            "local_ce": -0.38644873839832306,
+            "local_mean": -0.08969551427637103,
+            "mean_ci": [
+              -0.593953281542367,
+              0.5008765397173439
+            ],
+            "weight": 0.6153846153846154
+          },
+          "E2_H3": {
+            "pool_dates": 26,
+            "family_dates": 16,
+            "ce": -0.3111794218900723,
+            "local_ce": -0.27650004566744846,
+            "local_mean": -0.02933689653449753,
+            "mean_ci": [
+              -0.4687802201552632,
+              0.6028789550323135
+            ],
+            "weight": 0.6153846153846154
+          }
+        },
+        "chosen": [
+          1,
+          2
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 8,
+          "family_dates": 5
+        },
+        "1/DOWN": {
+          "ce_increment": -0.0795849697990792,
+          "pool_dates": 23,
+          "family_dates": 15
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 13,
+          "family_dates": 7
+        },
+        "2/DOWN": {
+          "ce_increment": -0.012338005489233892,
+          "pool_dates": 20,
+          "family_dates": 13
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 13,
+          "family_dates": 9
+        },
+        "3/DOWN": {
+          "ce_increment": 0.021908528825931303,
+          "pool_dates": 19,
+          "family_dates": 11
+        }
+      }
+    },
+    "2024/CALENDAR/CPI": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 21,
+            "family_dates": 16,
+            "ce": -0.3055920387987237,
+            "local_ce": -0.26723111978539604,
+            "local_mean": -0.21184987015214432,
+            "mean_ci": [
+              -0.4126143988858647,
+              -0.02729233318265088
+            ],
+            "weight": 0.6153846153846154
+          },
+          "E1_H3": {
+            "pool_dates": 21,
+            "family_dates": 16,
+            "ce": -0.3430872790914985,
+            "local_ce": -0.20162380211126463,
+            "local_mean": -0.14538816531829943,
+            "mean_ci": [
+              -0.3567209805670854,
+              0.04480026092388892
+            ],
+            "weight": 0.6153846153846154
+          },
+          "E1_H5": {
+            "pool_dates": 21,
+            "family_dates": 16,
+            "ce": -0.25583744712171297,
+            "local_ce": -0.1537484399683029,
+            "local_mean": -0.0526490015045928,
+            "mean_ci": [
+              -0.35595537028625013,
+              0.16907572235945703
+            ],
+            "weight": 0.6153846153846154
+          },
+          "E2_H3": {
+            "pool_dates": 21,
+            "family_dates": 16,
+            "ce": -0.3206214051333983,
+            "local_ce": -0.27111900295217284,
+            "local_mean": -0.11812071506222172,
+            "mean_ci": [
+              -0.4781641988679866,
+              0.18932939772108334
+            ],
+            "weight": 0.6153846153846154
+          }
+        },
+        "chosen": [
+          1,
+          5
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 7,
+          "family_dates": 6
+        },
+        "1/DOWN": {
+          "ce_increment": -0.11908738363153769,
+          "pool_dates": 17,
+          "family_dates": 13
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 8,
+          "family_dates": 8
+        },
+        "2/DOWN": {
+          "ce_increment": -0.019335160118877148,
+          "pool_dates": 15,
+          "family_dates": 10
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 2
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 7
+        }
+      }
+    },
+    "2024/CALENDAR/NFP": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 21,
+            "family_dates": 5,
+            "ce": -0.366969509220048,
+            "local_ce": -0.6322239585395437,
+            "local_mean": -0.5928166372708261,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 21,
+            "family_dates": 5,
+            "ce": -0.5694288422598728,
+            "local_ce": -1.2549435617019375,
+            "local_mean": -0.7695941723932738,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 21,
+            "family_dates": 5,
+            "ce": -0.4191798585671691,
+            "local_ce": -0.9765072528522707,
+            "local_mean": -0.705030487477579,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 21,
+            "family_dates": 5,
+            "ce": -0.3998252486233591,
+            "local_ce": -0.7265767784499333,
+            "local_mean": -0.4810219868664287,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          2
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 7,
+          "family_dates": 1
+        },
+        "1/DOWN": {
+          "ce_increment": -0.3294041079839465,
+          "pool_dates": 17,
+          "family_dates": 4
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 8,
+          "family_dates": 0
+        },
+        "2/DOWN": {
+          "ce_increment": -0.0018521972633238626,
+          "pool_dates": 15,
+          "family_dates": 5
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 0
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 4
+        }
+      }
+    },
+    "2024/DEBIT/ECB": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 36,
+            "family_dates": 13,
+            "ce": -0.08775468438492352,
+            "local_ce": -0.04631644802330559,
+            "local_mean": 0.00900809683750942,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5652173913043478
+          },
+          "E1_H3": {
+            "pool_dates": 36,
+            "family_dates": 13,
+            "ce": -0.298987540008035,
+            "local_ce": -0.33947013404125004,
+            "local_mean": -0.1895524762251123,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5652173913043478
+          },
+          "E1_H5": {
+            "pool_dates": 36,
+            "family_dates": 13,
+            "ce": -0.23616309251195677,
+            "local_ce": -0.20148173698206095,
+            "local_mean": 0.14575774396769736,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5652173913043478
+          },
+          "E2_H3": {
+            "pool_dates": 36,
+            "family_dates": 13,
+            "ce": -0.3951087349795602,
+            "local_ce": -0.44468374692828894,
+            "local_mean": -0.049146792888997246,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5652173913043478
+          }
+        },
+        "chosen": [
+          1,
+          2
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 14,
+          "family_dates": 4
+        },
+        "1/DOWN": {
+          "ce_increment": -0.17692485752715736,
+          "pool_dates": 31,
+          "family_dates": 11
+        },
+        "2/UP": {
+          "ce_increment": -0.2584909964146235,
+          "pool_dates": 20,
+          "family_dates": 8
+        },
+        "2/DOWN": {
+          "ce_increment": -0.14186127642860138,
+          "pool_dates": 27,
+          "family_dates": 9
+        },
+        "3/UP": {
+          "ce_increment": 0.12573253340550172,
+          "pool_dates": 21,
+          "family_dates": 6
+        },
+        "3/DOWN": {
+          "ce_increment": 0.09164607979679551,
+          "pool_dates": 24,
+          "family_dates": 10
+        }
+      }
+    },
+    "2024/DEBIT/FOMC": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 36,
+            "family_dates": 23,
+            "ce": -0.17654656514833403,
+            "local_ce": -0.19173011884107627,
+            "local_mean": -0.08737317475318632,
+            "mean_ci": [
+              -0.32718157994748776,
+              0.159508733202442
+            ],
+            "weight": 0.696969696969697
+          },
+          "E1_H3": {
+            "pool_dates": 36,
+            "family_dates": 23,
+            "ce": -0.20681781031832192,
+            "local_ce": -0.1896254809937421,
+            "local_mean": -0.03867939508593313,
+            "mean_ci": [
+              -0.3476253242390687,
+              0.23686678295028987
+            ],
+            "weight": 0.696969696969697
+          },
+          "E1_H5": {
+            "pool_dates": 36,
+            "family_dates": 23,
+            "ce": -0.3108155574876329,
+            "local_ce": -0.32367064565581183,
+            "local_mean": -0.03573790254583492,
+            "mean_ci": [
+              -0.4413227666714443,
+              0.40843715895218274
+            ],
+            "weight": 0.696969696969697
+          },
+          "E2_H3": {
+            "pool_dates": 36,
+            "family_dates": 23,
+            "ce": -0.2813803421533758,
+            "local_ce": -0.25995387376518586,
+            "local_mean": -0.0632351527273973,
+            "mean_ci": [
+              -0.4051318166222274,
+              0.40897124091008574
+            ],
+            "weight": 0.696969696969697
+          }
+        },
+        "chosen": [
+          1,
+          2
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 14,
+          "family_dates": 10
+        },
+        "1/DOWN": {
+          "ce_increment": -0.005262904729395505,
+          "pool_dates": 31,
+          "family_dates": 20
+        },
+        "2/UP": {
+          "ce_increment": -0.3906894875979401,
+          "pool_dates": 20,
+          "family_dates": 12
+        },
+        "2/DOWN": {
+          "ce_increment": -0.0391881226756333,
+          "pool_dates": 27,
+          "family_dates": 18
+        },
+        "3/UP": {
+          "ce_increment": 0.1285948435259061,
+          "pool_dates": 21,
+          "family_dates": 15
+        },
+        "3/DOWN": {
+          "ce_increment": -0.01897279285729999,
+          "pool_dates": 24,
+          "family_dates": 14
+        }
+      }
+    },
+    "2025/CALENDAR/CPI": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 23,
+            "family_dates": 17,
+            "ce": -0.295562300230695,
+            "local_ce": -0.2520704359136925,
+            "local_mean": -0.19772941269198513,
+            "mean_ci": [
+              -0.3937473046809418,
+              -0.0241471531329906
+            ],
+            "weight": 0.6296296296296297
+          },
+          "E1_H3": {
+            "pool_dates": 23,
+            "family_dates": 17,
+            "ce": -0.3348580281711268,
+            "local_ce": -0.20137977855793032,
+            "local_mean": -0.148451642737289,
+            "mean_ci": [
+              -0.3476467009186802,
+              0.0262700877657579
+            ],
+            "weight": 0.6296296296296297
+          },
+          "E1_H5": {
+            "pool_dates": 23,
+            "family_dates": 17,
+            "ce": -0.23556055126300873,
+            "local_ce": -0.14533002810141316,
+            "local_mean": -0.04955200141608734,
+            "mean_ci": [
+              -0.33114966514876315,
+              0.16015090772741702
+            ],
+            "weight": 0.6296296296296297
+          },
+          "E2_H3": {
+            "pool_dates": 23,
+            "family_dates": 17,
+            "ce": -0.377370722041586,
+            "local_ce": -0.33231148482254813,
+            "local_mean": -0.16999596711738515,
+            "mean_ci": [
+              -0.519527088456568,
+              0.13969211900670597
+            ],
+            "weight": 0.6296296296296297
+          }
+        },
+        "chosen": [
+          1,
+          5
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 7,
+          "family_dates": 6
+        },
+        "1/DOWN": {
+          "ce_increment": -0.1166944533034208,
+          "pool_dates": 19,
+          "family_dates": 14
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 9,
+          "family_dates": 9
+        },
+        "2/DOWN": {
+          "ce_increment": -0.021315420130638474,
+          "pool_dates": 16,
+          "family_dates": 10
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 2
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 7
+        }
+      }
+    },
+    "2025/CALENDAR/NFP": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 23,
+            "family_dates": 6,
+            "ce": -0.3694984695695993,
+            "local_ce": -0.6425139441094756,
+            "local_mean": -0.6094193831562968,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H3": {
+            "pool_dates": 23,
+            "family_dates": 6,
+            "ce": -0.5617710525135609,
+            "local_ce": -1.1809255846498696,
+            "local_mean": -0.7573626237812673,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E1_H5": {
+            "pool_dates": 23,
+            "family_dates": 6,
+            "ce": -0.38895244063772116,
+            "local_ce": -0.8668084994400664,
+            "local_mean": -0.5875254062313159,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          },
+          "E2_H3": {
+            "pool_dates": 23,
+            "family_dates": 6,
+            "ce": -0.4539714253139504,
+            "local_ce": -0.735051730510563,
+            "local_mean": -0.530248567786351,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.0
+          }
+        },
+        "chosen": [
+          1,
+          2
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": null,
+          "pool_dates": 7,
+          "family_dates": 1
+        },
+        "1/DOWN": {
+          "ce_increment": -0.30939103012832714,
+          "pool_dates": 19,
+          "family_dates": 5
+        },
+        "2/UP": {
+          "ce_increment": null,
+          "pool_dates": 9,
+          "family_dates": 0
+        },
+        "2/DOWN": {
+          "ce_increment": -0.005812717286846514,
+          "pool_dates": 16,
+          "family_dates": 6
+        },
+        "3/UP": {
+          "ce_increment": null,
+          "pool_dates": 2,
+          "family_dates": 0
+        },
+        "3/DOWN": {
+          "ce_increment": null,
+          "pool_dates": 11,
+          "family_dates": 4
+        }
+      }
+    },
+    "2025/DEBIT/ECB": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 37,
+            "family_dates": 14,
+            "ce": -0.07827768329623548,
+            "local_ce": -0.03706013496379468,
+            "local_mean": 0.014920798279166866,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5833333333333334
+          },
+          "E1_H3": {
+            "pool_dates": 37,
+            "family_dates": 14,
+            "ce": -0.31819982288936527,
+            "local_ce": -0.3611711200461154,
+            "local_mean": -0.21939210828763606,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5833333333333334
+          },
+          "E1_H5": {
+            "pool_dates": 37,
+            "family_dates": 14,
+            "ce": -0.21777447097932873,
+            "local_ce": -0.17939970636097335,
+            "local_mean": 0.14702190278400412,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5833333333333334
+          },
+          "E2_H3": {
+            "pool_dates": 37,
+            "family_dates": 14,
+            "ce": -0.39836383034530015,
+            "local_ce": -0.4444619792515998,
+            "local_mean": -0.07717734447119802,
+            "mean_ci": [
+              null,
+              null
+            ],
+            "weight": 0.5833333333333334
+          }
+        },
+        "chosen": [
+          1,
+          2
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": -0.0729557471557456,
+          "pool_dates": 15,
+          "family_dates": 5
+        },
+        "1/DOWN": {
+          "ce_increment": -0.17692485752715736,
+          "pool_dates": 31,
+          "family_dates": 11
+        },
+        "2/UP": {
+          "ce_increment": -0.21465650337828682,
+          "pool_dates": 21,
+          "family_dates": 9
+        },
+        "2/DOWN": {
+          "ce_increment": -0.11912235576745855,
+          "pool_dates": 28,
+          "family_dates": 10
+        },
+        "3/UP": {
+          "ce_increment": 0.12573253340550172,
+          "pool_dates": 21,
+          "family_dates": 6
+        },
+        "3/DOWN": {
+          "ce_increment": 0.1093611258189873,
+          "pool_dates": 25,
+          "family_dates": 11
+        }
+      }
+    },
+    "2025/DEBIT/FOMC": {
+      "surface": {
+        "actions": {
+          "E1_H2": {
+            "pool_dates": 37,
+            "family_dates": 23,
+            "ce": -0.17483682554428123,
+            "local_ce": -0.19173011884107627,
+            "local_mean": -0.08737317475318632,
+            "mean_ci": [
+              -0.32718157994748776,
+              0.159508733202442
+            ],
+            "weight": 0.696969696969697
+          },
+          "E1_H3": {
+            "pool_dates": 37,
+            "family_dates": 23,
+            "ce": -0.21035715550167333,
+            "local_ce": -0.1896254809937421,
+            "local_mean": -0.03867939508593313,
+            "mean_ci": [
+              -0.3476253242390687,
+              0.23686678295028987
+            ],
+            "weight": 0.696969696969697
+          },
+          "E1_H5": {
+            "pool_dates": 37,
+            "family_dates": 23,
+            "ce": -0.30786109892527075,
+            "local_ce": -0.32367064565581183,
+            "local_mean": -0.03573790254583492,
+            "mean_ci": [
+              -0.4413227666714443,
+              0.40843715895218274
+            ],
+            "weight": 0.696969696969697
+          },
+          "E2_H3": {
+            "pool_dates": 37,
+            "family_dates": 23,
+            "ce": -0.28233949440497214,
+            "local_ce": -0.25995387376518586,
+            "local_mean": -0.0632351527273973,
+            "mean_ci": [
+              -0.4051318166222274,
+              0.40897124091008574
+            ],
+            "weight": 0.696969696969697
+          }
+        },
+        "chosen": [
+          1,
+          2
+        ],
+        "strict": false
+      },
+      "transition": {
+        "1/UP": {
+          "ce_increment": -0.01888448605258697,
+          "pool_dates": 15,
+          "family_dates": 10
+        },
+        "1/DOWN": {
+          "ce_increment": -0.005262904729395505,
+          "pool_dates": 31,
+          "family_dates": 20
+        },
+        "2/UP": {
+          "ce_increment": -0.3787038412231183,
+          "pool_dates": 21,
+          "family_dates": 12
+        },
+        "2/DOWN": {
+          "ce_increment": -0.03510714574602534,
+          "pool_dates": 28,
+          "family_dates": 18
+        },
+        "3/UP": {
+          "ce_increment": 0.1285948435259061,
+          "pool_dates": 21,
+          "family_dates": 15
+        },
+        "3/DOWN": {
+          "ce_increment": -0.01415405310190384,
+          "pool_dates": 25,
+          "family_dates": 14
+        }
+      }
+    }
+  },
+  "notes": "Restricted V24 cohort, historical reuse, no fresh prospective test; no actual fills, no data onboarding. Date-cluster CE, fixed shrinkage, four prespecified actions; bootstrap descriptive, does not prove independent events; survival conditional on H1 positive mark, not alpha half-life.",
+  "walk_forward": {
+    "CALENDAR": {
+      "BASE_H3": {
+        "n": 43,
+        "dates": 20,
+        "opportunities": 43,
+        "no_entry": 0,
+        "unresolved": 0,
+        "pnl": -2374.292330985348,
+        "debit": 12635.897553637655,
+        "ret": -0.1879005682743788,
+        "stress_pnl": -2374.292330985348,
+        "mean_hold": 3.0,
+        "win_rate": 0.5581395348837209,
+        "es10": -1.8401351666203438,
+        "opportunity_mean": -0.20373252899692235,
+        "opportunity_ci": [
+          -0.5121607687052456,
+          0.025055223066171008
+        ],
+        "event_clusters": 20
+      },
+      "FAMILY_SURFACE": {
+        "n": 31,
+        "dates": 14,
+        "opportunities": 43,
+        "no_entry": 12,
+        "unresolved": 0,
+        "pnl": -3799.316325135491,
+        "debit": 9156.541664519846,
+        "ret": -0.414929180069943,
+        "stress_pnl": -3799.316325135491,
+        "mean_hold": 2.870967741935484,
+        "win_rate": 0.3548387096774194,
+        "es10": -2.0922902794550358,
+        "opportunity_mean": -0.24766145903090592,
+        "opportunity_ci": [
+          -0.5347695194398955,
+          -0.04247364199197641
+        ],
+        "event_clusters": 20
+      },
+      "ADAPTIVE_EXIT": {
+        "n": 43,
+        "dates": 20,
+        "opportunities": 43,
+        "no_entry": 0,
+        "unresolved": 0,
+        "pnl": -3370.3638367408385,
+        "debit": 12635.897553637655,
+        "ret": -0.2667292784255416,
+        "stress_pnl": -3370.3638367408385,
+        "mean_hold": 2.813953488372093,
+        "win_rate": 0.46511627906976744,
+        "es10": -1.8401351666203438,
+        "opportunity_mean": -0.2345697411593283,
+        "opportunity_ci": [
+          -0.5307946113727139,
+          -0.015713064063994978
+        ],
+        "event_clusters": 20
+      },
+      "STRICT_GATE": {
+        "n": 0,
+        "dates": 0,
+        "opportunities": 43,
+        "no_entry": 43,
+        "unresolved": 0,
+        "pnl": 0,
+        "debit": 0,
+        "ret": null,
+        "stress_pnl": 0,
+        "mean_hold": null,
+        "win_rate": null,
+        "es10": null,
+        "opportunity_mean": 0.0,
+        "opportunity_ci": [
+          0.0,
+          0.0
+        ],
+        "event_clusters": 20
+      }
+    },
+    "DEBIT": {
+      "BASE_H3": {
+        "n": 107,
+        "dates": 38,
+        "opportunities": 108,
+        "no_entry": 1,
+        "unresolved": 0,
+        "pnl": -109.06514108431755,
+        "debit": 20537.781596143155,
+        "ret": -0.005310463575325934,
+        "stress_pnl": -109.06514108431755,
+        "mean_hold": 3.0,
+        "win_rate": 0.514018691588785,
+        "es10": -0.974789306359292,
+        "opportunity_mean": -0.06079791694149908,
+        "opportunity_ci": [
+          -0.2554494123907211,
+          0.13442254034088522
+        ],
+        "event_clusters": 38
+      },
+      "FAMILY_SURFACE": {
+        "n": 107,
+        "dates": 38,
+        "opportunities": 108,
+        "no_entry": 1,
+        "unresolved": 0,
+        "pnl": -861.9378377336393,
+        "debit": 20537.781596143155,
+        "ret": -0.041968400223688467,
+        "stress_pnl": -861.9378377336393,
+        "mean_hold": 2.5981308411214954,
+        "win_rate": 0.48598130841121495,
+        "es10": -0.9650359880815457,
+        "opportunity_mean": -0.07151254858042759,
+        "opportunity_ci": [
+          -0.25227649912253114,
+          0.10410522988931196
+        ],
+        "event_clusters": 38
+      },
+      "ADAPTIVE_EXIT": {
+        "n": 107,
+        "dates": 38,
+        "opportunities": 108,
+        "no_entry": 1,
+        "unresolved": 0,
+        "pnl": -948.6541155842601,
+        "debit": 20537.781596143155,
+        "ret": -0.046190680874822934,
+        "stress_pnl": -948.6541155842601,
+        "mean_hold": 2.7383177570093458,
+        "win_rate": 0.4766355140186916,
+        "es10": -0.9650359880815457,
+        "opportunity_mean": -0.08592099082238287,
+        "opportunity_ci": [
+          -0.2709965503145837,
+          0.09816008118037178
+        ],
+        "event_clusters": 38
+      },
+      "STRICT_GATE": {
+        "n": 0,
+        "dates": 0,
+        "opportunities": 108,
+        "no_entry": 108,
+        "unresolved": 0,
+        "pnl": 0,
+        "debit": 0,
+        "ret": null,
+        "stress_pnl": 0,
+        "mean_hold": null,
+        "win_rate": null,
+        "es10": null,
+        "opportunity_mean": 0.0,
+        "opportunity_ci": [
+          0.0,
+          0.0
+        ],
+        "event_clusters": 38
+      }
+    },
+    "diagnostic": {
+      "surface": [
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 1,
+          "n": 43,
+          "dates": 20,
+          "mean": -0.1794397111469226,
+          "ce": -0.20375625571259182,
+          "ci": [
+            -0.28494675218640686,
+            -0.0915193084728258
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 2,
+          "n": 43,
+          "dates": 20,
+          "mean": -0.23092335345711934,
+          "ce": -0.28920655870959067,
+          "ci": [
+            -0.38078252557401226,
+            -0.09183958952190964
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 3,
+          "n": 43,
+          "dates": 20,
+          "mean": -0.20373252899692235,
+          "ce": -0.5154561024649733,
+          "ci": [
+            -0.5121607687052456,
+            0.025055223066171008
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 4,
+          "n": 43,
+          "dates": 20,
+          "mean": -0.1931668442144185,
+          "ce": -0.3785482369189377,
+          "ci": [
+            -0.46807303021666113,
+            0.04101789991977984
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 5,
+          "n": 13,
+          "dates": 6,
+          "mean": -0.5033305220247695,
+          "ce": -1.3593902684388715,
+          "ci": [
+            -1.500065293201929,
+            0.3130216759092303
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 1,
+          "n": 43,
+          "dates": 20,
+          "mean": -0.19594754444060394,
+          "ce": -0.25434315870789037,
+          "ci": [
+            -0.33873168184683505,
+            -0.06699473721525186
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 2,
+          "n": 43,
+          "dates": 20,
+          "mean": -0.17502822037557045,
+          "ce": -0.5651048470592692,
+          "ci": [
+            -0.5039718375904587,
+            0.056674290535858075
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 3,
+          "n": 43,
+          "dates": 20,
+          "mean": -0.1855103530927394,
+          "ce": -0.3960689706939253,
+          "ci": [
+            -0.48483676609348303,
+            0.0655361829210048
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 4,
+          "n": 13,
+          "dates": 6,
+          "mean": -0.5471161064993838,
+          "ce": -1.6379946455660406,
+          "ci": [
+            -1.69875215181467,
+            0.2990662521985512
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 5,
+          "n": 3,
+          "dates": 2,
+          "mean": -1.0977290189088813,
+          "ce": -1.6281308980742697,
+          "ci": [
+            -2.2206800604741135,
+            0.025222022656350946
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 1,
+          "hold": 1,
+          "n": 35,
+          "dates": 16,
+          "mean": -0.16580052043789478,
+          "ce": -0.19390830296953876,
+          "ci": [
+            -0.281149464710236,
+            -0.05859106005411835
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 1,
+          "hold": 2,
+          "n": 35,
+          "dates": 16,
+          "mean": -0.142801256459515,
+          "ce": -0.19617994597948663,
+          "ci": [
+            -0.29670440161282635,
+            -0.0071331881918303705
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 1,
+          "hold": 3,
+          "n": 35,
+          "dates": 16,
+          "mean": -0.06494075472622178,
+          "ce": -0.11936427214948342,
+          "ci": [
+            -0.22722400492496292,
+            0.08051386172109196
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 1,
+          "hold": 4,
+          "n": 35,
+          "dates": 16,
+          "mean": -0.1189209284400115,
+          "ce": -0.27166328874672585,
+          "ci": [
+            -0.39354013453466485,
+            0.12054671080286136
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 1,
+          "hold": 5,
+          "n": 11,
+          "dates": 5,
+          "mean": -0.03575597292499091,
+          "ce": -0.2193825011438364,
+          "ci": [
+            -0.5472823663730149,
+            0.4123577702065694
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 2,
+          "hold": 1,
+          "n": 35,
+          "dates": 16,
+          "mean": -0.10668438345645737,
+          "ce": -0.15467719985736972,
+          "ci": [
+            -0.2567937711774274,
+            0.004257466362071451
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 2,
+          "hold": 2,
+          "n": 35,
+          "dates": 16,
+          "mean": -0.030310664280823324,
+          "ce": -0.07823409057684705,
+          "ci": [
+            -0.1892667894284843,
+            0.10233903843170848
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 2,
+          "hold": 3,
+          "n": 35,
+          "dates": 16,
+          "mean": -0.11596470310540513,
+          "ce": -0.2782448631758405,
+          "ci": [
+            -0.3952679471244686,
+            0.13588726409623822
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 2,
+          "hold": 4,
+          "n": 11,
+          "dates": 5,
+          "mean": -0.014148736800147143,
+          "ce": -0.18921865430884233,
+          "ci": [
+            -0.533995157358938,
+            0.3559231838939397
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 2,
+          "hold": 5,
+          "n": 1,
+          "dates": 1,
+          "mean": 0.025222022656350946,
+          "ce": 0.025222022656350946,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 1,
+          "hold": 1,
+          "n": 8,
+          "dates": 4,
+          "mean": -0.233996473983034,
+          "ce": -0.24220598113358816,
+          "ci": [
+            -0.35318311215224873,
+            -0.11561989596133455
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 1,
+          "hold": 2,
+          "n": 8,
+          "dates": 4,
+          "mean": -0.5834117414475366,
+          "ce": -0.5932463572634632,
+          "ci": [
+            -0.7189505292800948,
+            -0.44787295361497836
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 1,
+          "hold": 3,
+          "n": 8,
+          "dates": 4,
+          "mean": -0.7588996260797247,
+          "ce": -1.3519329467974972,
+          "ci": [
+            -1.833988665703703,
+            0.05391434354818082
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 1,
+          "hold": 4,
+          "n": 8,
+          "dates": 4,
+          "mean": -0.49015050731204646,
+          "ce": -0.7189298051121533,
+          "ci": [
+            -1.1095357713086784,
+            0.12923475668458553
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 1,
+          "hold": 5,
+          "n": 2,
+          "dates": 1,
+          "mean": -2.841203267523662,
+          "ce": -2.841203267523662,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 2,
+          "hold": 1,
+          "n": 8,
+          "dates": 4,
+          "mean": -0.5530001883771903,
+          "ce": -0.5760215861211477,
+          "ci": [
+            -0.7385724754138927,
+            -0.32844636350968803
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 2,
+          "hold": 2,
+          "n": 8,
+          "dates": 4,
+          "mean": -0.7538984447545589,
+          "ce": -1.4979829188736529,
+          "ci": [
+            -1.9847818459477469,
+            0.17539156680690962
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 2,
+          "hold": 3,
+          "n": 8,
+          "dates": 4,
+          "mean": -0.4636929530420764,
+          "ce": -0.7638948436003081,
+          "ci": [
+            -1.1771546922951948,
+            0.24976878621104193
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 2,
+          "hold": 4,
+          "n": 2,
+          "dates": 1,
+          "mean": -3.211952954995567,
+          "ce": -3.211952954995567,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 2,
+          "hold": 5,
+          "n": 2,
+          "dates": 1,
+          "mean": -2.2206800604741135,
+          "ce": -2.2206800604741135,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 1,
+          "n": 107,
+          "dates": 38,
+          "mean": -0.11839350129448946,
+          "ce": -0.16642928678581992,
+          "ci": [
+            -0.21572412026689577,
+            -0.016664464706090672
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 2,
+          "n": 107,
+          "dates": 38,
+          "mean": -0.028230330731053795,
+          "ce": -0.13756421962173881,
+          "ci": [
+            -0.18587783751003034,
+            0.12079730649070544
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 3,
+          "n": 107,
+          "dates": 38,
+          "mean": -0.07344557597972394,
+          "ce": -0.24975500712969811,
+          "ci": [
+            -0.2739799932680696,
+            0.12632663821440127
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 4,
+          "n": 107,
+          "dates": 38,
+          "mean": -0.10325670376802994,
+          "ce": -0.36313070679406945,
+          "ci": [
+            -0.33156630439556667,
+            0.1271670748992013
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 5,
+          "n": 107,
+          "dates": 38,
+          "mean": 0.12059607853256568,
+          "ce": -0.20519947599399035,
+          "ci": [
+            -0.17552566571648226,
+            0.41475405961488326
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 1,
+          "n": 103,
+          "dates": 37,
+          "mean": -0.040889359601406834,
+          "ce": -0.1284552163524948,
+          "ci": [
+            -0.17623599692610467,
+            0.1276452692946105
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 2,
+          "n": 103,
+          "dates": 37,
+          "mean": -0.03741560108704064,
+          "ce": -0.23992842512381296,
+          "ci": [
+            -0.2525022421714991,
+            0.21457368183018005
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 3,
+          "n": 103,
+          "dates": 37,
+          "mean": -0.04791590576511864,
+          "ce": -0.32269714206779465,
+          "ci": [
+            -0.31616663214473917,
+            0.25832078410015047
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 4,
+          "n": 103,
+          "dates": 37,
+          "mean": 0.16338426173751533,
+          "ce": -0.23876731274027785,
+          "ci": [
+            -0.19132576894741637,
+            0.5809693825743777
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 5,
+          "n": 9,
+          "dates": 4,
+          "mean": 0.19666167110420174,
+          "ce": -0.34887219283217763,
+          "ci": [
+            -0.8130664914657637,
+            1.643761157967262
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 1,
+          "hold": 1,
+          "n": 45,
+          "dates": 16,
+          "mean": -0.043716092862564226,
+          "ce": -0.08843985278631994,
+          "ci": [
+            -0.18838330619782376,
+            0.11123896563716199
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 1,
+          "hold": 2,
+          "n": 45,
+          "dates": 16,
+          "mean": 0.07895375780492694,
+          "ce": -0.010976223509540528,
+          "ci": [
+            -0.12681931159866258,
+            0.31368374845048214
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 1,
+          "hold": 3,
+          "n": 45,
+          "dates": 16,
+          "mean": -0.12421779671083719,
+          "ce": -0.29944295984171676,
+          "ci": [
+            -0.4158621486265672,
+            0.18477149200622445
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 1,
+          "hold": 4,
+          "n": 45,
+          "dates": 16,
+          "mean": -0.07120862071444199,
+          "ce": -0.4583274039299896,
+          "ci": [
+            -0.5138858597284485,
+            0.34867822784808344
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 1,
+          "hold": 5,
+          "n": 45,
+          "dates": 16,
+          "mean": 0.3093911287523924,
+          "ce": -0.01151277915063842,
+          "ci": [
+            -0.10014956974612581,
+            0.7216041212720735
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 2,
+          "hold": 1,
+          "n": 42,
+          "dates": 15,
+          "mean": 0.04954047898690846,
+          "ce": -0.08277787866514563,
+          "ci": [
+            -0.21219987025872572,
+            0.38542140907491884
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 2,
+          "hold": 2,
+          "n": 42,
+          "dates": 15,
+          "mean": -0.11040173283563967,
+          "ce": -0.3198063246556777,
+          "ci": [
+            -0.4591328357402467,
+            0.29475711789482567
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 2,
+          "hold": 3,
+          "n": 42,
+          "dates": 15,
+          "mean": -0.04655268179833989,
+          "ce": -0.40091689427710486,
+          "ci": [
+            -0.5161903487056505,
+            0.5172569020584282
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 2,
+          "hold": 4,
+          "n": 42,
+          "dates": 15,
+          "mean": 0.28688547112033513,
+          "ce": -0.11425026540924987,
+          "ci": [
+            -0.24664222561498714,
+            0.9348523260670493
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 2,
+          "hold": 5,
+          "n": 9,
+          "dates": 4,
+          "mean": 0.19666167110420174,
+          "ce": -0.34887219283217763,
+          "ci": [
+            -0.8130664914657637,
+            1.643761157967262
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 1,
+          "hold": 1,
+          "n": 62,
+          "dates": 22,
+          "mean": -0.1727043437904351,
+          "ce": -0.21955690520370164,
+          "ci": [
+            -0.3032713810109873,
+            -0.04626345588508192
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 1,
+          "hold": 2,
+          "n": 62,
+          "dates": 22,
+          "mean": -0.10618239512085795,
+          "ce": -0.2205029057495178,
+          "ci": [
+            -0.3133453835150985,
+            0.10114527400170586
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 1,
+          "hold": 3,
+          "n": 62,
+          "dates": 22,
+          "mean": -0.03652032453891428,
+          "ce": -0.21200170748240277,
+          "ci": [
+            -0.28259925076410664,
+            0.20534245238032298
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 1,
+          "hold": 4,
+          "n": 62,
+          "dates": 22,
+          "mean": -0.12656440053427576,
+          "ce": -0.2877210505546639,
+          "ci": [
+            -0.37050627679257264,
+            0.11593361956115822
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 1,
+          "hold": 5,
+          "n": 62,
+          "dates": 22,
+          "mean": -0.0167094125363992,
+          "ce": -0.32569978664981525,
+          "ci": [
+            -0.35520664306691974,
+            0.3549416053675655
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 2,
+          "hold": 1,
+          "n": 61,
+          "dates": 22,
+          "mean": -0.10254606772980367,
+          "ce": -0.15844408852826541,
+          "ci": [
+            -0.23944970747472466,
+            0.027663629294011612
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 2,
+          "hold": 2,
+          "n": 61,
+          "dates": 22,
+          "mean": 0.012347670559731445,
+          "ce": -0.18156126609713885,
+          "ci": [
+            -0.25653419163679175,
+            0.30943100727490086
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 2,
+          "hold": 3,
+          "n": 61,
+          "dates": 22,
+          "mean": -0.04884537665155872,
+          "ce": -0.2656262344401341,
+          "ci": [
+            -0.3458244275688569,
+            0.31362109469198923
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 2,
+          "hold": 4,
+          "n": 61,
+          "dates": 22,
+          "mean": 0.0791788917037746,
+          "ce": -0.31556638173993257,
+          "ci": [
+            -0.33454254887056617,
+            0.5682711509628222
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 2,
+          "hold": 5,
+          "n": 0,
+          "dates": 0,
+          "mean": null,
+          "ce": null,
+          "ci": [
+            null,
+            null
+          ]
+        }
+      ],
+      "survival": [
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "age": 2,
+          "at_risk": 13,
+          "observed": 13,
+          "fail": 3,
+          "censored": 0,
+          "survival": 0.7692307692307692,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "age": 3,
+          "at_risk": 10,
+          "observed": 10,
+          "fail": 1,
+          "censored": 0,
+          "survival": 0.6923076923076923,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "age": 4,
+          "at_risk": 9,
+          "observed": 9,
+          "fail": 0,
+          "censored": 0,
+          "survival": 0.6923076923076923,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "age": 5,
+          "at_risk": 9,
+          "observed": 0,
+          "fail": 0,
+          "censored": 9,
+          "survival": null,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "age": 2,
+          "at_risk": 12,
+          "observed": 12,
+          "fail": 2,
+          "censored": 0,
+          "survival": 0.8333333333333334,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "age": 3,
+          "at_risk": 10,
+          "observed": 10,
+          "fail": 1,
+          "censored": 0,
+          "survival": 0.75,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "age": 4,
+          "at_risk": 9,
+          "observed": 9,
+          "fail": 0,
+          "censored": 0,
+          "survival": 0.75,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "age": 5,
+          "at_risk": 9,
+          "observed": 0,
+          "fail": 0,
+          "censored": 9,
+          "survival": null,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "age": 2,
+          "at_risk": 1,
+          "observed": 1,
+          "fail": 1,
+          "censored": 0,
+          "survival": 0.0,
+          "half_life_age": 2
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "age": 3,
+          "at_risk": 0,
+          "observed": 0,
+          "fail": 0,
+          "censored": 0,
+          "survival": null,
+          "half_life_age": 2
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "age": 4,
+          "at_risk": 0,
+          "observed": 0,
+          "fail": 0,
+          "censored": 0,
+          "survival": null,
+          "half_life_age": 2
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "age": 5,
+          "at_risk": 0,
+          "observed": 0,
+          "fail": 0,
+          "censored": 0,
+          "survival": null,
+          "half_life_age": 2
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "age": 2,
+          "at_risk": 38,
+          "observed": 38,
+          "fail": 5,
+          "censored": 0,
+          "survival": 0.868421052631579,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "age": 3,
+          "at_risk": 33,
+          "observed": 33,
+          "fail": 7,
+          "censored": 0,
+          "survival": 0.6842105263157895,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "age": 4,
+          "at_risk": 26,
+          "observed": 26,
+          "fail": 4,
+          "censored": 0,
+          "survival": 0.5789473684210527,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "age": 5,
+          "at_risk": 22,
+          "observed": 22,
+          "fail": 0,
+          "censored": 0,
+          "survival": 0.5789473684210527,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "age": 2,
+          "at_risk": 19,
+          "observed": 19,
+          "fail": 3,
+          "censored": 0,
+          "survival": 0.8421052631578947,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "age": 3,
+          "at_risk": 16,
+          "observed": 16,
+          "fail": 7,
+          "censored": 0,
+          "survival": 0.47368421052631576,
+          "half_life_age": 3
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "age": 4,
+          "at_risk": 9,
+          "observed": 9,
+          "fail": 0,
+          "censored": 0,
+          "survival": 0.47368421052631576,
+          "half_life_age": 3
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "age": 5,
+          "at_risk": 9,
+          "observed": 9,
+          "fail": 0,
+          "censored": 0,
+          "survival": 0.47368421052631576,
+          "half_life_age": 3
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "age": 2,
+          "at_risk": 19,
+          "observed": 19,
+          "fail": 2,
+          "censored": 0,
+          "survival": 0.8947368421052632,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "age": 3,
+          "at_risk": 17,
+          "observed": 17,
+          "fail": 0,
+          "censored": 0,
+          "survival": 0.8947368421052632,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "age": 4,
+          "at_risk": 17,
+          "observed": 17,
+          "fail": 4,
+          "censored": 0,
+          "survival": 0.6842105263157894,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "age": 5,
+          "at_risk": 13,
+          "observed": 13,
+          "fail": 0,
+          "censored": 0,
+          "survival": 0.6842105263157894,
+          "half_life_age": null
+        }
+      ],
+      "latency": [
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "n": 38,
+          "dates": 17,
+          "mean_delta": 0.11323116049603456,
+          "ci": [
+            -0.04186068653078379,
+            0.2843745226335042
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "n": 30,
+          "dates": 13,
+          "mean_delta": 0.05723869509861489,
+          "ci": [
+            -0.0993089807169467,
+            0.23551388877040272
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "n": 8,
+          "dates": 4,
+          "mean_delta": 0.29520667303764847,
+          "ci": [
+            -0.022944782806748887,
+            0.6625621480876409
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "n": 101,
+          "dates": 37,
+          "mean_delta": 0.022601631058200178,
+          "ci": [
+            -0.18875068711368687,
+            0.27012705039077806
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "n": 42,
+          "dates": 15,
+          "mean_delta": 0.0838926179323321,
+          "ci": [
+            -0.2094844044860058,
+            0.42293289549003205
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "n": 59,
+          "dates": 22,
+          "mean_delta": -0.019187678174162462,
+          "ci": [
+            -0.29093810697037265,
+            0.33207310457324646
+          ]
+        }
+      ]
+    }
+  },
+  "holdout": {
+    "CALENDAR": {
+      "BASE_H3": {
+        "n": 16,
+        "dates": 8,
+        "opportunities": 16,
+        "no_entry": 0,
+        "unresolved": 0,
+        "pnl": 700.6141698648048,
+        "debit": 4781.181993850617,
+        "ret": 0.14653576683880876,
+        "stress_pnl": 700.6141698648048,
+        "mean_hold": 3.0,
+        "win_rate": 0.8125,
+        "es10": -0.5723243515833261,
+        "opportunity_mean": -0.038591066590881976,
+        "opportunity_ci": [
+          -0.2917576953372891,
+          0.166547202067211
+        ],
+        "event_clusters": 8
+      },
+      "FAMILY_SURFACE": {
+        "n": 4,
+        "dates": 2,
+        "opportunities": 16,
+        "no_entry": 12,
+        "unresolved": 0,
+        "pnl": -724.4098242853379,
+        "debit": 1301.8261047328087,
+        "ret": -0.5564566739380435,
+        "stress_pnl": -724.4098242853379,
+        "mean_hold": 2.0,
+        "win_rate": 0.0,
+        "es10": -0.6924331125836505,
+        "opportunity_mean": -0.14841339167584083,
+        "opportunity_ci": [
+          -0.3339911494844944,
+          0.0
+        ],
+        "event_clusters": 8
+      },
+      "ADAPTIVE_EXIT": {
+        "n": 16,
+        "dates": 8,
+        "opportunities": 16,
+        "no_entry": 0,
+        "unresolved": 0,
+        "pnl": -295.4573358906855,
+        "debit": 4781.181993850617,
+        "ret": -0.061795877310399816,
+        "stress_pnl": -295.4573358906855,
+        "mean_hold": 2.5,
+        "win_rate": 0.5625,
+        "es10": -0.6657136600165728,
+        "opportunity_mean": -0.11568409699689673,
+        "opportunity_ci": [
+          -0.35740702569079075,
+          0.10705572850126245
+        ],
+        "event_clusters": 8
+      },
+      "STRICT_GATE": {
+        "n": 0,
+        "dates": 0,
+        "opportunities": 16,
+        "no_entry": 16,
+        "unresolved": 0,
+        "pnl": 0,
+        "debit": 0,
+        "ret": null,
+        "stress_pnl": 0,
+        "mean_hold": null,
+        "win_rate": null,
+        "es10": null,
+        "opportunity_mean": 0.0,
+        "opportunity_ci": [
+          0.0,
+          0.0
+        ],
+        "event_clusters": 8
+      }
+    },
+    "DEBIT": {
+      "BASE_H3": {
+        "n": 43,
+        "dates": 16,
+        "opportunities": 44,
+        "no_entry": 1,
+        "unresolved": 0,
+        "pnl": 1858.2251995162621,
+        "debit": 9136.277201534534,
+        "ret": 0.20338975695747866,
+        "stress_pnl": 1858.2251995162621,
+        "mean_hold": 3.0,
+        "win_rate": 0.6511627906976745,
+        "es10": -0.8121404920227014,
+        "opportunity_mean": 0.14657867542297082,
+        "opportunity_ci": [
+          -0.09789286004385124,
+          0.4018516834275703
+        ],
+        "event_clusters": 16
+      },
+      "FAMILY_SURFACE": {
+        "n": 43,
+        "dates": 16,
+        "opportunities": 44,
+        "no_entry": 1,
+        "unresolved": 0,
+        "pnl": 1105.3525028669405,
+        "debit": 9136.277201534534,
+        "ret": 0.120985000617241,
+        "stress_pnl": 1105.3525028669405,
+        "mean_hold": 2.0,
+        "win_rate": 0.5813953488372093,
+        "es10": -0.5537532960014577,
+        "opportunity_mean": 0.12113142528051564,
+        "opportunity_ci": [
+          -0.09061078433969383,
+          0.330435584943176
+        ],
+        "event_clusters": 16
+      },
+      "ADAPTIVE_EXIT": {
+        "n": 43,
+        "dates": 16,
+        "opportunities": 44,
+        "no_entry": 1,
+        "unresolved": 0,
+        "pnl": 1018.6362250163197,
+        "debit": 9136.277201534534,
+        "ret": 0.11149357692925833,
+        "stress_pnl": 1018.6362250163197,
+        "mean_hold": 2.3488372093023258,
+        "win_rate": 0.5581395348837209,
+        "es10": -0.6243881013032853,
+        "opportunity_mean": 0.08691137495587177,
+        "opportunity_ci": [
+          -0.13833464256358435,
+          0.30210283893048373
+        ],
+        "event_clusters": 16
+      },
+      "STRICT_GATE": {
+        "n": 0,
+        "dates": 0,
+        "opportunities": 44,
+        "no_entry": 44,
+        "unresolved": 0,
+        "pnl": 0,
+        "debit": 0,
+        "ret": null,
+        "stress_pnl": 0,
+        "mean_hold": null,
+        "win_rate": null,
+        "es10": null,
+        "opportunity_mean": 0.0,
+        "opportunity_ci": [
+          0.0,
+          0.0
+        ],
+        "event_clusters": 16
+      }
+    },
+    "diagnostic": {
+      "surface": [
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 1,
+          "n": 16,
+          "dates": 8,
+          "mean": -0.14286610857488108,
+          "ce": -0.1572585482209896,
+          "ci": [
+            -0.2665972801918206,
+            -0.042647038697650366
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 2,
+          "n": 16,
+          "dates": 8,
+          "mean": -0.16655124650444744,
+          "ce": -0.21302465995235087,
+          "ci": [
+            -0.3714658669633226,
+            0.009281322965318766
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 3,
+          "n": 16,
+          "dates": 8,
+          "mean": -0.038591066590881976,
+          "ce": -0.10240305066528332,
+          "ci": [
+            -0.2917576953372891,
+            0.166547202067211
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 4,
+          "n": 16,
+          "dates": 8,
+          "mean": -0.1945781745075026,
+          "ce": -0.36442509157649594,
+          "ci": [
+            -0.6158016557863941,
+            0.14477756346135143
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 5,
+          "n": 0,
+          "dates": 0,
+          "mean": null,
+          "ce": null,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 1,
+          "n": 16,
+          "dates": 8,
+          "mean": -0.11622634096497782,
+          "ce": -0.16839246089155813,
+          "ci": [
+            -0.3207462731716102,
+            0.07763811518478042
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 2,
+          "n": 16,
+          "dates": 8,
+          "mean": -0.001742121243514038,
+          "ce": -0.05589399826867769,
+          "ci": [
+            -0.22391106397270685,
+            0.18163992408178806
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 3,
+          "n": 16,
+          "dates": 8,
+          "mean": -0.22317056684520775,
+          "ce": -0.3827794075762969,
+          "ci": [
+            -0.6317334510787609,
+            0.12328764708975222
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 4,
+          "n": 0,
+          "dates": 0,
+          "mean": null,
+          "ce": null,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 5,
+          "n": 0,
+          "dates": 0,
+          "mean": null,
+          "ce": null,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 1,
+          "hold": 1,
+          "n": 12,
+          "dates": 6,
+          "mean": -0.1519481794460633,
+          "ce": -0.17072862185129245,
+          "ci": [
+            -0.31217014172424734,
+            -0.027314987317729005
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 1,
+          "hold": 2,
+          "n": 12,
+          "dates": 6,
+          "mean": -0.02418380643814216,
+          "ce": -0.04249377494914963,
+          "ci": [
+            -0.18810394984527776,
+            0.07929637956775008
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 1,
+          "hold": 3,
+          "n": 12,
+          "dates": 6,
+          "mean": 0.047559988360847016,
+          "ce": 0.0077650772929165335,
+          "ci": [
+            -0.17927040412663273,
+            0.23635350289348167
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 1,
+          "hold": 4,
+          "n": 12,
+          "dates": 6,
+          "mean": -0.17244246567844065,
+          "ce": -0.3590197055052311,
+          "ci": [
+            -0.6079271582952298,
+            0.2616898146911677
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 1,
+          "hold": 5,
+          "n": 0,
+          "dates": 0,
+          "mean": null,
+          "ce": null,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 2,
+          "hold": 1,
+          "n": 12,
+          "dates": 6,
+          "mean": 0.05316016808069841,
+          "ce": 0.048132560770173693,
+          "ci": [
+            -0.019058153439021026,
+            0.14080304030583024
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 2,
+          "hold": 2,
+          "n": 12,
+          "dates": 6,
+          "mean": 0.11593796780147132,
+          "ce": 0.1019221620724684,
+          "ci": [
+            -0.016265225957530653,
+            0.25294381613337774
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 2,
+          "hold": 3,
+          "n": 12,
+          "dates": 6,
+          "mean": -0.19089775104267107,
+          "ce": -0.3698094727827459,
+          "ci": [
+            -0.6266530175102623,
+            0.2448575154249201
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 2,
+          "hold": 4,
+          "n": 0,
+          "dates": 0,
+          "mean": null,
+          "ce": null,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "entry": 2,
+          "hold": 5,
+          "n": 0,
+          "dates": 0,
+          "mean": null,
+          "ce": null,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 1,
+          "hold": 1,
+          "n": 4,
+          "dates": 2,
+          "mean": -0.11561989596133457,
+          "ce": -0.11572420486645585,
+          "ci": [
+            -0.13006375499930495,
+            -0.10117603692336417
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 1,
+          "hold": 2,
+          "n": 4,
+          "dates": 2,
+          "mean": -0.5936535667033633,
+          "ce": -0.5985243527259417,
+          "ci": [
+            -0.6924331125836505,
+            -0.49487402082307613
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 1,
+          "hold": 3,
+          "n": 4,
+          "dates": 2,
+          "mean": -0.29704423144606895,
+          "ce": -0.3746791078639792,
+          "ci": [
+            -0.696204880721235,
+            0.10211641782909704
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 1,
+          "hold": 4,
+          "n": 4,
+          "dates": 2,
+          "mean": -0.26098530099468836,
+          "ce": -0.380468120998824,
+          "ci": [
+            -0.7596167655065913,
+            0.23764616351721457
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 1,
+          "hold": 5,
+          "n": 0,
+          "dates": 0,
+          "mean": null,
+          "ce": null,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 2,
+          "hold": 1,
+          "n": 4,
+          "dates": 2,
+          "mean": -0.6243858681020065,
+          "ce": -0.6283854294755683,
+          "ci": [
+            -0.7138833136519658,
+            -0.5348884225520472
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 2,
+          "hold": 2,
+          "n": 4,
+          "dates": 2,
+          "mean": -0.3547823883784701,
+          "ce": -0.4191331381685818,
+          "ci": [
+            -0.7173920327155298,
+            0.007827255958589524
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 2,
+          "hold": 3,
+          "n": 4,
+          "dates": 2,
+          "mean": -0.31998901425281784,
+          "ce": -0.420709444834766,
+          "ci": [
+            -0.7763814723859622,
+            0.13640344388032652
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 2,
+          "hold": 4,
+          "n": 0,
+          "dates": 0,
+          "mean": null,
+          "ce": null,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "entry": 2,
+          "hold": 5,
+          "n": 0,
+          "dates": 0,
+          "mean": null,
+          "ce": null,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 1,
+          "n": 43,
+          "dates": 16,
+          "mean": 0.023294401119069552,
+          "ce": -0.021457602739103798,
+          "ci": [
+            -0.12502958357680757,
+            0.16895075800675685
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 2,
+          "n": 43,
+          "dates": 16,
+          "mean": 0.09973653714746855,
+          "ce": -0.0036797835050319527,
+          "ci": [
+            -0.12841439706494798,
+            0.32194092394160445
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 3,
+          "n": 43,
+          "dates": 16,
+          "mean": 0.1165404852071868,
+          "ce": -0.043721545183244004,
+          "ci": [
+            -0.1607118421297684,
+            0.3889990594565841
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 4,
+          "n": 43,
+          "dates": 16,
+          "mean": -0.005578005530230856,
+          "ce": -0.20096182680241048,
+          "ci": [
+            -0.32015357459744825,
+            0.3116421527531064
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 1,
+          "hold": 5,
+          "n": 43,
+          "dates": 16,
+          "mean": 0.14729999942722782,
+          "ce": -0.1251625393509861,
+          "ci": [
+            -0.23186625628844446,
+            0.5179266061175911
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 1,
+          "n": 42,
+          "dates": 16,
+          "mean": -0.0440451309512759,
+          "ce": -0.07719386147295593,
+          "ci": [
+            -0.17064683005088177,
+            0.07428666101275093
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 2,
+          "n": 42,
+          "dates": 16,
+          "mean": -0.023194656474577982,
+          "ce": -0.12435725636936912,
+          "ci": [
+            -0.23878569602467956,
+            0.2080445316956452
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 3,
+          "n": 42,
+          "dates": 16,
+          "mean": -0.1606256994387562,
+          "ce": -0.27396268039814053,
+          "ci": [
+            -0.41291439007233516,
+            0.07859448583849911
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 4,
+          "n": 42,
+          "dates": 16,
+          "mean": -0.00021349600202189012,
+          "ce": -0.19567717997452183,
+          "ci": [
+            -0.32404265926334314,
+            0.32110724124596285
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "entry": 2,
+          "hold": 5,
+          "n": 0,
+          "dates": 0,
+          "mean": null,
+          "ce": null,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 1,
+          "hold": 1,
+          "n": 20,
+          "dates": 7,
+          "mean": 0.10177922308741745,
+          "ce": 0.04023860003407931,
+          "ci": [
+            -0.16242326388525,
+            0.36105826992130136
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 1,
+          "hold": 2,
+          "n": 20,
+          "dates": 7,
+          "mean": 0.18279519967298938,
+          "ce": 0.077040335545695,
+          "ci": [
+            -0.16203451969994773,
+            0.5282577411747035
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 1,
+          "hold": 3,
+          "n": 20,
+          "dates": 7,
+          "mean": 0.03894364344830343,
+          "ce": -0.1263842130200381,
+          "ci": [
+            -0.409021572567379,
+            0.490738461726575
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 1,
+          "hold": 4,
+          "n": 20,
+          "dates": 7,
+          "mean": 0.17178179571311616,
+          "ce": -0.11039107632008105,
+          "ci": [
+            -0.39819802527366993,
+            0.7359863953802177
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 1,
+          "hold": 5,
+          "n": 20,
+          "dates": 7,
+          "mean": 0.32565169713174713,
+          "ce": 0.042944551321283164,
+          "ci": [
+            -0.2447784551343935,
+            0.8354762270814338
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 2,
+          "hold": 1,
+          "n": 20,
+          "dates": 7,
+          "mean": -0.033450159420099206,
+          "ce": -0.0659458353310376,
+          "ci": [
+            -0.21976113543437675,
+            0.16643627159566496
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 2,
+          "hold": 2,
+          "n": 20,
+          "dates": 7,
+          "mean": -0.1843025645754492,
+          "ce": -0.2415574170193786,
+          "ci": [
+            -0.4364831652401265,
+            0.07019660086209455
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 2,
+          "hold": 3,
+          "n": 20,
+          "dates": 7,
+          "mean": -0.1356727081517788,
+          "ce": -0.2484324739958288,
+          "ci": [
+            -0.48086832987567946,
+            0.23731199270196832
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 2,
+          "hold": 4,
+          "n": 20,
+          "dates": 7,
+          "mean": 0.014837175981833536,
+          "ce": -0.11708954492142776,
+          "ci": [
+            -0.36124322086012933,
+            0.3569277689419291
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "entry": 2,
+          "hold": 5,
+          "n": 0,
+          "dates": 0,
+          "mean": null,
+          "ce": null,
+          "ci": [
+            null,
+            null
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 1,
+          "hold": 1,
+          "n": 23,
+          "dates": 9,
+          "mean": -0.03774934930075659,
+          "ce": -0.06694292060537688,
+          "ci": [
+            -0.18941031717216028,
+            0.13578926625865936
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 1,
+          "hold": 2,
+          "n": 23,
+          "dates": 9,
+          "mean": 0.035135355183174594,
+          "ce": -0.0622460453090361,
+          "ci": [
+            -0.2660937498870162,
+            0.3509586157049552
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 1,
+          "hold": 3,
+          "n": 23,
+          "dates": 9,
+          "mean": 0.17689358435298497,
+          "ce": 0.02565561609084588,
+          "ci": [
+            -0.20106448260081028,
+            0.4717090124172552
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 1,
+          "hold": 4,
+          "n": 23,
+          "dates": 9,
+          "mean": -0.14352451760838966,
+          "ce": -0.2661388990163762,
+          "ci": [
+            -0.4771049320136031,
+            0.16896129278449518
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 1,
+          "hold": 5,
+          "n": 23,
+          "dates": 9,
+          "mean": 0.008582012323712826,
+          "ce": -0.23880435319259652,
+          "ci": [
+            -0.48111508015652277,
+            0.46666548144359127
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 2,
+          "hold": 1,
+          "n": 22,
+          "dates": 9,
+          "mean": -0.052285664364413335,
+          "ce": -0.08585568657128073,
+          "ci": [
+            -0.22671999893228179,
+            0.10518133369288558
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 2,
+          "hold": 2,
+          "n": 22,
+          "dates": 9,
+          "mean": 0.10211149427054406,
+          "ce": -0.02264302360109527,
+          "ci": [
+            -0.23804550355981305,
+            0.38500692867363234
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 2,
+          "hold": 3,
+          "n": 22,
+          "dates": 9,
+          "mean": -0.18003358155084978,
+          "ce": -0.2933784643904973,
+          "ci": [
+            -0.4972841259427363,
+            0.12202568609471405
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 2,
+          "hold": 4,
+          "n": 22,
+          "dates": 9,
+          "mean": -0.011919574211687175,
+          "ce": -0.25279791212531544,
+          "ci": [
+            -0.48624679916825364,
+            0.44622138883337953
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "entry": 2,
+          "hold": 5,
+          "n": 0,
+          "dates": 0,
+          "mean": null,
+          "ce": null,
+          "ci": [
+            null,
+            null
+          ]
+        }
+      ],
+      "survival": [
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "age": 2,
+          "at_risk": 5,
+          "observed": 5,
+          "fail": 0,
+          "censored": 0,
+          "survival": 1.0,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "age": 3,
+          "at_risk": 5,
+          "observed": 5,
+          "fail": 0,
+          "censored": 0,
+          "survival": 1.0,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "age": 4,
+          "at_risk": 5,
+          "observed": 5,
+          "fail": 0,
+          "censored": 0,
+          "survival": 1.0,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "age": 5,
+          "at_risk": 5,
+          "observed": 0,
+          "fail": 0,
+          "censored": 5,
+          "survival": null,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "age": 2,
+          "at_risk": 5,
+          "observed": 5,
+          "fail": 0,
+          "censored": 0,
+          "survival": 1.0,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "age": 3,
+          "at_risk": 5,
+          "observed": 5,
+          "fail": 0,
+          "censored": 0,
+          "survival": 1.0,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "age": 4,
+          "at_risk": 5,
+          "observed": 5,
+          "fail": 0,
+          "censored": 0,
+          "survival": 1.0,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "age": 5,
+          "at_risk": 5,
+          "observed": 0,
+          "fail": 0,
+          "censored": 5,
+          "survival": null,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "age": 2,
+          "at_risk": 0,
+          "observed": 0,
+          "fail": 0,
+          "censored": 0,
+          "survival": null,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "age": 3,
+          "at_risk": 0,
+          "observed": 0,
+          "fail": 0,
+          "censored": 0,
+          "survival": null,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "age": 4,
+          "at_risk": 0,
+          "observed": 0,
+          "fail": 0,
+          "censored": 0,
+          "survival": null,
+          "half_life_age": null
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "age": 5,
+          "at_risk": 0,
+          "observed": 0,
+          "fail": 0,
+          "censored": 0,
+          "survival": null,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "age": 2,
+          "at_risk": 21,
+          "observed": 21,
+          "fail": 3,
+          "censored": 0,
+          "survival": 0.8571428571428572,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "age": 3,
+          "at_risk": 18,
+          "observed": 18,
+          "fail": 3,
+          "censored": 0,
+          "survival": 0.7142857142857144,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "age": 4,
+          "at_risk": 15,
+          "observed": 15,
+          "fail": 4,
+          "censored": 0,
+          "survival": 0.523809523809524,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "age": 5,
+          "at_risk": 11,
+          "observed": 11,
+          "fail": 0,
+          "censored": 0,
+          "survival": 0.523809523809524,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "age": 2,
+          "at_risk": 11,
+          "observed": 11,
+          "fail": 1,
+          "censored": 0,
+          "survival": 0.9090909090909091,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "age": 3,
+          "at_risk": 10,
+          "observed": 10,
+          "fail": 3,
+          "censored": 0,
+          "survival": 0.6363636363636364,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "age": 4,
+          "at_risk": 7,
+          "observed": 7,
+          "fail": 0,
+          "censored": 0,
+          "survival": 0.6363636363636364,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "age": 5,
+          "at_risk": 7,
+          "observed": 7,
+          "fail": 0,
+          "censored": 0,
+          "survival": 0.6363636363636364,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "age": 2,
+          "at_risk": 10,
+          "observed": 10,
+          "fail": 2,
+          "censored": 0,
+          "survival": 0.8,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "age": 3,
+          "at_risk": 8,
+          "observed": 8,
+          "fail": 0,
+          "censored": 0,
+          "survival": 0.8,
+          "half_life_age": null
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "age": 4,
+          "at_risk": 8,
+          "observed": 8,
+          "fail": 4,
+          "censored": 0,
+          "survival": 0.4,
+          "half_life_age": 4
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "age": 5,
+          "at_risk": 4,
+          "observed": 4,
+          "fail": 0,
+          "censored": 0,
+          "survival": 0.4,
+          "half_life_age": 4
+        }
+      ],
+      "latency": [
+        {
+          "structure": "CALENDAR",
+          "family": "ALL",
+          "n": 14,
+          "dates": 6,
+          "mean_delta": -0.020424517653524238,
+          "ci": [
+            -0.08288101908614622,
+            0.05642471883182266
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "CPI",
+          "n": 10,
+          "dates": 4,
+          "mean_delta": -0.019164385076911913,
+          "ci": [
+            -0.10180688922912207,
+            0.07853581321884208
+          ]
+        },
+        {
+          "structure": "CALENDAR",
+          "family": "NFP",
+          "n": 4,
+          "dates": 2,
+          "mean_delta": -0.022944782806748887,
+          "ci": [
+            -0.08017659166472724,
+            0.03428702605122946
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ALL",
+          "n": 42,
+          "dates": 16,
+          "mean_delta": -0.2821404609122263,
+          "ci": [
+            -0.5004962381960153,
+            -0.08040904454407034
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "ECB",
+          "n": 20,
+          "dates": 7,
+          "mean_delta": -0.17461635160008218,
+          "ci": [
+            -0.375033298842847,
+            0.014742856028103874
+          ]
+        },
+        {
+          "structure": "DEBIT",
+          "family": "FOMC",
+          "n": 22,
+          "dates": 9,
+          "mean_delta": -0.3657703237105606,
+          "ci": [
+            -0.7126821117732359,
+            -0.057721854256239144
+          ]
+        }
+      ]
+    }
+  }
+}

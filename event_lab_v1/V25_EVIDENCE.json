@@ -1,0 +1,30 @@
+{
+  "version": "2.5",
+  "output_sha256": {
+    "report.json": "92424684ba173d3108eca2e548a526ea17de0481a78d07ef6414d06fa9f8fdb6",
+    "audit.csv": "eb772d2342c1e152c5fb1a9ef103f2eb8e756ccf0f2607ed3bf9b403991d05c0",
+    "selections.csv": "9edb05ad71d5433241d60cecc0e04b2ec616a38d52cda3d58e41cc35bfb64c55"
+  },
+  "snapshot_sha256": {
+    "report.json": "92424684ba173d3108eca2e548a526ea17de0481a78d07ef6414d06fa9f8fdb6",
+    "selections.csv": "9edb05ad71d5433241d60cecc0e04b2ec616a38d52cda3d58e41cc35bfb64c55"
+  },
+  "mac_v24": {
+    "host": "Darwin",
+    "tests": 121,
+    "widget_callbacks": "PASS",
+    "evidence": "CHECKED",
+    "trades": 43,
+    "pnl": 1858.2251995162624,
+    "browser": "pending",
+    "model": "NOT_TESTED"
+  },
+  "verification": {
+    "tests": 128,
+    "baseline_prefix": "V25_BASELINE_AND_PREFIX_PASS 150 438 178",
+    "notebook_cells": "17,19,20 PASS via direct Python cells (not browser)",
+    "sync": "local Git integration tests PASS: detached release, dirty checkout preserved, drift preserved, advancing new commit",
+    "mac_sync_agent": "NOT_INSTALLED",
+    "real_model": "NOT_TESTED"
+  }
+}
