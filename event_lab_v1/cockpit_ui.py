@@ -25,11 +25,12 @@ class Cockpit:
     def __init__(self,state=None):
         self.state=Path(state or os.environ.get("EVENTLAB_STATE",Path.home()/".ztrader-eventlab")).expanduser().resolve()
         self.jobs=None;self.last=None;self.catalog_entries=[]
-        self.snapshot=self.state==Path(__file__).resolve().parent/"snapshots/v23"
+        self.snapshot=self.state.is_relative_to(Path(__file__).resolve().parent/"snapshots")
         self.catalog_state=Path(os.environ.get("EVENTLAB_STATE",Path.home()/".ztrader-eventlab")).expanduser().resolve() if self.snapshot else self.state
+        v24=available(self.state,REGISTRY["24/DEBIT/E1_H3"])
         v23=available(self.state,REGISTRY["23/DEBIT/DEPTH"])
         options=[(s.title+(" [data missing]" if not available(self.state,s) else ""),s.id) for s in REGISTRY.values()]
-        self.strategy=W.Dropdown(options=options,value="23/DEBIT/DEPTH" if v23 else "22/DEBIT/ROBUST",description="策略",layout=W.Layout(width="100%"))
+        self.strategy=W.Dropdown(options=options,value="24/DEBIT/E1_H3" if v24 else "23/DEBIT/DEPTH" if v23 else "22/DEBIT/ROBUST",description="策略",layout=W.Layout(width="100%"))
         self.start=W.DatePicker(description="开始",value=date(2023,1,1));self.end=W.DatePicker(description="结束",value=date(2025,12,31))
         self.tickers=W.SelectMultiple(options=TICKERS,value=TICKERS,description="资产",rows=3)
         self.families=W.SelectMultiple(options=FAMILIES,value=FAMILIES,description="事件",rows=5)
@@ -39,14 +40,14 @@ class Cockpit:
         self.run=W.Button(description="运行历史筛选",button_style="success",icon="play");self.check=W.Button(description="核查证据",icon="check")
         self.save=W.Button(description="保存研究预设",icon="save");self.presets=W.Dropdown(description="已保存",options=[]);self.load=W.Button(description="加载预设")
         self.result=W.HTML();self.detail=W.Output();self.notice=W.HTML();self.frozen=W.HTML();self.status=W.HTML()
-        self.compare_ids=W.SelectMultiple(options=options,value=("23/DEBIT/BASE","23/DEBIT/DEPTH") if v23 else ("22/DEBIT/BASE","22/DEBIT/ROBUST"),rows=7,layout=W.Layout(width="99%"))
+        self.compare_ids=W.SelectMultiple(options=options,value=("24/DEBIT/E1_H3","24/DEBIT/STOPPING") if v24 else ("23/DEBIT/BASE","23/DEBIT/DEPTH") if v23 else ("22/DEBIT/BASE","22/DEBIT/ROBUST"),rows=7,layout=W.Layout(width="99%"))
         self.compare_btn=W.Button(description="同参数比较",button_style="info");self.compare_out=W.Output()
         self.query=W.Text(description="搜索",placeholder="Calendar, volatility, QSI-...",layout=W.Layout(width="100%"));self.search_btn=W.Button(description="读取最新本地索引")
         self.cat_out=W.Output();self.cat_choice=W.Dropdown(description="源码",options=[],layout=W.Layout(width="100%"));self.preview_btn=W.Button(description="只读源码预览")
         self.code=W.Textarea(layout=W.Layout(width="100%",height="250px"),disabled=True)
-        self.ver=W.Dropdown(description="报告版本",options=[(f"V{v//10}.{v%10}",v) for v in range(12,24)],value=23 if v23 else 22)
+        self.ver=W.Dropdown(description="报告版本",options=[(f"V{v//10}.{v%10}",v) for v in range(12,25)],value=24 if v24 else 23 if v23 else 22)
         self.report_btn=W.Button(description="读取报告");self.report_out=W.Textarea(layout=W.Layout(width="100%",height="290px"),disabled=True)
-        self.job=W.Dropdown(description="冻结回测",options=[("V2.0 离线",20),("V2.1 离线",21),("V2.2 重新统计",22),("V2.3 重新统计",23)],value=23 if v23 else 22)
+        self.job=W.Dropdown(description="冻结回测",options=[("V2.0 离线",20),("V2.1 离线",21),("V2.2 重新统计",22),("V2.3 重新统计",23),("V2.4 冻结路径重新统计",24)],value=24 if v24 else 23 if v23 else 22)
         self.job_btn=W.Button(description="明确启动冻结回测",button_style="warning");self.poll=W.Button(description="刷新运行状态");self.job_out=W.Textarea(disabled=True,layout=W.Layout(width="100%",height="180px"))
         self.question=W.Textarea(description="研究问题",placeholder="例如：这个策略盈利主要来自哪里？证据是否完整？",layout=W.Layout(width="100%",height="85px"))
         self.ask=W.Button(description="本地证据核查",button_style="success")

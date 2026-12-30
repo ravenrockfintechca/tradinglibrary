@@ -12,7 +12,7 @@ class CockpitTests(unittest.TestCase):
         (p/"report.json").write_text("{}")
         (self.root/"catalog.json").write_text(json.dumps({"status":"SYNCED","count":1,"entries":[{"catalog_id":"QSI-001","name":"Calendar Spread","source_sha":"a"*40,"code_path":"strategy.py","executable":True}]}))
     def tearDown(self):self.tmp.cleanup()
-    def test_registry(self):self.assertEqual(len(REGISTRY),44)
+    def test_registry(self):self.assertEqual(len(REGISTRY),56)
     def test_research_filter(self):
         r,d=evaluate(self.root,"22/DEBIT/ROBUST",Params(extra_cost_per_leg_side=1))
         self.assertEqual(r["metrics"]["net_pnl"],46);self.assertEqual(r["metrics"]["unresolved"],1);self.assertEqual(r["metrics"]["loss_of_debit_stress_pnl"],-58)

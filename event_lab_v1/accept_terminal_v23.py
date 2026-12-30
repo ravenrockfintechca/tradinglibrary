@@ -9,7 +9,7 @@ def main():
     state=a.state if available(a.state,REGISTRY[sid]) else snapshot
     result={"host":platform.system(),"local_data":str(state)==str(a.state),"state":str(state),"catalog_present":(a.state/"catalog.json").is_file(),"model":"NOT_TESTED","browser_render":"USER_CONFIRMATION_REQUIRED"}
     from cockpit_ui import Cockpit
-    c=Cockpit(state);c.run.click();assert c.last is not None
+    c=Cockpit(state);c.strategy.value=sid;c.run.click();assert c.last is not None
     r,_=evaluate(state,sid,Params());assert abs(c.last["metrics"]["net_pnl"]-r["metrics"]["net_pnl"])<1e-8
     c.check.click();c.ask.click();assert "SHA256" in c.answer.value
     assert "application/vnd.jupyter.widget-view+json" in c.panel._repr_mimebundle_()
