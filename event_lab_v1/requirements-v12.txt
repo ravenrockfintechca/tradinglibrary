@@ -1,0 +1,2 @@
+-r requirements-v11.txt
+pyarrow>=15,<26
