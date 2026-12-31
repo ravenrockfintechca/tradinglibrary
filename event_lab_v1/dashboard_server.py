@@ -37,6 +37,39 @@ def parse_params(body):
     return Params(**p)
 def dispatch(state,sync_base,path,body):
     if path=="/api/overview":return overview(state,sync_base)
+    if path=="/api/ide-list":
+        from strategy_ide_v33 import list_revisions,TEMPLATE,PHASES
+        return {"revisions":list_revisions(state),"template":TEMPLATE,"phases":PHASES,"sync":safe_read(state/"strategy-ide-v33/sync.json"),"broker":safe_read(state/"strategy-ide-v33/paper.json"),"coding":safe_read(state/"strategy-ide-v33/coding.json")}
+    if path=="/api/ide-run":
+        from strategy_ide_v33 import simulate,record
+        return record(state,simulate(state,body["strategy"],body["phase"]))
+    if path=="/api/ide-save":
+        from strategy_ide_v33 import store,simulate
+        r=simulate(state,body["strategy"],"development")
+        sid,_=store(state,body["strategy"])
+        if body.get("publish") is True:
+            from strategy_git_v33 import queue,sync
+            queue(state,body["strategy"]);status=sync(state)
+        else:status={"status":"LOCAL_ONLY"}
+        return {"id":sid,"git":status,"development":r["metrics"]}
+    if path=="/api/ide-sync":
+        from strategy_git_v33 import sync
+        return sync(state)
+    if path=="/api/ide-coding":
+        from coding_copilot_v33 import propose,challenge
+        if body.get("challenge") is True:
+            r=challenge(body["url"],body["model"],body.get("confirmed"))
+            (state/"strategy-ide-v33").mkdir(parents=True,exist_ok=True)
+            atomic(state/"strategy-ide-v33/coding.json",{k:v for k,v in r.items() if k!="source"})
+            return r
+        return propose(body["url"],body["model"],body["question"],body["source"],body.get("confirmed"))
+    if path=="/api/paper-accept":
+        from broker_v32 import paper_probe
+        r=paper_probe(body["profile"],body["account"],body.get("confirmed"))
+        (state/"strategy-ide-v33").mkdir(parents=True,exist_ok=True)
+        atomic(state/"strategy-ide-v33/paper.json",r)
+        return r
+
     if path=="/api/runtime-audit":return safe_read(state/"runtime-audit-v313.json") or {"status":"NOT_RUN"}
     if path=="/api/broker-probe":
         from broker_v32 import probe
@@ -130,7 +163,7 @@ def serve(state,sync_base,port=8893,open_browser=True):
                 n=int(self.headers.get("Content-Length","0"))
                 if not 0<n<=65536 or self.headers.get("Content-Type","").split(";")[0]!="application/json":raise ValueError("invalid body")
                 body=json.loads(self.rfile.read(n));self.send(200,dispatch(state,sync_base,urlsplit(self.path).path,body))
-            except (ValueError,KeyError,TypeError,FileNotFoundError) as e:self.send(400,{"error":str(e)[:350]})
+            except (ValueError,KeyError,TypeError,FileNotFoundError,SyntaxError,ArithmeticError) as e:self.send(400,{"error":str(e)[:350]})
             except Exception as e:self.send(503,{"error":type(e).__name__+": operation unavailable"})
     try:http=ThreadingHTTPServer(("127.0.0.1",port),Handler)
     except OSError as e:

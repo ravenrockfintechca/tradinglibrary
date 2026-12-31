@@ -59,6 +59,9 @@ def audit(state,model_url=None,model=None):
          "historical_inputs":{"status":ds.get("status"),**{k:ds.get(k) for k in ("macro_verified","archive_verified","rows_reconciled")},"scope":"Pinned archives, not daily new historical option quotes."}}
     try:
         api=dashboard(base);o=api("overview");cat=api("catalog");v=api("v31");multi=api("multiasset");eq=api("equity-search",{"query":"AAPL"})
+        try:
+            ide=api("ide-list");out["strategy_ide"]={"revisions":len(ide.get("revisions",[])),"sync":ide.get("sync"),"paper":ide.get("broker"),"coding":ide.get("coding")}
+        except Exception as e:out["strategy_ide"]={"status":"UNAVAILABLE","error":type(e).__name__}
         gate=o.get("data_acceptance",{});strategies=o.get("strategies",[])
         ok=(o.get("release")==code and not o.get("restart_required") and gate.get("status")=="PASS" and gate.get("code_release")==code and gate.get("data_commit")==data and gate.get("fingerprint")==ds.get("fingerprint") and gate.get("os")=="Darwin" and gate.get("checked_rows")==64 and gate.get("summary")==gate.get("failed")==0 and len(strategies)==len({s["id"] for s in strategies})==64 and all(s.get("available") for s in strategies))
         out["dashboard"]={"status":"PASS" if ok else "UNVERIFIED","release":o.get("release"),"strategies":len(strategies),"checked":gate.get("checked_rows"),"summary":gate.get("summary"),"failed":gate.get("failed")}
@@ -66,8 +69,8 @@ def audit(state,model_url=None,model=None):
         try:
             for line in git("ls-remote","--heads",REMOTE).splitlines():
                 sha,ref=line.split("\t");refs[ref.removeprefix("refs/heads/")]=sha
-            latest=select_daily(refs,today);aligned=(latest==local.get("qsi_ref") and refs[latest]==local.get("qsi_sha")==cat.get("qsi_sha") and refs["main"]==local.get("main_sha")==cat.get("main_sha") and local.get("count")==cat.get("count")==len(local.get("entries",[])) and local.get("status")==cat.get("status")=="SYNCED" and local.get("asof_jst")==today and fresh(local.get("synced_at_utc"),86400,now))
-            out["catalog"]={"status":"PASS" if aligned else "STALE_OR_MISMATCH","count":cat.get("count"),"qsi_ref":latest,"qsi_sha":cat.get("qsi_sha"),"scope":"Research catalog, not additional executable strategies"}
+            latest=select_daily(refs,today);aligned=(latest==local.get("qsi_ref") and refs[latest]==local.get("qsi_sha")==cat.get("qsi_sha") and refs["main"]==local.get("main_sha")==cat.get("main_sha") and local.get("count")==cat.get("count")==len(local.get("entries",[])) and local.get("status")==cat.get("status") and local.get("status") in ("SYNCED","STALE_RESEARCH") and fresh(local.get("synced_at_utc"),86400,now))
+            out["catalog"]={"status":("PASS" if latest.endswith(today) and local.get("status")=="SYNCED" else "WAITING_DAILY_RESEARCH") if aligned else "STALE_OR_MISMATCH","count":cat.get("count"),"qsi_ref":latest,"qsi_sha":cat.get("qsi_sha"),"scope":"Research catalog, not additional executable strategies"}
         except Exception as e:out["catalog"]={"status":"BLOCKED","error":type(e).__name__}
         f=v.get("fundamentals",{});c=v.get("chains",{});m=multi.get("scan",{});u=read(state/"multiasset_v30/universe.json")
         source=read(state/"fundamentals_v31/latest.json");file=state/"fundamentals_v31/latest.json"

@@ -1,0 +1,167 @@
+{
+  "scope": "Cloud actual pinned archive simulation; source hashes verified; not Mac or independent prospective test",
+  "results": [
+    {
+      "status": "HISTORICAL_RESEARCH_ONLY",
+      "strategy_id": "29eccfc66259a69ae370a75b1fc96148c3fd6cff357d605ae43ec3f0becfaa33",
+      "phase": "development",
+      "ticker": "SPY",
+      "start": "2016-01-04",
+      "end": "2022-12-30",
+      "bars": 1762,
+      "metrics": {
+        "total_return": 0.22941673434762122,
+        "benchmark_return": 1.1590527041464131,
+        "max_drawdown": -0.29271063870864933,
+        "sharpe": 0.2880820170765452,
+        "position_changes": 18
+      },
+      "data": {
+        "git_blob_sha1": "4c22934a77ba09ced10fd1c413b5d8c9e0cb4a8d",
+        "bytes": 252066
+      },
+      "price_basis": "adjusted_close",
+      "cost_bps": 5.0,
+      "scope": "Historical close simulation (price basis reported; raw close excludes dividends and may reflect corporate actions), previous-close decision, next-close execution; long/cash, modeled costs, no fills/quotes or independent prospective qualification. Prior research may have seen test period."
+    },
+    {
+      "status": "HISTORICAL_RESEARCH_ONLY",
+      "strategy_id": "29eccfc66259a69ae370a75b1fc96148c3fd6cff357d605ae43ec3f0becfaa33",
+      "phase": "historical_test",
+      "ticker": "SPY",
+      "start": "2023-01-03",
+      "end": "2025-12-12",
+      "bars": 740,
+      "metrics": {
+        "total_return": 0.6004810884245995,
+        "benchmark_return": 0.8570617808466032,
+        "max_drawdown": -0.093012252622648,
+        "sharpe": 1.424135365716564,
+        "position_changes": 8
+      },
+      "data": {
+        "git_blob_sha1": "4c22934a77ba09ced10fd1c413b5d8c9e0cb4a8d",
+        "bytes": 252066
+      },
+      "price_basis": "adjusted_close",
+      "cost_bps": 5.0,
+      "scope": "Historical close simulation (price basis reported; raw close excludes dividends and may reflect corporate actions), previous-close decision, next-close execution; long/cash, modeled costs, no fills/quotes or independent prospective qualification. Prior research may have seen test period."
+    },
+    {
+      "status": "HISTORICAL_RESEARCH_ONLY",
+      "strategy_id": "22a2147b8516b7beb5c17dbfcbe749b30acb865d714fc663cfdd39ab550b0e54",
+      "phase": "development",
+      "ticker": "QQQ",
+      "start": "2016-01-04",
+      "end": "2022-12-30",
+      "bars": 1762,
+      "metrics": {
+        "total_return": 0.9051309307515922,
+        "benchmark_return": 1.5721999254788508,
+        "max_drawdown": -0.2855937209891124,
+        "sharpe": 0.6085118077116671,
+        "position_changes": 14
+      },
+      "data": {
+        "bytes": 332454,
+        "git_blob_sha1": "f3a892bc4c88c692900b5c0071322c6db408996a"
+      },
+      "price_basis": "adjusted_close",
+      "cost_bps": 5.0,
+      "scope": "Historical close simulation (price basis reported; raw close excludes dividends and may reflect corporate actions), previous-close decision, next-close execution; long/cash, modeled costs, no fills/quotes or independent prospective qualification. Prior research may have seen test period."
+    },
+    {
+      "status": "HISTORICAL_RESEARCH_ONLY",
+      "strategy_id": "22a2147b8516b7beb5c17dbfcbe749b30acb865d714fc663cfdd39ab550b0e54",
+      "phase": "historical_test",
+      "ticker": "QQQ",
+      "start": "2023-01-03",
+      "end": "2025-12-15",
+      "bars": 741,
+      "metrics": {
+        "total_return": 0.812745212502223,
+        "benchmark_return": 1.3468752088694274,
+        "max_drawdown": -0.1355773818991559,
+        "sharpe": 1.3289181665651697,
+        "position_changes": 6
+      },
+      "data": {
+        "bytes": 332454,
+        "git_blob_sha1": "f3a892bc4c88c692900b5c0071322c6db408996a"
+      },
+      "price_basis": "adjusted_close",
+      "cost_bps": 5.0,
+      "scope": "Historical close simulation (price basis reported; raw close excludes dividends and may reflect corporate actions), previous-close decision, next-close execution; long/cash, modeled costs, no fills/quotes or independent prospective qualification. Prior research may have seen test period."
+    },
+    {
+      "status": "HISTORICAL_RESEARCH_ONLY",
+      "strategy_id": "e262314dd91b555420c7b2be92f554d4a6c267bb467d13e9a5fa062860ad7e59",
+      "phase": "development",
+      "ticker": "IWM",
+      "start": "2016-01-04",
+      "end": "2022-12-30",
+      "bars": 1762,
+      "metrics": {
+        "total_return": -0.024651303950901093,
+        "benchmark_return": 0.5849468230160895,
+        "max_drawdown": -0.33175242811198236,
+        "sharpe": 0.05168623510597562,
+        "position_changes": 30
+      },
+      "data": {
+        "bytes": 257707,
+        "git_blob_sha1": "669baaa4078bfdc82f94f2178e8c0b215b5afcf9"
+      },
+      "price_basis": "raw_close_PRICE_RETURN_ONLY",
+      "cost_bps": 5.0,
+      "scope": "Historical close simulation (price basis reported; raw close excludes dividends and may reflect corporate actions), previous-close decision, next-close execution; long/cash, modeled costs, no fills/quotes or independent prospective qualification. Prior research may have seen test period."
+    },
+    {
+      "status": "HISTORICAL_RESEARCH_ONLY",
+      "strategy_id": "e262314dd91b555420c7b2be92f554d4a6c267bb467d13e9a5fa062860ad7e59",
+      "phase": "historical_test",
+      "ticker": "IWM",
+      "start": "2023-01-03",
+      "end": "2025-12-15",
+      "bars": 741,
+      "metrics": {
+        "total_return": 0.009012157532771514,
+        "benchmark_return": 0.452883506343714,
+        "max_drawdown": -0.2349068269640835,
+        "sharpe": 0.09955507852264293,
+        "position_changes": 14
+      },
+      "data": {
+        "bytes": 257707,
+        "git_blob_sha1": "669baaa4078bfdc82f94f2178e8c0b215b5afcf9"
+      },
+      "price_basis": "raw_close_PRICE_RETURN_ONLY",
+      "cost_bps": 5.0,
+      "scope": "Historical close simulation (price basis reported; raw close excludes dividends and may reflect corporate actions), previous-close decision, next-close execution; long/cash, modeled costs, no fills/quotes or independent prospective qualification. Prior research may have seen test period."
+    }
+  ],
+  "engineering": {
+    "tests": 180,
+    "real_http_runs": 6,
+    "real_http_local_revisions": 3,
+    "private_examples_readback": 3,
+    "private_branch": "research/event-lab-user-strategies-v33",
+    "private_head": "6fa67bdc380d6559f8d4b1019833634057f54e87"
+  },
+  "owner_mac_prior": {
+    "release": "89dc915ba599001d01eda20c9e7e8dcc0c47752d",
+    "at_utc": "2026-12-31T16:24:30.966708+00:00",
+    "launchd": "PASS",
+    "remote_auth": "PASS",
+    "existing_strategies": 64,
+    "macro": 245,
+    "archive": 33,
+    "rows_reconciled": 32,
+    "ib_async": "3.1.0 installed",
+    "model_endpoints": "all 4 unreachable",
+    "broker_handshake": "not yet evidenced"
+  },
+  "v33_mac": "PENDING",
+  "v33_model": "PENDING",
+  "v33_broker": "PENDING"
+}

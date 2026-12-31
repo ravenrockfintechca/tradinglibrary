@@ -99,6 +99,13 @@ def sync(repo,base,check_origin=True,floor=FLOOR):
         except Exception as e:
             # Do not leak credentials from subprocess output.
             result=dict(status="BLOCKED",error=f"{type(e).__name__}: {str(e)[:300]}",at=datetime.now(timezone.utc).isoformat())
+        if result.get("status")=="SYNCED":
+            ide=Path(result["release"])/"event_lab_v1/strategy_git_v33.py"
+            if ide.is_file():
+                try:
+                    process=subprocess.run([sys.executable,str(ide),"--state",str(base.parent)],capture_output=True,text=True,timeout=240)
+                    result["ide_sync"]=json.loads(process.stdout)
+                except (ValueError,OSError,subprocess.TimeoutExpired):result["ide_sync"]={"status":"BLOCKED","error":"IDE sync unavailable"}
         stamp(base/"status.json",result)
         if result.get("status")=="SYNCED" and result.get("data_sync",{}).get("status")=="VERIFIED":
             try:
