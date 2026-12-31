@@ -72,6 +72,10 @@ def sync(repo,base,check_origin=True,floor=FLOOR):
                 except Exception:raise ValueError("current release metadata invalid")
                 git(repo,"merge-base","--is-ancestor",previous,commit)
             target=publish(repo,base,commit)
+            # Keep the dedicated installed helper in sync with verified releases.
+            installed=base/"tools/sync_notebooks.py";candidate=target/"event_lab_v1/sync_notebooks.py"
+            if installed.is_file() and not installed.is_symlink() and candidate.is_file() and sha(installed)!=sha(candidate):
+                atomic(installed,candidate.read_bytes())
             result=dict(status="SYNCED",commit=commit,release=str(target),notebooks=len(list((target/"event_lab_v1/notebooks").glob("*.ipynb"))),at=datetime.now(timezone.utc).isoformat())
         except Exception as e:
             # Do not leak credentials from subprocess output.
@@ -84,7 +88,7 @@ def install(repo,base):
     if not py.is_file():raise ValueError("existing .venv312 unavailable")
     helper=base/"tools/sync_notebooks.py";atomic(helper,Path(__file__).read_bytes())
     plist=Path.home()/"Library/LaunchAgents"/(LABEL+".plist")
-    spec=dict(Label=LABEL,ProgramArguments=[str(py),str(helper),"--repo",str(repo),"--base",str(base)],RunAtLoad=True,StartCalendarInterval=[dict(Hour=9,Minute=40),dict(Hour=10,Minute=40)],StandardOutPath=str(base/"sync.stdout.log"),StandardErrorPath=str(base/"sync.stderr.log"),EnvironmentVariables={"PATH":"/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"})
+    spec=dict(Label=LABEL,ProgramArguments=[str(py),str(helper),"--repo",str(repo),"--base",str(base)],RunAtLoad=True,StartInterval=3600,StartCalendarInterval=[dict(Hour=9,Minute=40),dict(Hour=10,Minute=40)],StandardOutPath=str(base/"sync.stdout.log"),StandardErrorPath=str(base/"sync.stderr.log"),EnvironmentVariables={"PATH":"/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"})
     # Only manage dedicated Notebook job. Do not modify QSI or data jobs.
     subprocess.run(["launchctl","bootout",f"gui/{os.getuid()}/{LABEL}"],capture_output=True)
     atomic(plist,plistlib.dumps(spec))

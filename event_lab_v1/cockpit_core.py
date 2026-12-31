@@ -100,8 +100,10 @@ class Params:
         if not self.tickers or not set(self.tickers)<=set(TICKERS) or not self.families or not set(self.families)<=set(FAMILIES):raise ValueError("invalid universe")
         vals=(self.extra_cost_per_leg_side,self.min_iv_premium_pp,self.max_signal_friction_pct)
         if not all(math.isfinite(x) and x>=0 for x in vals) or vals[0]>100 or vals[1]>100 or vals[2]>100:raise ValueError("invalid parameters")
-def evaluate(state,strategy_id,p=Params()):
-    p.validate();s=REGISTRY[strategy_id];state=data_state(state,s);d,files=raw_rows(state,strategy_id)
+def evaluate(state,strategy_id,p=Params(),*,row_source=None):
+    p.validate();s=REGISTRY[strategy_id]
+    if row_source is None:state=data_state(state,s);d,files=raw_rows(state,strategy_id)
+    else: d,files=row_source;d=d.copy()
     d=d[d["ticker"].isin(p.tickers)&d["family"].isin(p.families)&d["event"].ge(p.start)&d["exit"].le(p.end)].copy()
     pre=len(d)
     if p.min_iv_premium_pp>0:

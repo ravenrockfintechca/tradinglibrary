@@ -8,15 +8,26 @@ from cockpit_core import APP,REGISTRY,Params,available,data_state,evaluate,verif
 from cockpit_copilot import evidence,explain,models,ask_local
 from prospective_v26 import status as prospective_status,protocol
 from historical_v27 import summary, PINS
+from rows_v28 import route
+from integrity_v28 import output_pins
+from cockpit_core import sha
 ASSETS=APP/"dashboard"
 def safe_read(p):
     if not p.is_file():return {}
     if p.stat().st_size>30_000_000:raise ValueError("metadata too large")
     return json.loads(p.read_text())
+def strategy_state(state,s):
+    if s.version not in PINS:
+        checked=verify(APP/f"snapshots/v{s.version}",s.id)["status"]=="CHECKED"
+        return {**asdict(s),"available":checked,"summary_available":False,"source":"snapshot" if checked else "missing"}
+    pins=output_pins(s.version);base=state/f"backtest_v{s.version}"
+    names=[f"{t}_{k}.csv" for t in ("SPY","QQQ","IWM") for k in ("trades","audit")] if s.legacy else ["selections.csv"]
+    checked=all(n in pins and (base/n).is_file() and not (base/n).is_symlink() and sha(base/n)==pins[n] for n in names)
+    return {**asdict(s),"available":checked,"summary_available":True,"source":"local" if checked else "archived_report"}
 def overview(state,sync_base):
     sync=safe_read(sync_base/"status.json");catalog=safe_read(state/"catalog.json")
     release=os.environ.get("EVENTLAB_RELEASE_SHA","manual checkout")
-    return {"release":release,"sync":{k:sync.get(k) for k in ("status","commit","at","notebooks")},"restart_required":bool(sync.get("commit") and release!=sync["commit"]),"catalog":{k:catalog.get(k) for k in ("status","asof_jst","count","main_sha","qsi_sha")},"strategies":[{**asdict(s),"available":available(state,s),"summary_available":s.version in PINS,"source":"snapshot" if data_state(state,s).is_relative_to(APP/"snapshots") else "local" if available(state,s) else "missing"} for s in REGISTRY.values()],"forward":prospective_status(state/"prospective_v26/ledger.jsonl"),"shadow_v27":safe_read(state/"shadow_v27/status.json")}
+    return {"release":release,"sync":{k:sync.get(k) for k in ("status","commit","at","notebooks")},"restart_required":bool(sync.get("commit") and release!=sync["commit"]),"catalog":{k:catalog.get(k) for k in ("status","asof_jst","count","main_sha","qsi_sha")},"strategies":[strategy_state(state,s) for s in REGISTRY.values()],"forward":prospective_status(state/"prospective_v26/ledger.jsonl"),"shadow_v27":safe_read(state/"shadow_v27/status.json"),"collector_v28":safe_read(state/"collector_v28/status.json")}
 def parse_params(body):
     p=dict(body.get("params",{}))
     if "tickers" in p:p["tickers"]=tuple(p["tickers"])
@@ -30,17 +41,22 @@ def dispatch(state,sync_base,path,body):
     if path not in ("/api/evaluate","/api/copilot"):raise KeyError("unknown endpoint")
     sid=body["strategy"];p=parse_params(body)
     if path=="/api/evaluate":
-        if not available(state,REGISTRY[sid]) and REGISTRY[sid].version in PINS:return summary(sid,p)
-        r,q=evaluate(state,sid,p);v=verify(state,sid)
+        try:r,q,v=route(state,sid,p)
+        except (ValueError,KeyError,TypeError,FileNotFoundError) as exc:
+            if REGISTRY[sid].version not in PINS:raise
+            a=summary(sid,p);a["verification"]["local_row_status"]="UNAVAILABLE_OR_UNVERIFIED";a["verification"]["local_row_reason"]=str(exc)[:180];return a
         cols=[k for k in ("event","ticker","family","entry","exit","risk","adjusted_pnl","unit_return") if k in q]
         rows=json.loads(q[cols].tail(100).to_json(orient="records"))
         curve=[{"date":str(d),"value":float(y)} for d,y in q.groupby("exit").adjusted_pnl.sum().sort_index().cumsum().items()]
         return {"result":r,"verification":v,"trades":rows,"curve":curve}
-    if not available(state,REGISTRY[sid]) and REGISTRY[sid].version in PINS:
+    try:
+        r,q,v=route(state,sid,p)
+        b={"question":str(body.get("question",""))[:1000],"result":r,"verification":v,"boundary":"Research only; no orders, no certified alpha."}
+        answer="历史核验 / RESEARCH_ONLY / SHA256\n"+json.dumps(b,ensure_ascii=False)
+    except (ValueError,KeyError,TypeError,FileNotFoundError) as exc:
+        if REGISTRY[sid].version not in PINS:raise
         a=summary(sid,p);b={"question":str(body.get("question",""))[:1000],**a,"boundary":"Archived aggregate only; no row-level evidence or prospective certification."}
         answer="固定历史报告 / RESEARCH_ONLY\n"+json.dumps({"metrics":a["result"]["metrics"],"verification":a["verification"],"note":a["result"]["note"]},ensure_ascii=False)
-    else:
-        b=evidence(state,sid,p,str(body.get("question",""))[:1000]);answer=explain(b)
     if body.get("use_model") is True:
         if body.get("confirmed") is not True or "cloud" in str(body.get("model","")).lower():raise ValueError("Confirm existing self-hosted model route first")
         return {"evidence":answer,"answer":ask_local(body["url"],body["model"],b),"mode":"LOCAL_RESPONSE_UNVERIFIED_ROUTE"}
