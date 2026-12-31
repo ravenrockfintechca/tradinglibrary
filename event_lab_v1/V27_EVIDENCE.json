@@ -1,0 +1,468 @@
+{
+  "version": "2.7",
+  "tests": 141,
+  "local_http": {
+    "os": "Linux",
+    "registered": 64,
+    "checked_rows": 32,
+    "archive_summaries": 32,
+    "unverified": 0,
+    "Mac": "NOT_TESTED",
+    "Safari": "NOT_TESTED",
+    "model": "BLOCKED_HTTP_503"
+  },
+  "historical_legacy": {
+    "22/CALENDAR/BASE": {
+      "n": 16,
+      "event_dates": 8,
+      "net_pnl": 740.3999999999999,
+      "cum_debit": 4847.8,
+      "return_on_debit": 0.1527290729815586,
+      "win_rate": 0.8125,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 740.3999999999999,
+      "mean_unit_return": null
+    },
+    "22/CALENDAR/ROBUST": {
+      "n": 15,
+      "event_dates": 7,
+      "net_pnl": 699.0,
+      "cum_debit": 4584.5,
+      "return_on_debit": 0.15247028029228923,
+      "win_rate": 0.8,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 699.0,
+      "mean_unit_return": null
+    },
+    "22/CALENDAR/STRUCTURAL": {
+      "n": 3,
+      "event_dates": 1,
+      "net_pnl": 309.1999999999997,
+      "cum_debit": 1159.9,
+      "return_on_debit": 0.26657470471592354,
+      "win_rate": 1.0,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 309.1999999999997,
+      "mean_unit_return": null
+    },
+    "22/CALENDAR/CONDITIONAL": {
+      "n": 0,
+      "event_dates": 0,
+      "net_pnl": 0,
+      "cum_debit": null,
+      "return_on_debit": null,
+      "win_rate": null,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": null,
+      "mean_unit_return": null
+    },
+    "22/CALENDAR/STRICT": {
+      "n": 0,
+      "event_dates": 0,
+      "net_pnl": 0,
+      "cum_debit": null,
+      "return_on_debit": null,
+      "win_rate": null,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": null,
+      "mean_unit_return": null
+    },
+    "22/DEBIT/BASE": {
+      "n": 44,
+      "event_dates": 16,
+      "net_pnl": 1024.6000000000004,
+      "cum_debit": 7739.199999999999,
+      "return_on_debit": 0.13239094480049624,
+      "win_rate": 0.6363636363636364,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 1024.6000000000004,
+      "mean_unit_return": null
+    },
+    "22/DEBIT/ROBUST": {
+      "n": 43,
+      "event_dates": 16,
+      "net_pnl": 2140.2,
+      "cum_debit": 9189.9,
+      "return_on_debit": 0.23288610322201547,
+      "win_rate": 0.6511627906976745,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 2140.2,
+      "mean_unit_return": null
+    },
+    "22/DEBIT/STRUCTURAL": {
+      "n": 19,
+      "event_dates": 9,
+      "net_pnl": 593.6000000000003,
+      "cum_debit": 4027.6999999999994,
+      "return_on_debit": 0.14737939767112754,
+      "win_rate": 0.5263157894736842,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 593.6000000000003,
+      "mean_unit_return": null
+    },
+    "22/DEBIT/CONDITIONAL": {
+      "n": 0,
+      "event_dates": 0,
+      "net_pnl": 0,
+      "cum_debit": null,
+      "return_on_debit": null,
+      "win_rate": null,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": null,
+      "mean_unit_return": null
+    },
+    "22/DEBIT/STRICT": {
+      "n": 0,
+      "event_dates": 0,
+      "net_pnl": 0,
+      "cum_debit": null,
+      "return_on_debit": null,
+      "win_rate": null,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": null,
+      "mean_unit_return": null
+    },
+    "21/CALENDAR": {
+      "n": 38,
+      "event_dates": 23,
+      "net_pnl": 1011.2000000000005,
+      "cum_debit": 9734.4,
+      "return_on_debit": 0.10387902695595008,
+      "win_rate": 0.7368421052631579,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 1011.2000000000005,
+      "mean_unit_return": null
+    },
+    "21/DIAGONAL": {
+      "n": 60,
+      "event_dates": 29,
+      "net_pnl": -2144.9999999999986,
+      "cum_debit": 24137.0,
+      "return_on_debit": -0.08886771346894803,
+      "win_rate": 0.43333333333333335,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": -2144.9999999999986,
+      "mean_unit_return": null
+    },
+    "21/DEBIT": {
+      "n": 234,
+      "event_dates": 80,
+      "net_pnl": 298.6000000000038,
+      "cum_debit": 38715.2,
+      "return_on_debit": 0.007712732983427796,
+      "win_rate": 0.5256410256410257,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 298.6000000000038,
+      "mean_unit_return": null
+    },
+    "21/POOLED": {
+      "n": 0,
+      "event_dates": 0,
+      "net_pnl": 0,
+      "cum_debit": null,
+      "return_on_debit": null,
+      "win_rate": null,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": null,
+      "mean_unit_return": null
+    },
+    "21/PARTIAL": {
+      "n": 30,
+      "event_dates": 20,
+      "net_pnl": -241.00000000000017,
+      "cum_debit": 6308.0,
+      "return_on_debit": -0.03820545339251746,
+      "win_rate": 0.5333333333333333,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": -241.00000000000017,
+      "mean_unit_return": null
+    },
+    "21/BAYES_GATE": {
+      "n": 0,
+      "event_dates": 0,
+      "net_pnl": 0,
+      "cum_debit": null,
+      "return_on_debit": null,
+      "win_rate": null,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": null,
+      "mean_unit_return": null
+    },
+    "20/CALENDAR_SSVI": {
+      "n": 22,
+      "event_dates": 15,
+      "net_pnl": 270.80000000000075,
+      "cum_debit": 4886.599999999999,
+      "return_on_debit": 0.05541685425449203,
+      "win_rate": 0.6818181818181818,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 270.80000000000075,
+      "mean_unit_return": null
+    },
+    "20/DIAGONAL_SSVI": {
+      "n": 39,
+      "event_dates": 18,
+      "net_pnl": -2156.3999999999983,
+      "cum_debit": 14430.7,
+      "return_on_debit": -0.1494314205132113,
+      "win_rate": 0.3076923076923077,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": -2156.3999999999983,
+      "mean_unit_return": null
+    },
+    "20/DEBIT_BASE": {
+      "n": 44,
+      "event_dates": 16,
+      "net_pnl": 1024.6000000000004,
+      "cum_debit": 7739.199999999999,
+      "return_on_debit": 0.13239094480049624,
+      "win_rate": 0.6363636363636364,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 1024.6000000000004,
+      "mean_unit_return": null
+    },
+    "20/EQUAL_EXPERT": {
+      "n": 8,
+      "event_dates": 5,
+      "net_pnl": -146.8,
+      "cum_debit": 1582.3999999999999,
+      "return_on_debit": -0.09277047522750255,
+      "win_rate": 0.625,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": -146.8,
+      "mean_unit_return": null
+    },
+    "20/ONLINE_MEAN": {
+      "n": 0,
+      "event_dates": 0,
+      "net_pnl": 0,
+      "cum_debit": null,
+      "return_on_debit": null,
+      "win_rate": null,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": null,
+      "mean_unit_return": null
+    },
+    "20/ONLINE_NO_TRADE": {
+      "n": 0,
+      "event_dates": 0,
+      "net_pnl": 0,
+      "cum_debit": null,
+      "return_on_debit": null,
+      "win_rate": null,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": null,
+      "mean_unit_return": null
+    },
+    "17/SHORT_H1": {
+      "n": 53,
+      "event_dates": 19,
+      "net_pnl": 554.200000000001,
+      "cum_debit": null,
+      "return_on_debit": 0.06588285642958201,
+      "win_rate": 0.5283018867924528,
+      "unresolved": 1,
+      "loss_of_debit_stress_pnl": 518.900000000001,
+      "mean_unit_return": null
+    },
+    "17/COMMON_H1": {
+      "n": 53,
+      "event_dates": 19,
+      "net_pnl": 97.2000000000017,
+      "cum_debit": null,
+      "return_on_debit": 0.01051276782141292,
+      "win_rate": 0.41509433962264153,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 97.2000000000017,
+      "mean_unit_return": null
+    },
+    "17/COMMON_H3": {
+      "n": 53,
+      "event_dates": 19,
+      "net_pnl": 626.200000000001,
+      "cum_debit": null,
+      "return_on_debit": 0.06772731697292866,
+      "win_rate": 0.6037735849056604,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 626.200000000001,
+      "mean_unit_return": null
+    },
+    "17/COMMON_H5": {
+      "n": 50,
+      "event_dates": 18,
+      "net_pnl": 1836.000000000001,
+      "cum_debit": null,
+      "return_on_debit": 0.20475075276012059,
+      "win_rate": 0.68,
+      "unresolved": 3,
+      "loss_of_debit_stress_pnl": 1557.100000000001,
+      "mean_unit_return": null
+    },
+    "18/CALENDAR": {
+      "n": 103,
+      "event_dates": 35,
+      "net_pnl": -4737.800000000001,
+      "cum_debit": 29297.899999999998,
+      "return_on_debit": -0.16171124892910418,
+      "win_rate": 0.5145631067961165,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": -4737.800000000001,
+      "mean_unit_return": null
+    },
+    "18/CALENDAR/SSVI": {
+      "n": 22,
+      "event_dates": 15,
+      "net_pnl": 270.80000000000086,
+      "cum_debit": 4886.599999999999,
+      "return_on_debit": 0.05541685425449206,
+      "win_rate": 0.6818181818181818,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 270.80000000000086,
+      "mean_unit_return": null
+    },
+    "18/DIAGONAL": {
+      "n": 104,
+      "event_dates": 35,
+      "net_pnl": -5190.399999999999,
+      "cum_debit": 47489.2,
+      "return_on_debit": -0.1092964295039714,
+      "win_rate": 0.40384615384615385,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": -5190.399999999999,
+      "mean_unit_return": null
+    },
+    "18/DIAGONAL/SSVI": {
+      "n": 39,
+      "event_dates": 18,
+      "net_pnl": -2156.3999999999974,
+      "cum_debit": 14430.699999999999,
+      "return_on_debit": -0.14943142051321123,
+      "win_rate": 0.3076923076923077,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": -2156.3999999999974,
+      "mean_unit_return": null
+    },
+    "19/CALENDAR": {
+      "n": 103,
+      "event_dates": 35,
+      "net_pnl": -4737.800000000001,
+      "cum_debit": 29297.899999999998,
+      "return_on_debit": -0.16171124892910418,
+      "win_rate": 0.5145631067961165,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": -4737.800000000001,
+      "mean_unit_return": null
+    },
+    "19/CALENDAR/SSVI": {
+      "n": 22,
+      "event_dates": 15,
+      "net_pnl": 270.80000000000075,
+      "cum_debit": 4886.599999999999,
+      "return_on_debit": 0.05541685425449203,
+      "win_rate": 0.6818181818181818,
+      "unresolved": 0,
+      "loss_of_debit_stress_pnl": 270.80000000000075,
+      "mean_unit_return": null
+    }
+  },
+  "legacy_report_sha256": {
+    "17": "223b7d93017aa1277ad5800f33c636e46017038e92cd260f6990af7aac55fc4a",
+    "18": "584c68643e7bec75c35eb7a0c9bc5ed7e6af57eee165f70d9d1f66b0f9661cc4",
+    "19": "7d867caa4fe06e397036c65c6f0d18827ad545668c124b9627d6166a6a9d3e32",
+    "20": "5422cafad8b3caf841ef682a65ce48647498deece4e3b7a23f526916cb786b14",
+    "21": "9b7bcea537a4a56e6ac5262c013ecaa918ba2ecab682da306cd9d23f067f92b3",
+    "22": "d3e6459fbf78c99d2f056fda166e03f966aa06e2afe992bcd32dba2f72310891"
+  },
+  "raw_probe": {
+    "provider": "anahatsingh-ui/options-dataset-hist",
+    "commit": "4b8be62fb9bfa8463f49d82639ba39bb22c95478",
+    "path": "spy/options_2025.parquet",
+    "bytes": 58216546,
+    "rows": 2320196,
+    "git_blob_sha1": "133bf1d95c3479149bf4771bc8b3fd8b625064ce",
+    "pin_match": true,
+    "scope": "one downloaded file; not historical rerun"
+  },
+  "forward": {
+    "registered": 0,
+    "certified": 0,
+    "collector": "NOT_CONNECTED",
+    "lifecycle_test": "SYNTHETIC_ONLY"
+  },
+  "historical_candidates": {
+    "CALENDAR": {
+      "full": {
+        "n": 43,
+        "event_dates": 20,
+        "unresolved": 0,
+        "net_pnl": -2374.2923309853477,
+        "cum_debit": 12635.897553637655,
+        "return_on_debit": -0.18790056827437876,
+        "win_rate": 0.5581395348837209,
+        "mean_unit_return": -0.2329954236194511,
+        "payoff_ratio": 0.22934672174350254,
+        "es10": -1.8401351666203438,
+        "loss_of_debit_stress_pnl": -2374.2923309853477,
+        "before_parameter_filters": 43
+      },
+      "recent": {
+        "n": 16,
+        "event_dates": 8,
+        "unresolved": 0,
+        "net_pnl": 700.6141698648048,
+        "cum_debit": 4781.181993850618,
+        "return_on_debit": 0.14653576683880873,
+        "win_rate": 0.8125,
+        "mean_unit_return": 0.07886110122010503,
+        "payoff_ratio": 0.4477247353592048,
+        "es10": -0.5723243515833261,
+        "loss_of_debit_stress_pnl": 700.6141698648048,
+        "before_parameter_filters": 16
+      },
+      "label": "HISTORICAL_REPLAY_NOT_PROSPECTIVE"
+    },
+    "DEBIT": {
+      "full": {
+        "n": 107,
+        "event_dates": 38,
+        "unresolved": 0,
+        "net_pnl": -109.06514108431759,
+        "cum_debit": 20537.781596143155,
+        "return_on_debit": -0.005310463575325936,
+        "win_rate": 0.514018691588785,
+        "mean_unit_return": -0.032346573629020756,
+        "payoff_ratio": 0.8363121215428035,
+        "es10": -0.974789306359292,
+        "loss_of_debit_stress_pnl": -109.06514108431759,
+        "before_parameter_filters": 107
+      },
+      "recent": {
+        "n": 43,
+        "event_dates": 16,
+        "unresolved": 0,
+        "net_pnl": 1858.2251995162624,
+        "cum_debit": 9136.277201534534,
+        "return_on_debit": 0.20338975695747868,
+        "win_rate": 0.6511627906976745,
+        "mean_unit_return": 0.1884482220036174,
+        "payoff_ratio": 1.129811354827449,
+        "es10": -0.8121404920227014,
+        "loss_of_debit_stress_pnl": 1858.2251995162624,
+        "before_parameter_filters": 43
+      },
+      "label": "HISTORICAL_REPLAY_NOT_PROSPECTIVE"
+    }
+  },
+  "code_sha256": {
+    "historical_v27.py": "2845c3c04256f36dd11ea59141c8c4e688d412a5abde0fac6040cd5e8131d982",
+    "shadow_v27.py": "13dba72518b4f47079d91126140252b784091d6918888405630d4105d99f0772",
+    "schedule_v27.py": "4b803410f27372e7c3c96090ff57b521ed92acfce8fe22eef6b198ea6cf489ac",
+    "restore_archive_v27.py": "99bc8b29d95f9311641fc7d54c20d2eb9c9563b9bb147e87b261b15ee66f1e20",
+    "accept_dashboard_v27.py": "7ca9c30e0b2c1b1ccdd8ab71db9e22b14c1a3a1e5ddd51abe2cd46384c06ab4a",
+    "dashboard_server.py": "833a40e1c8a99d6d4bf23a450a73f25520e0619797b36431bb48907977da2439",
+    "dashboard/app.js": "149123fb8b3a6a669f871c681d5fa3ea1316ff3b7fa833d03da6149dd41ec6cf",
+    "dashboard/index.html": "a0379903ef28b4f6efc9d4ceb223780d1128f91526692fafe17a5463fdf5c27a",
+    "tests/test_v27.py": "8edd59f23ad2342a1473aa61f5595d4b455e7a83cfe97562dda4c5a7bd4e9eca",
+    "V27_RUNBOOK.md": "a564f075c8b0ddefb8484ed0e07d842644f01194a3105594364c02d4ada89fb5"
+  }
+}
