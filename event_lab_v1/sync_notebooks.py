@@ -57,7 +57,14 @@ def publish(repo,base,commit):
     link=base/(".current-"+str(os.getpid()))
     link.symlink_to(target);os.replace(link,current)
     return target
+def launchd_invocation():
+    # The installed user agent is a direct child of launchd. A terminal
+    # invocation must never overwrite the independently recorded evidence.
+    return sys.platform=="darwin" and os.getppid()==1 and os.environ.get("XPC_SERVICE_NAME")==LABEL
+
 def sync(repo,base,check_origin=True,floor=FLOOR):
+    background=launchd_invocation()
+    started=datetime.now(timezone.utc).isoformat()
     base.mkdir(parents=True,exist_ok=True)
     with (base/"sync.lock").open("a") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX)
@@ -81,13 +88,13 @@ def sync(repo,base,check_origin=True,floor=FLOOR):
             state=base.parent;data=target/"event_lab_v1/data_sync_v311.py"
             if (state/"data-sync-v311.config.json").is_file() and data.is_file():
                 try:
-                    r=subprocess.run([sys.executable,str(data),"--state",str(state),"--code-release",commit],capture_output=True,text=True,timeout=900)
+                    r=subprocess.run([sys.executable,str(data),"--state",str(state),"--code-release",commit]+(["--check-auth"] if background else []),capture_output=True,text=True,timeout=900)
                     status=json.loads((state/"data-sync-v311.json").read_text())
                     result["data_sync"]={k:status.get(k) for k in ("status","code_release","data_commit","macro_verified","rows_reconciled","error")}
                     remote=state/"data-remote-v312.json"
                     if remote.is_file():
                         rr=json.loads(remote.read_text());result["remote_auth"]={k:rr.get(k) for k in ("status","transport","checked_at","commit")}
-                    if r.returncode and status.get("status")=="VERIFIED":result["data_sync"]={"status":"BLOCKED","error":"data subprocess failed"}
+                    if r.returncode and status.get("status")=="VERIFIED":result["data_sync"]={"status":"BLOCKED","error":"data subprocess or private remote check failed"}
                 except (OSError,ValueError,subprocess.TimeoutExpired):result["data_sync"]={"status":"BLOCKED","error":"data subprocess unavailable"}
         except Exception as e:
             # Do not leak credentials from subprocess output.
@@ -102,6 +109,10 @@ def sync(repo,base,check_origin=True,floor=FLOOR):
                     old=json.loads(gate.read_text()) if gate.is_file() else {}
                 result["data_gate"]={k:old.get(k) for k in ("status","checked_rows","summary","failed","code_release","os","error")}
             except (OSError,ValueError,subprocess.TimeoutExpired,KeyError):result["data_gate"]={"status":"BLOCKED","error":"Dashboard acceptance unavailable"}
+            stamp(base/"status.json",result)
+        if background:
+            result["invocation"]={"kind":"LAUNCHD","label":LABEL,"pid":os.getpid(),"ppid":os.getppid(),"started_at":started,"finished_at":datetime.now(timezone.utc).isoformat()}
+            stamp(base/"background-status-v313.json",result)
             stamp(base/"status.json",result)
         return result
 def install(repo,base):
@@ -152,6 +163,7 @@ def main():
         env={**os.environ,"EVENTLAB_STATE":str(Path.home()/".ztrader-eventlab"),"EVENTLAB_RELEASE_SHA":r["commit"]}
         os.execve(str(py),[str(py),str(app/"dashboard_server.py"),"--sync-base",str(base)],env)
     if a.install:install(repo,base)
+    if launchd_invocation() and (r.get("remote_auth",{}).get("status")!="PASS" or r.get("data_gate",{}).get("status")!="PASS"):raise SystemExit(2)
     if a.open:
         root=Path(r["release"])/"event_lab_v1/notebooks"
         py=repo/"event_lab_v1/.venv312/bin/python"

@@ -37,6 +37,19 @@ def parse_params(body):
     return Params(**p)
 def dispatch(state,sync_base,path,body):
     if path=="/api/overview":return overview(state,sync_base)
+    if path=="/api/runtime-audit":return safe_read(state/"runtime-audit-v313.json") or {"status":"NOT_RUN"}
+    if path=="/api/broker-probe":
+        from broker_v32 import probe
+        return probe(body.get("profile"))
+    if path=="/api/strategy-draft":
+        from cockpit_core import save_preset
+        if set(body)!={"strategy","params"} or not isinstance(body["params"],dict):raise ValueError("invalid draft")
+        sid=body["strategy"];p=parse_params(body);p.validate()
+        # Reuse the verified route; never execute browser-supplied code.
+        r,q,v=route(state,sid,p)
+        if v.get("status")!="CHECKED":raise ValueError("row evidence required")
+        dest=save_preset(state,{"strategy":r["strategy"],"params":asdict(p),"result":r,"verification":v,"qualification":"RESEARCH_ONLY"})
+        return {"status":"SAVED_RESEARCH_DRAFT","id":Path(dest).name,"metrics":r["metrics"],"verification":v["status"]}
     if path=="/api/pit-lookup":
         import sqlite3,datetime
         from fundamentals_v31 import pit
