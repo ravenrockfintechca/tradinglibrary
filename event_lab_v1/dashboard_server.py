@@ -37,6 +37,23 @@ def parse_params(body):
     return Params(**p)
 def dispatch(state,sync_base,path,body):
     if path=="/api/overview":return overview(state,sync_base)
+    if path=="/api/pit-lookup":
+        import sqlite3,datetime
+        from fundamentals_v31 import pit
+        ticker=str(body.get("ticker","")).upper();asof=str(body.get("asof",""))
+        if not ticker or len(ticker)>15 or datetime.date.fromisoformat(asof)>datetime.datetime.now(datetime.timezone.utc).date():raise ValueError("invalid PIT request")
+        u=safe_read(state/"multiasset_v30/universe.json");match=next((r for r in u.get("rows",[]) if r["ticker"]==ticker),None)
+        dbpath=state/"fundamentals_v31/facts.sqlite"
+        if not match or not dbpath.is_file():return {"status":"UNAVAILABLE"}
+        db=sqlite3.connect(dbpath.resolve().as_uri()+"?mode=ro",uri=True)
+        try:r=pit(db,int(match["cik"]),asof)
+        finally:db.close()
+        return {"status":"AVAILABLE" if r else "UNAVAILABLE","ticker":ticker,"fact":r}
+    if path=="/api/v31":
+        f=safe_read(state/"fundamentals_v31/latest.json");q=str(body.get("query",""))[:100].casefold();rows=f.get("rows",[])
+        chosen=[r for r in rows if q in (str(r.get("ticker",""))+" "+str(r.get("name",""))).casefold()]
+        f={**f,"rows":chosen[:100],"matched":len(chosen)}
+        return {"fundamentals":f,"chains":safe_read(state/"chains_v31/latest.json"),"pilot":safe_read(state/"fundamentals_v31/pilot.json"),"integrity":safe_read(state/"integrity-v30.json")}
     if path=="/api/multiasset":
         root=state/"multiasset_v30";x=safe_read(root/"latest.json")
         return {"scan":x,"carry":safe_read(root/"carry.json")}

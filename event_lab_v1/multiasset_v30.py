@@ -1,5 +1,5 @@
 """Read-only multi-asset collection; exact source bytes, distinct sample coverage."""
-import argparse,datetime as dt,hashlib,json,math,os,urllib.request,fcntl,time,re
+import argparse,datetime as dt,hashlib,json,math,os,urllib.request,fcntl,time,re,tempfile
 from pathlib import Path
 from shadow_v27 import atomic
 from zoneinfo import ZoneInfo
@@ -18,7 +18,10 @@ def fetch(root,url,payload=None,as_json=True):
     if len(b)>40_000_000:raise ValueError("response too large")
     h=hashlib.sha256(b).hexdigest();p=root/"raw"/h;p.parent.mkdir(parents=True,exist_ok=True)
     if not p.exists():
-        tmp=p.with_suffix(".tmp");tmp.write_bytes(b);os.replace(tmp,p)
+        with tempfile.NamedTemporaryFile(dir=p.parent,delete=False) as f:
+            f.write(b);tmp=Path(f.name)
+        try:os.replace(tmp,p)
+        finally:tmp.unlink(missing_ok=True)
     return (json.loads(b) if as_json else b.decode("latin1")),dict(url=url,request=payload,sha256=h,fetched_utc=now().isoformat())
 def sec_index(text,mapping):
     rows=[];invalid=0
