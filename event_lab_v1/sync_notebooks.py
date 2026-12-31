@@ -1,4 +1,4 @@
-"""Mac user-level code-only notebook release sync. Never merges, resets, or edits source checkout."""
+"""Mac user-level version sync with optional private data gate; never edits source checkout."""
 import argparse, time, urllib.request, webbrowser, fcntl, shlex, hashlib, json, os, plistlib, re, shutil, subprocess, sys, tarfile, tempfile
 from pathlib import Path
 from datetime import datetime,timezone
@@ -77,10 +77,29 @@ def sync(repo,base,check_origin=True,floor=FLOOR):
             if installed.is_file() and not installed.is_symlink() and candidate.is_file() and sha(installed)!=sha(candidate):
                 atomic(installed,candidate.read_bytes())
             result=dict(status="SYNCED",commit=commit,release=str(target),notebooks=len(list((target/"event_lab_v1/notebooks").glob("*.ipynb"))),at=datetime.now(timezone.utc).isoformat())
+            # Optional owner-configured private data transport. Separate evidence from code status.
+            state=base.parent;data=target/"event_lab_v1/data_sync_v311.py"
+            if (state/"data-sync-v311.config.json").is_file() and data.is_file():
+                try:
+                    r=subprocess.run([sys.executable,str(data),"--state",str(state),"--code-release",commit],capture_output=True,text=True,timeout=900)
+                    status=json.loads((state/"data-sync-v311.json").read_text())
+                    result["data_sync"]={k:status.get(k) for k in ("status","code_release","data_commit","macro_verified","rows_reconciled","error")}
+                    if r.returncode and status.get("status")=="VERIFIED":result["data_sync"]={"status":"BLOCKED","error":"data subprocess failed"}
+                except (OSError,ValueError,subprocess.TimeoutExpired):result["data_sync"]={"status":"BLOCKED","error":"data subprocess unavailable"}
         except Exception as e:
             # Do not leak credentials from subprocess output.
             result=dict(status="BLOCKED",error=f"{type(e).__name__}: {str(e)[:300]}",at=datetime.now(timezone.utc).isoformat())
         stamp(base/"status.json",result)
+        if result.get("status")=="SYNCED" and result.get("data_sync",{}).get("status")=="VERIFIED":
+            try:
+                state=base.parent;gate=state/"accept-data-v311.json";d=json.loads((state/"data-sync-v311.json").read_text())
+                old=json.loads(gate.read_text()) if gate.is_file() else {}
+                if not (old.get("status")=="PASS" and old.get("code_release")==commit and old.get("data_commit")==d["data_commit"] and old.get("fingerprint")==d["fingerprint"]):
+                    subprocess.run([sys.executable,str(target/"event_lab_v1/accept_data_v311.py"),"--state",str(state),"--sync-base",str(base)],capture_output=True,text=True,timeout=900)
+                    old=json.loads(gate.read_text()) if gate.is_file() else {}
+                result["data_gate"]={k:old.get(k) for k in ("status","checked_rows","summary","failed","code_release","os","error")}
+            except (OSError,ValueError,subprocess.TimeoutExpired,KeyError):result["data_gate"]={"status":"BLOCKED","error":"Dashboard acceptance unavailable"}
+            stamp(base/"status.json",result)
         return result
 def install(repo,base):
     if sys.platform!="darwin":raise ValueError("LaunchAgent installation requires macOS")

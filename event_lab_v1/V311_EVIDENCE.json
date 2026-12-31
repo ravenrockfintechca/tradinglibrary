@@ -1,0 +1,32 @@
+{
+  "version": "3.1.1",
+  "transport": {
+    "scope": "PRIVATE owner research repo isolated data branch",
+    "blobs_verified": 30,
+    "remote_branch_verified": true,
+    "private_main_unchanged": true,
+    "local_tree_matches_remote": true,
+    "original_archive_sha256_verified": true,
+    "idempotent_no_fetch": true
+  },
+  "local_restore": {
+    "status": "VERIFIED",
+    "macro_verified": 245,
+    "macro_required": 245,
+    "archive_verified": 33,
+    "archive_required": 33,
+    "rows_reconciled": 32,
+    "rows_required": 32
+  },
+  "http_gate": {
+    "status": "PASS",
+    "os": "Linux",
+    "checked_rows": 64,
+    "summary": 0,
+    "failed": 0
+  },
+  "tests": 162,
+  "mac": "PENDING_PRIVATE_GIT_ACCESS_AND_DARWIN_HTTP_GATE",
+  "qcc": "UNTOUCHED",
+  "new_cost_usd": 0
+}
