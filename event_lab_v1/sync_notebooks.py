@@ -84,6 +84,9 @@ def sync(repo,base,check_origin=True,floor=FLOOR):
                     r=subprocess.run([sys.executable,str(data),"--state",str(state),"--code-release",commit],capture_output=True,text=True,timeout=900)
                     status=json.loads((state/"data-sync-v311.json").read_text())
                     result["data_sync"]={k:status.get(k) for k in ("status","code_release","data_commit","macro_verified","rows_reconciled","error")}
+                    remote=state/"data-remote-v312.json"
+                    if remote.is_file():
+                        rr=json.loads(remote.read_text());result["remote_auth"]={k:rr.get(k) for k in ("status","transport","checked_at","commit")}
                     if r.returncode and status.get("status")=="VERIFIED":result["data_sync"]={"status":"BLOCKED","error":"data subprocess failed"}
                 except (OSError,ValueError,subprocess.TimeoutExpired):result["data_sync"]={"status":"BLOCKED","error":"data subprocess unavailable"}
         except Exception as e:
