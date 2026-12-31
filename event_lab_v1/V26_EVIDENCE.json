@@ -1,0 +1,98 @@
+{
+  "version": "2.6",
+  "protocol_sha256": "fe7b5070ba87c8ac5681490873efaebd2f956fe0488aa53aea0725d93df100a8",
+  "historical": {
+    "CALENDAR": {
+      "full": {
+        "n": 43,
+        "event_dates": 20,
+        "unresolved": 0,
+        "net_pnl": -2374.2923309853477,
+        "cum_debit": 12635.897553637655,
+        "return_on_debit": -0.18790056827437876,
+        "win_rate": 0.5581395348837209,
+        "mean_unit_return": -0.2329954236194511,
+        "payoff_ratio": 0.22934672174350254,
+        "es10": -1.8401351666203438,
+        "loss_of_debit_stress_pnl": -2374.2923309853477,
+        "before_parameter_filters": 43
+      },
+      "recent": {
+        "n": 16,
+        "event_dates": 8,
+        "unresolved": 0,
+        "net_pnl": 700.6141698648048,
+        "cum_debit": 4781.181993850618,
+        "return_on_debit": 0.14653576683880873,
+        "win_rate": 0.8125,
+        "mean_unit_return": 0.07886110122010503,
+        "payoff_ratio": 0.4477247353592048,
+        "es10": -0.5723243515833261,
+        "loss_of_debit_stress_pnl": 700.6141698648048,
+        "before_parameter_filters": 16
+      },
+      "label": "HISTORICAL_REPLAY_NOT_PROSPECTIVE"
+    },
+    "DEBIT": {
+      "full": {
+        "n": 107,
+        "event_dates": 38,
+        "unresolved": 0,
+        "net_pnl": -109.06514108431759,
+        "cum_debit": 20537.781596143155,
+        "return_on_debit": -0.005310463575325936,
+        "win_rate": 0.514018691588785,
+        "mean_unit_return": -0.032346573629020756,
+        "payoff_ratio": 0.8363121215428035,
+        "es10": -0.974789306359292,
+        "loss_of_debit_stress_pnl": -109.06514108431759,
+        "before_parameter_filters": 107
+      },
+      "recent": {
+        "n": 43,
+        "event_dates": 16,
+        "unresolved": 0,
+        "net_pnl": 1858.2251995162624,
+        "cum_debit": 9136.277201534534,
+        "return_on_debit": 0.20338975695747868,
+        "win_rate": 0.6511627906976745,
+        "mean_unit_return": 0.1884482220036174,
+        "payoff_ratio": 1.129811354827449,
+        "es10": -0.8121404920227014,
+        "loss_of_debit_stress_pnl": 1858.2251995162624,
+        "before_parameter_filters": 43
+      },
+      "label": "HISTORICAL_REPLAY_NOT_PROSPECTIVE"
+    }
+  },
+  "forward": {
+    "protocol_sha256": "fe7b5070ba87c8ac5681490873efaebd2f956fe0488aa53aea0725d93df100a8",
+    "ledger_head": "0000000000000000000000000000000000000000000000000000000000000000",
+    "registered": 0,
+    "results": {
+      "CALENDAR": {
+        "closed_prefix": 0,
+        "blocked_by_incomplete": false,
+        "looks": [],
+        "certification": "NOT_CERTIFIED"
+      },
+      "DEBIT": {
+        "closed_prefix": 0,
+        "blocked_by_incomplete": false,
+        "looks": [],
+        "certification": "NOT_CERTIFIED"
+      }
+    },
+    "status": "NO_PROSPECTIVE_DATA",
+    "historical_data_is_not_forward": true
+  },
+  "verification": {
+    "tests": 136,
+    "http": "PASS 64 registered, 32 snapshot backed, USD 1858.23, cost adjusted USD 901.12, zero trade, deterministic evidence, rejected unauthenticated POST",
+    "js_syntax": "PASS",
+    "browser": "BLOCKED: Chromium executable missing in environment",
+    "mac_launch": "NOT_TESTED",
+    "real_model": "NOT_TESTED",
+    "no_new_cost": true
+  }
+}

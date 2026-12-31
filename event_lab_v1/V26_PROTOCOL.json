@@ -1,0 +1,47 @@
+{
+  "version": "2.6",
+  "freeze_date": "2026-12-31",
+  "not_before": "2027-01-01T00:00:00+09:00",
+  "historical_release": "c3bd99e74dd3a39e7bf984fbd774092a14a35c3a",
+  "historical_hashes": {
+    "report.json": "92424684ba173d3108eca2e548a526ea17de0481a78d07ef6414d06fa9f8fdb6",
+    "selections.csv": "9edb05ad71d5433241d60cecc0e04b2ec616a38d52cda3d58e41cc35bfb64c55"
+  },
+  "policy_code_sha256": {
+    "execution_v23.py": "382f7be59f3c9d64455a023425e9cd666442f1a33c102f9dc3e67017ca57e964",
+    "replay_v24.py": "e6104119deb522466b7b930ba23eb38480f16e2662bf6de1bd43a1dac06d2865",
+    "qualify_v24.py": "dd6068a75dad9156662f58f953575cdb12bf7993dbaf63e876f86f60bffcc0b3",
+    "qualify_v25.py": "505e26d5d9287641d978ad07e57769390952663e60a89f8dbab341ad63d141c7",
+    "prospective_v26.py": "97e313cf1805ade76050ac0892ec9e221173393d1ea7d767af5cc3640bb633f9"
+  },
+  "candidates": {
+    "CALENDAR": {
+      "families": [
+        "CPI",
+        "NFP"
+      ],
+      "sid": "25/CALENDAR/BASE_H3"
+    },
+    "DEBIT": {
+      "families": [
+        "FOMC",
+        "ECB"
+      ],
+      "sid": "25/DEBIT/BASE_H3"
+    }
+  },
+  "tickers": [
+    "SPY",
+    "QQQ",
+    "IWM"
+  ],
+  "looks": [
+    20,
+    40,
+    60
+  ],
+  "alpha": 0.05,
+  "rule": "V24/V25 DEPTH E1_H3; next-session EOD entry, third session after entry EOD exit, quote cross + frozen V23 fee/slippage; no trade on unavailable or invalid input; pre-register all 3 assets per event date; no live orders",
+  "score": "per-date mean of clipped [-1,1] net PnL/debit; no entry=0, unresolved=-1 stress, not realized or risk bound; screening only, not expected raw PnL certification",
+  "assumptions": "Hoeffding bound conditional on independent bounded date scores or martingale conditional null; dependence/coverage, trusted timestamps and provider evidence require review; no automatic certification"
+}

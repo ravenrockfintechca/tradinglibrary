@@ -1,5 +1,5 @@
 """Mac user-level code-only notebook release sync. Never merges, resets, or edits source checkout."""
-import argparse, fcntl, hashlib, json, os, plistlib, re, shutil, subprocess, sys, tarfile, tempfile
+import argparse, fcntl, shlex, hashlib, json, os, plistlib, re, shutil, subprocess, sys, tarfile, tempfile
 from pathlib import Path
 from datetime import datetime,timezone
 BRANCH="research/event-lab-v1-2026-12-30"
@@ -90,10 +90,26 @@ def install(repo,base):
     atomic(plist,plistlib.dumps(spec))
     subprocess.run(["launchctl","bootstrap",f"gui/{os.getuid()}",str(plist)],check=True)
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--repo",type=Path,default=Path.home()/"z-event-lab");p.add_argument("--base",type=Path,default=Path.home()/".ztrader-eventlab/notebook-sync");p.add_argument("--install",action="store_true");p.add_argument("--open",action="store_true");a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--repo",type=Path,default=Path.home()/"z-event-lab");p.add_argument("--base",type=Path,default=Path.home()/".ztrader-eventlab/notebook-sync");p.add_argument("--install",action="store_true");p.add_argument("--open",action="store_true");p.add_argument("--dashboard",action="store_true");p.add_argument("--install-dashboard-launcher",action="store_true");a=p.parse_args()
     repo=a.repo.resolve();base=a.base.resolve()
     r=sync(repo,base);print(json.dumps(r,ensure_ascii=False),flush=True)
-    if r["status"]!="SYNCED":raise SystemExit(1)
+    if r["status"]!="SYNCED":
+        current=base/"current"
+        if not a.dashboard or not current.is_symlink():raise SystemExit(1)
+        target=current.resolve();commit=json.loads((target/"release.json").read_text())["commit"]
+        if not verify_release(target,commit):raise SystemExit("Offline release failed verification")
+        r.update(release=str(target),commit=commit)
+    if a.install_dashboard_launcher:
+        py=repo/"event_lab_v1/.venv312/bin/python";helper=base/"tools/sync_notebooks.py"
+        atomic(helper,Path(__file__).read_bytes())
+        shortcut=Path.home()/"Desktop/Open Z Event Lab.command"
+        atomic(shortcut,("#!/bin/bash\nexec "+shlex.quote(str(py))+" "+shlex.quote(str(helper))+" --repo "+shlex.quote(str(repo))+" --base "+shlex.quote(str(base))+" --dashboard\n").encode())
+        shortcut.chmod(0o700);print("DASHBOARD_LAUNCHER",shortcut,flush=True)
+    if a.dashboard:
+        app=Path(r["release"])/"event_lab_v1"
+        py=repo/"event_lab_v1/.venv312/bin/python"
+        env={**os.environ,"EVENTLAB_STATE":str(Path.home()/".ztrader-eventlab"),"EVENTLAB_RELEASE_SHA":r["commit"]}
+        os.execve(str(py),[str(py),str(app/"dashboard_server.py"),"--sync-base",str(base)],env)
     if a.install:install(repo,base)
     if a.open:
         root=Path(r["release"])/"event_lab_v1/notebooks"
