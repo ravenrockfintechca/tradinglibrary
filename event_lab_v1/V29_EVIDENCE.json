@@ -1,0 +1,457 @@
+{
+  "date_jst": "2026-12-31",
+  "unit_tests": 151,
+  "unit_tests_result": "PASS",
+  "javascript_syntax": "PASS",
+  "http": {
+    "os": "Linux",
+    "dashboard": "LIVE_HTTP_PASS",
+    "checked_rows": 32,
+    "summary": 32,
+    "failed": [],
+    "results": [
+      {
+        "strategy": "25/CALENDAR/BASE_H3",
+        "status": "CHECKED",
+        "n": 16,
+        "net_pnl": 700.6141698648048
+      },
+      {
+        "strategy": "25/CALENDAR/FAMILY_SURFACE",
+        "status": "CHECKED",
+        "n": 4,
+        "net_pnl": -724.4098242853379
+      },
+      {
+        "strategy": "25/CALENDAR/ADAPTIVE_EXIT",
+        "status": "CHECKED",
+        "n": 16,
+        "net_pnl": -295.4573358906856
+      },
+      {
+        "strategy": "25/CALENDAR/STRICT_GATE",
+        "status": "CHECKED",
+        "n": 0,
+        "net_pnl": 0.0
+      },
+      {
+        "strategy": "25/DEBIT/BASE_H3",
+        "status": "CHECKED",
+        "n": 43,
+        "net_pnl": 1858.2251995162624
+      },
+      {
+        "strategy": "25/DEBIT/FAMILY_SURFACE",
+        "status": "CHECKED",
+        "n": 43,
+        "net_pnl": 1105.35250286694
+      },
+      {
+        "strategy": "25/DEBIT/ADAPTIVE_EXIT",
+        "status": "CHECKED",
+        "n": 43,
+        "net_pnl": 1018.6362250163195
+      },
+      {
+        "strategy": "25/DEBIT/STRICT_GATE",
+        "status": "CHECKED",
+        "n": 0,
+        "net_pnl": 0.0
+      },
+      {
+        "strategy": "24/CALENDAR/E1_H3",
+        "status": "CHECKED",
+        "n": 16,
+        "net_pnl": 700.6141698648048
+      },
+      {
+        "strategy": "24/CALENDAR/E2_H3",
+        "status": "CHECKED",
+        "n": 14,
+        "net_pnl": 744.1098576714732
+      },
+      {
+        "strategy": "24/CALENDAR/ENTRY_RANK",
+        "status": "CHECKED",
+        "n": 14,
+        "net_pnl": 744.1098576714732
+      },
+      {
+        "strategy": "24/CALENDAR/STOPPING",
+        "status": "CHECKED",
+        "n": 15,
+        "net_pnl": 923.7912313539045
+      },
+      {
+        "strategy": "24/CALENDAR/RISK_EXIT",
+        "status": "CHECKED",
+        "n": 15,
+        "net_pnl": 961.1180910680582
+      },
+      {
+        "strategy": "24/CALENDAR/CONDITIONAL_GATE",
+        "status": "CHECKED",
+        "n": 0,
+        "net_pnl": 0.0
+      },
+      {
+        "strategy": "24/DEBIT/E1_H3",
+        "status": "CHECKED",
+        "n": 43,
+        "net_pnl": 1858.2251995162624
+      },
+      {
+        "strategy": "24/DEBIT/E2_H3",
+        "status": "CHECKED",
+        "n": 42,
+        "net_pnl": -259.8860445588123
+      },
+      {
+        "strategy": "24/DEBIT/ENTRY_RANK",
+        "status": "CHECKED",
+        "n": 42,
+        "net_pnl": 170.67616895761034
+      },
+      {
+        "strategy": "24/DEBIT/STOPPING",
+        "status": "CHECKED",
+        "n": 43,
+        "net_pnl": 1105.35250286694
+      },
+      {
+        "strategy": "24/DEBIT/RISK_EXIT",
+        "status": "CHECKED",
+        "n": 40,
+        "net_pnl": 1178.0124487696596
+      },
+      {
+        "strategy": "24/DEBIT/CONDITIONAL_GATE",
+        "status": "CHECKED",
+        "n": 0,
+        "net_pnl": 0.0
+      },
+      {
+        "strategy": "23/CALENDAR/BASE",
+        "status": "CHECKED",
+        "n": 16,
+        "net_pnl": 637.4790929309278
+      },
+      {
+        "strategy": "23/CALENDAR/FRICTION",
+        "status": "CHECKED",
+        "n": 16,
+        "net_pnl": 649.2906355841765
+      },
+      {
+        "strategy": "23/CALENDAR/DEPTH",
+        "status": "CHECKED",
+        "n": 16,
+        "net_pnl": 700.6141698648048
+      },
+      {
+        "strategy": "23/CALENDAR/ATM",
+        "status": "CHECKED",
+        "n": 16,
+        "net_pnl": 637.4790929309278
+      },
+      {
+        "strategy": "23/CALENDAR/UTILITY_RANK",
+        "status": "CHECKED",
+        "n": 16,
+        "net_pnl": 649.2906355841765
+      },
+      {
+        "strategy": "23/CALENDAR/UTILITY_GATE",
+        "status": "CHECKED",
+        "n": 0,
+        "net_pnl": 0.0
+      },
+      {
+        "strategy": "23/DEBIT/BASE",
+        "status": "CHECKED",
+        "n": 44,
+        "net_pnl": 707.7420442403989
+      },
+      {
+        "strategy": "23/DEBIT/FRICTION",
+        "status": "CHECKED",
+        "n": 43,
+        "net_pnl": 1832.5263906436257
+      },
+      {
+        "strategy": "23/DEBIT/DEPTH",
+        "status": "CHECKED",
+        "n": 43,
+        "net_pnl": 1858.2251995162624
+      },
+      {
+        "strategy": "23/DEBIT/ATM",
+        "status": "CHECKED",
+        "n": 43,
+        "net_pnl": 1840.2644749411236
+      },
+      {
+        "strategy": "23/DEBIT/UTILITY_RANK",
+        "status": "CHECKED",
+        "n": 43,
+        "net_pnl": 1840.2644749411236
+      },
+      {
+        "strategy": "23/DEBIT/UTILITY_GATE",
+        "status": "CHECKED",
+        "n": 0,
+        "net_pnl": 0.0
+      },
+      {
+        "strategy": "22/CALENDAR/BASE",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 16,
+        "net_pnl": 740.3999999999999
+      },
+      {
+        "strategy": "22/CALENDAR/ROBUST",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 15,
+        "net_pnl": 699.0
+      },
+      {
+        "strategy": "22/CALENDAR/STRUCTURAL",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 3,
+        "net_pnl": 309.1999999999997
+      },
+      {
+        "strategy": "22/CALENDAR/CONDITIONAL",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 0,
+        "net_pnl": 0
+      },
+      {
+        "strategy": "22/CALENDAR/STRICT",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 0,
+        "net_pnl": 0
+      },
+      {
+        "strategy": "22/DEBIT/BASE",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 44,
+        "net_pnl": 1024.6000000000004
+      },
+      {
+        "strategy": "22/DEBIT/ROBUST",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 43,
+        "net_pnl": 2140.2
+      },
+      {
+        "strategy": "22/DEBIT/STRUCTURAL",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 19,
+        "net_pnl": 593.6000000000003
+      },
+      {
+        "strategy": "22/DEBIT/CONDITIONAL",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 0,
+        "net_pnl": 0
+      },
+      {
+        "strategy": "22/DEBIT/STRICT",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 0,
+        "net_pnl": 0
+      },
+      {
+        "strategy": "21/CALENDAR",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 38,
+        "net_pnl": 1011.2000000000005
+      },
+      {
+        "strategy": "21/DIAGONAL",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 60,
+        "net_pnl": -2144.9999999999986
+      },
+      {
+        "strategy": "21/DEBIT",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 234,
+        "net_pnl": 298.6000000000038
+      },
+      {
+        "strategy": "21/POOLED",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 0,
+        "net_pnl": 0
+      },
+      {
+        "strategy": "21/PARTIAL",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 30,
+        "net_pnl": -241.00000000000017
+      },
+      {
+        "strategy": "21/BAYES_GATE",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 0,
+        "net_pnl": 0
+      },
+      {
+        "strategy": "20/CALENDAR_SSVI",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 22,
+        "net_pnl": 270.80000000000075
+      },
+      {
+        "strategy": "20/DIAGONAL_SSVI",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 39,
+        "net_pnl": -2156.3999999999983
+      },
+      {
+        "strategy": "20/DEBIT_BASE",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 44,
+        "net_pnl": 1024.6000000000004
+      },
+      {
+        "strategy": "20/EQUAL_EXPERT",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 8,
+        "net_pnl": -146.8
+      },
+      {
+        "strategy": "20/ONLINE_MEAN",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 0,
+        "net_pnl": 0
+      },
+      {
+        "strategy": "20/ONLINE_NO_TRADE",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 0,
+        "net_pnl": 0
+      },
+      {
+        "strategy": "17/SHORT_H1",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 53,
+        "net_pnl": 554.200000000001
+      },
+      {
+        "strategy": "17/COMMON_H1",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 53,
+        "net_pnl": 97.2000000000017
+      },
+      {
+        "strategy": "17/COMMON_H3",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 53,
+        "net_pnl": 626.200000000001
+      },
+      {
+        "strategy": "17/COMMON_H5",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 50,
+        "net_pnl": 1836.000000000001
+      },
+      {
+        "strategy": "18/CALENDAR",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 103,
+        "net_pnl": -4737.800000000001
+      },
+      {
+        "strategy": "18/CALENDAR/SSVI",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 22,
+        "net_pnl": 270.80000000000086
+      },
+      {
+        "strategy": "18/DIAGONAL",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 104,
+        "net_pnl": -5190.399999999999
+      },
+      {
+        "strategy": "18/DIAGONAL/SSVI",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 39,
+        "net_pnl": -2156.3999999999974
+      },
+      {
+        "strategy": "19/CALENDAR",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 103,
+        "net_pnl": -4737.800000000001
+      },
+      {
+        "strategy": "19/CALENDAR/SSVI",
+        "status": "ARCHIVED_REPORT_MATCH",
+        "n": 22,
+        "net_pnl": 270.80000000000075
+      }
+    ]
+  },
+  "new_row_replay": "BLOCKED: archive 33/33 macro 224/245",
+  "macro": {
+    "verified": 224,
+    "required": 245,
+    "bundles_imported_to_empty_state": [
+      217,
+      7
+    ],
+    "missing": 21,
+    "BOJ_vintage_mismatch": 15,
+    "FRED_unavailable": 6
+  },
+  "radar": {
+    "fetched_utc": "2026-12-31T12:04:21.199791+00:00",
+    "crypto": "COMPLETE",
+    "crypto_endpoints": 5,
+    "stock": "COMPLETE",
+    "stock_rows": 12,
+    "sources": {
+      "chains": {
+        "url": "https://api.llama.fi/chains",
+        "fetched_utc": "2026-12-31T12:04:26.864937+00:00",
+        "sha256": "698886a1f56f1c9312dfd7a82c4ade2f980b56d3d5a53536dd3b940894115733"
+      },
+      "protocols": {
+        "url": "https://api.llama.fi/protocols",
+        "fetched_utc": "2026-12-31T12:04:30.720162+00:00",
+        "sha256": "e313922d295865325eb2170587e2b975f53955532599a423a2ebe7fad9bfa053"
+      },
+      "stablecoins": {
+        "url": "https://stablecoins.llama.fi/stablecoins?includePrices=true",
+        "fetched_utc": "2026-12-31T12:04:34.235737+00:00",
+        "sha256": "42120064db6d306b9f4f5037ac9f2808260eaf7aef97f2ebaa0b7b43023d81b2"
+      },
+      "dex": {
+        "url": "https://api.llama.fi/overview/dexs?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume",
+        "fetched_utc": "2026-12-31T12:04:38.092840+00:00",
+        "sha256": "e3015e127a396cb7045e667609c1f02fc7e36b43e0f1d21849a8ecc5a43771f4"
+      },
+      "fees": {
+        "url": "https://api.llama.fi/overview/fees?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyFees",
+        "fetched_utc": "2026-12-31T12:04:41.616426+00:00",
+        "sha256": "ed93fd80ae378b062c5c41e45673457da50df10effb9a2208385c4cc9f24cd05"
+      }
+    }
+  },
+  "new_api_http": {
+    "radar": 200,
+    "alpha": 200,
+    "quotes": 200
+  },
+  "model": "BLOCKED HTTP 503 on executor; Mac requires owner verification",
+  "mac": "V28 release mismatch from owner log; V29 not yet installed",
+  "forward_registered": 0,
+  "certified_count": 0,
+  "quote_capture": 0,
+  "qcc": "NOT_TOUCHED",
+  "new_recurring_cost": "0 if existing resources only"
+}

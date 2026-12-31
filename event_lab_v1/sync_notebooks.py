@@ -1,5 +1,5 @@
 """Mac user-level code-only notebook release sync. Never merges, resets, or edits source checkout."""
-import argparse, fcntl, shlex, hashlib, json, os, plistlib, re, shutil, subprocess, sys, tarfile, tempfile
+import argparse, time, urllib.request, webbrowser, fcntl, shlex, hashlib, json, os, plistlib, re, shutil, subprocess, sys, tarfile, tempfile
 from pathlib import Path
 from datetime import datetime,timezone
 BRANCH="research/event-lab-v1-2026-12-30"
@@ -110,6 +110,21 @@ def main():
         atomic(shortcut,("#!/bin/bash\nexec "+shlex.quote(str(py))+" "+shlex.quote(str(helper))+" --repo "+shlex.quote(str(repo))+" --base "+shlex.quote(str(base))+" --dashboard\n").encode())
         shortcut.chmod(0o700);print("DASHBOARD_LAUNCHER",shortcut,flush=True)
     if a.dashboard:
+        if sys.platform=="darwin" and subprocess.run(["launchctl","print",f"gui/{os.getuid()}/ai.ztrader.eventlab.dashboard-v29"],capture_output=True).returncode==0:
+            for _ in range(30):
+                try:
+                    ep=json.loads((base/"dashboard_endpoint.json").read_text());url=ep["url"]
+                    if ep["release"]==r["commit"] and re.fullmatch(r"http://127\.0\.0\.1:[0-9]{1,5}/",url):
+                        op=urllib.request.build_opener(urllib.request.ProxyHandler({}))
+                        with op.open(url,timeout=2) as response:
+                            token=re.search(rb'name="zel-token" content="([^"]+)"',response.read())[1].decode()
+                        request=urllib.request.Request(url+"api/overview",data=b"{}",headers={"Content-Type":"application/json","X-ZEL-Token":token})
+                        with op.open(request,timeout=5) as response:running=json.load(response)
+                        if running["release"]==r["commit"]:
+                            webbrowser.open(url);return
+                except (OSError,ValueError,KeyError,TypeError):pass
+                time.sleep(1)
+            raise SystemExit("Managed Dashboard not ready; check dashboard-v29 logs")
         app=Path(r["release"])/"event_lab_v1"
         py=repo/"event_lab_v1/.venv312/bin/python"
         env={**os.environ,"EVENTLAB_STATE":str(Path.home()/".ztrader-eventlab"),"EVENTLAB_RELEASE_SHA":r["commit"]}

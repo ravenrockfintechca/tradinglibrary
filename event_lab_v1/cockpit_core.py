@@ -145,8 +145,8 @@ def catalog_search(state,query="",limit=30):
         text=json.dumps(fields,ensure_ascii=False).lower()
         score=sum(t in text for t in terms)
         if not terms or score:entries.append((score,{**fields,"executable":False}))
-    entries.sort(key=lambda z:(-z[0],str(z[1]["catalog_id"])))
-    return {"status":x.get("status","UNKNOWN"),"asof_jst":x.get("asof_jst"),"count":x.get("count"),"main_sha":x.get("main_sha"),"qsi_sha":x.get("qsi_sha"),"entries":[z[1] for z in entries[:limit]]}
+    entries.sort(key=lambda z:(z[0],str(z[1].get("reported_date") or ""),str(z[1]["catalog_id"])),reverse=True)
+    return {"status":x.get("status","UNKNOWN"),"asof_jst":x.get("asof_jst"),"count":x.get("count"),"main_sha":x.get("main_sha"),"qsi_sha":x.get("qsi_sha"),"qsi_ref":x.get("qsi_ref"),"entries":[z[1] for z in entries[:limit]]}
 def save_preset(state,result):
     # immutable per unique ID, local research evidence only
     d=_within(state,"cockpit/presets");d.mkdir(parents=True,exist_ok=True)

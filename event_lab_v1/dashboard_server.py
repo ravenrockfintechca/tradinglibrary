@@ -11,6 +11,8 @@ from historical_v27 import summary, PINS
 from rows_v28 import route
 from integrity_v28 import output_pins
 from cockpit_core import sha
+from shadow_v27 import atomic
+from alpha_v29 import audit as alpha_audit
 ASSETS=APP/"dashboard"
 def safe_read(p):
     if not p.is_file():return {}
@@ -35,6 +37,9 @@ def parse_params(body):
     return Params(**p)
 def dispatch(state,sync_base,path,body):
     if path=="/api/overview":return overview(state,sync_base)
+    if path=="/api/radar":return safe_read(state/"radar_v29/latest.json") or {"status":"NOT_SCANNED"}
+    if path=="/api/alpha":return alpha_audit(state)
+    if path=="/api/quotes":return safe_read(state/"quotes_v29/status.json") or {"status":"NOT_CONFIGURED"}
     if path=="/api/catalog":return catalog_search(state,str(body.get("query",""))[:200],limit=30)
     if path=="/api/models":return {"models":[m for m in models(body["url"]) if "cloud" not in m.lower()],"routing":"OWNER_VERIFICATION_REQUIRED"}
     if path=="/api/prospective":return {"protocol":protocol(),"forward":prospective_status(state/"prospective_v26/ledger.jsonl"),"shadow_v27":safe_read(state/"shadow_v27/status.json")}
@@ -91,7 +96,7 @@ def serve(state,sync_base,port=8893,open_browser=True):
         if e.errno!=errno.EADDRINUSE:raise
         http=ThreadingHTTPServer(("127.0.0.1",0),Handler)
     http.daemon_threads=True
-    url=f"http://127.0.0.1:{http.server_port}/";print("Z_EVENT_LAB_DASHBOARD",url,flush=True)
+    url=f"http://127.0.0.1:{http.server_port}/";sync_base.mkdir(parents=True,exist_ok=True);atomic(sync_base/"dashboard_endpoint.json",{"url":url,"release":os.environ.get("EVENTLAB_RELEASE_SHA","manual checkout"),"pid":os.getpid()});print("Z_EVENT_LAB_DASHBOARD",url,flush=True)
     if open_browser:threading.Timer(.3,lambda:webbrowser.open(url)).start()
     try:http.serve_forever()
     except KeyboardInterrupt:pass
