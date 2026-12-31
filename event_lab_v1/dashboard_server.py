@@ -12,7 +12,7 @@ from rows_v28 import route
 from integrity_v28 import output_pins
 from cockpit_core import sha
 from shadow_v27 import atomic
-from alpha_v29 import audit as alpha_audit
+from alpha_v30 import status as alpha_audit
 ASSETS=APP/"dashboard"
 def safe_read(p):
     if not p.is_file():return {}
@@ -37,6 +37,17 @@ def parse_params(body):
     return Params(**p)
 def dispatch(state,sync_base,path,body):
     if path=="/api/overview":return overview(state,sync_base)
+    if path=="/api/multiasset":
+        root=state/"multiasset_v30";x=safe_read(root/"latest.json")
+        return {"scan":x,"carry":safe_read(root/"carry.json")}
+    if path=="/api/equity-search":
+        root=state/"multiasset_v30";u=safe_read(root/"universe.json");query=str(body.get("query",""))[:100].casefold()
+        rows=[r for r in u.get("rows",[]) if query in (str(r.get("ticker",""))+" "+str(r.get("name",""))).casefold()]
+        offset=int(body.get("offset",0))
+        if not 0<=offset<=100000:raise ValueError("invalid offset")
+        events=safe_read(root/"equity_events.json") or []
+        event_rows=[r for r in events if not query or query in (str(r.get("company",""))+" "+" ".join(r.get("tickers",[]))).casefold()]
+        return {"total":len(rows),"offset":offset,"rows":rows[offset:offset+100],"event_total":len(event_rows),"events":event_rows[:100],"source":u.get("source")}
     if path=="/api/radar":return safe_read(state/"radar_v29/latest.json") or {"status":"NOT_SCANNED"}
     if path=="/api/alpha":return alpha_audit(state)
     if path=="/api/quotes":return safe_read(state/"quotes_v29/status.json") or {"status":"NOT_CONFIGURED"}
