@@ -1,0 +1,25 @@
+{
+  "version": "2.4",
+  "output_sha256": {
+    "report.json": "fa9a8d4c7282721047f64a5f884fe05e7a3f84906c6c2858d16bdee44c3c5d4f",
+    "audit.csv": "3fb5da93e0172255673d48cb67194d5d03e00c9ee62312f7c59e3dfdce6c3df8",
+    "selections.csv": "0cbd7ce26bb8fdda243e347b5c0daaf13e58172ca62cc52b426a0f930118dccf",
+    "replay.json": "b3773652835b222642595efc9d24b6f43549ea3ed4e5581dbe348464d516b367",
+    "opportunities.csv": "d804394e58d8a7bc21a8883c411e914fb4e7dd48cc61ce20a9f75df52a2becdb",
+    "paths.csv": "9005c59df810192865da00393aeb792f34fc22a0c117619a478f516c8c5e220b"
+  },
+  "snapshot_sha256": {
+    "report.json": "fa9a8d4c7282721047f64a5f884fe05e7a3f84906c6c2858d16bdee44c3c5d4f",
+    "selections.csv": "0cbd7ce26bb8fdda243e347b5c0daaf13e58172ca62cc52b426a0f930118dccf"
+  },
+  "verification": {
+    "mac": "pending",
+    "raven": "pending",
+    "baseline_reproduced": 150,
+    "max_pnl_diff": 8.526512829121202e-14,
+    "tests": "121 passed",
+    "prefix": "V24_BASELINE_AND_PREFIX_PASS 150 737 178",
+    "cloud_actual_widget": "PASS, CHECKED, 43 trades, 1858.2251995162624",
+    "cloud_snapshot_widget": "PASS, CHECKED, 43 trades, 1858.2251995162624"
+  }
+}

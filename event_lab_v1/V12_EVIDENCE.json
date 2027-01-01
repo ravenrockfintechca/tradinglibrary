@@ -1,0 +1,381 @@
+{
+  "version": "1.2",
+  "created_utc": "2026-12-30T02:10:27.512843+00:00",
+  "start": "2011-01-01",
+  "holdout_start": "2020-01-01",
+  "end": "2025-12-31",
+  "live_orders": false,
+  "archive": {
+    "commit": "4b8be62fb9bfa8463f49d82639ba39bb22c95478",
+    "option_rows": 24681665,
+    "files": [
+      {
+        "file": "options_2008.parquet",
+        "rows": 515605,
+        "bytes": 7562100,
+        "git_blob_sha1": "ad1d07fcc2216a0125e5bdbd52f3b403bce902bd",
+        "sha256": "78acbfa15264b197b4bf77dca5f8f03d218a440249259d9d6d28f1f7a1f21194",
+        "first": "2008-01-02",
+        "last": "2008-12-31",
+        "sessions": 253
+      },
+      {
+        "file": "options_2009.parquet",
+        "rows": 590521,
+        "bytes": 7401929,
+        "git_blob_sha1": "5c2511a729a37e5c02c80cf1027816cb37cfd214",
+        "sha256": "b724cf4de8db83bb29a14aba501e3a77ed8f8d3db831f498544f0c557c310db6",
+        "first": "2009-01-02",
+        "last": "2009-12-31",
+        "sessions": 251
+      },
+      {
+        "file": "options_2010.parquet",
+        "rows": 530778,
+        "bytes": 10334068,
+        "git_blob_sha1": "f1faea3b183837560b38c4566b58f41b4e4931d7",
+        "sha256": "cde8f19b498eb9462add9e3aba42373b948d85ca742372cc5187098f3bd4af5d",
+        "first": "2010-01-04",
+        "last": "2010-12-31",
+        "sessions": 252
+      },
+      {
+        "file": "options_2011.parquet",
+        "rows": 587018,
+        "bytes": 13014173,
+        "git_blob_sha1": "c1e7c79f0da142c5e22451b19e616ecfb669c415",
+        "sha256": "9cefcf6c4a7961967a0e6abbf30568e69c5ed4c33b08a27f6f246adc5fe26f8a",
+        "first": "2011-01-03",
+        "last": "2011-12-30",
+        "sessions": 252
+      },
+      {
+        "file": "options_2012.parquet",
+        "rows": 682650,
+        "bytes": 14826465,
+        "git_blob_sha1": "05640431881f3bd54e517a8901335ffac3971bed",
+        "sha256": "88dd7ee7bf69227e81df718b3fcce9c22e8bb623afa92b26a02c20992619b764",
+        "first": "2012-01-03",
+        "last": "2012-12-31",
+        "sessions": 250
+      },
+      {
+        "file": "options_2013.parquet",
+        "rows": 713879,
+        "bytes": 15784673,
+        "git_blob_sha1": "bb65d394a5b185807217c287b3dd97a89023ee5e",
+        "sha256": "e538a59bdaa04ca1fe942ba6a6e19ce12448a2cc7595bf46069c0e806f0115e4",
+        "first": "2013-01-02",
+        "last": "2013-12-31",
+        "sessions": 252
+      },
+      {
+        "file": "options_2014.parquet",
+        "rows": 842553,
+        "bytes": 19077869,
+        "git_blob_sha1": "ed6a68481f5780ebee0675b4ff106ea14f191b98",
+        "sha256": "2a53858421c82e8b902a092219ae89a528a8f29a007686edb929e6ffc934df8a",
+        "first": "2014-01-02",
+        "last": "2014-12-31",
+        "sessions": 252
+      },
+      {
+        "file": "options_2015.parquet",
+        "rows": 988086,
+        "bytes": 22475862,
+        "git_blob_sha1": "6b0a72abba330fc204cf9d1c2e17a515e3de798a",
+        "sha256": "bd1759b11005573eb5bec014d9dc54d14dcf38bfdf4ec814c8ec06c1f97de390",
+        "first": "2015-01-02",
+        "last": "2015-12-31",
+        "sessions": 252
+      },
+      {
+        "file": "options_2016.parquet",
+        "rows": 1104007,
+        "bytes": 25815517,
+        "git_blob_sha1": "5cc456dc31bcfadecf2fd1236c0623d119199aad",
+        "sha256": "bb478992a15b3835628bd403df61ee9ae39a17086f9c5a8340ed0aeaa70168bf",
+        "first": "2016-01-04",
+        "last": "2016-12-30",
+        "sessions": 252
+      },
+      {
+        "file": "options_2017.parquet",
+        "rows": 1224215,
+        "bytes": 28570034,
+        "git_blob_sha1": "86e3a718e48dddfed66c73a6d23ccb688bcb1016",
+        "sha256": "aeda77eec89b8a057a029687980e73bb14c4d87bda3799be9a1145835dd16ca4",
+        "first": "2017-01-03",
+        "last": "2017-12-29",
+        "sessions": 251
+      },
+      {
+        "file": "options_2018.parquet",
+        "rows": 1501616,
+        "bytes": 36266339,
+        "git_blob_sha1": "473e4fe80281ca9371b5f531b97f19394e8e2814",
+        "sha256": "d8160f74bfea26d8b3c414acf897f3af03258d10ed9edd6a2a67b8c1a06308c5",
+        "first": "2018-01-02",
+        "last": "2018-12-31",
+        "sessions": 250
+      },
+      {
+        "file": "options_2019.parquet",
+        "rows": 1689059,
+        "bytes": 41731396,
+        "git_blob_sha1": "2d06f2ca587452ea9a6ffa52e6ddc4262c3e6f4d",
+        "sha256": "c81e9b16545d1ea232c576fa4e851bdfe944d8611133efe4aff489f3de242000",
+        "first": "2019-01-02",
+        "last": "2019-12-31",
+        "sessions": 251
+      },
+      {
+        "file": "options_2020.parquet",
+        "rows": 2346116,
+        "bytes": 59100008,
+        "git_blob_sha1": "f0093698ac9fbbe7dbd9159735fcb73ff9418ff2",
+        "sha256": "4e69fbbcb55139a84a3d58b85c87982fce52ec3044cbb510d422c4061aa1e5eb",
+        "first": "2020-01-02",
+        "last": "2020-12-31",
+        "sessions": 252
+      },
+      {
+        "file": "options_2021.parquet",
+        "rows": 2555800,
+        "bytes": 64071426,
+        "git_blob_sha1": "459555aaed9be451a504d68d2db6cce4b94c3a6d",
+        "sha256": "70bda2517a294a7656441fc9af6e6ecf639fbe18f2d64baee366f5c8ee13de3d",
+        "first": "2021-01-04",
+        "last": "2021-12-31",
+        "sessions": 252
+      },
+      {
+        "file": "options_2022.parquet",
+        "rows": 2252820,
+        "bytes": 57070606,
+        "git_blob_sha1": "f0a15b8263b7650147bfa62bce2cd44d59ef17a5",
+        "sha256": "8b177841e2d76711e2c8130b751ef5ff35a719dcb0fb9784da788288a1867c33",
+        "first": "2022-01-03",
+        "last": "2022-12-30",
+        "sessions": 251
+      },
+      {
+        "file": "options_2023.parquet",
+        "rows": 1943946,
+        "bytes": 47343699,
+        "git_blob_sha1": "ead8adeee0689d26e49f5b39f6d5536443931ac3",
+        "sha256": "5f80be7ffa3b855525ac4dc2b055fd44790438f200f3e2ac58a8ec62e537b520",
+        "first": "2023-01-03",
+        "last": "2023-12-29",
+        "sessions": 250
+      },
+      {
+        "file": "options_2024.parquet",
+        "rows": 2292800,
+        "bytes": 56948550,
+        "git_blob_sha1": "8e0b7ca48dffa92fe93ceeffefdfce8557eab74a",
+        "sha256": "d9bf7c14b5bfb01cf03bc413773d30eee14026afc377e2daf3d0691a92a0b38d",
+        "first": "2024-01-02",
+        "last": "2024-12-31",
+        "sessions": 253
+      },
+      {
+        "file": "options_2025.parquet",
+        "rows": 2320196,
+        "bytes": 58216546,
+        "git_blob_sha1": "133bf1d95c3479149bf4771bc8b3fd8b625064ce",
+        "sha256": "77def9302fec018a926b270841a6507bfd69a5e46b3680fbb78267f73efb611e",
+        "first": "2025-01-02",
+        "last": "2025-12-12",
+        "sessions": 238
+      },
+      {
+        "file": "underlying_prices.parquet",
+        "rows": 6570,
+        "bytes": 252066,
+        "git_blob_sha1": "4c22934a77ba09ced10fd1c413b5d8c9e0cb4a8d",
+        "sha256": "847e60a441eb10969d87cd4a6da604257b782d9076168f68d5730b84096c79db",
+        "first": "1999-11-01",
+        "last": "2025-12-12",
+        "sessions": 6570
+      }
+    ],
+    "event_slice_rows": 2167819,
+    "standard_event_slice_rows": 2167819,
+    "underlying_rows": 6570,
+    "underlying_first": "1999-11-01",
+    "underlying_last": "2025-12-12"
+  },
+  "data": {
+    "AAPL": {
+      "rows": 11603,
+      "first": "1980-12-12",
+      "last": "2026-12-28",
+      "source": "https://pubmarks.github.io/datasets/stocks/AAPL/ohlcv.csv",
+      "adjustment": "upstream yfinance auto_adjust=False; split continuity observed; price-return, not dividend total return"
+    },
+    "USMPD_events": 281,
+    "manifest": [
+      {
+        "name": "USMPD.xlsx",
+        "sha256": "5feac163a18b67d403b65007df31ee17d4e99c5d05d823f828908bb74b265bae",
+        "bytes": 200339
+      },
+      {
+        "name": "SP500.csv",
+        "sha256": "607758cd7488b24668b09aaca8a1b458170fc30aabde0d910e4faede9712020b",
+        "bytes": 48884
+      },
+      {
+        "name": "apple.json",
+        "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
+        "bytes": 3859564
+      },
+      {
+        "name": "AAPL_pubmarks.csv",
+        "sha256": "e847a192e890ed2f7330ee04a145a9fea6994639bd58ae3da00cfd2fca383e79",
+        "bytes": 529040
+      }
+    ]
+  },
+  "strategies": {
+    "event_volatility": {
+      "status": "HISTORICAL_EOD_QUOTE_REPLAY_RESEARCH",
+      "baseline": {
+        "development": {
+          "trades": 71,
+          "mean_net_return": -0.10325747265339659,
+          "win_rate": 0.2535211267605634,
+          "worst_trade": -0.6234160077981156,
+          "pnl_usd_one_straddle_sum": -2562.6000000000017,
+          "debit_usd_sum": 20295.3,
+          "median_net_return": -0.1662504459507672
+        },
+        "holdout": {
+          "trades": 47,
+          "mean_net_return": 0.04491120056233592,
+          "win_rate": 0.40425531914893614,
+          "worst_trade": -0.5170533518657116,
+          "pnl_usd_one_straddle_sum": 500.80000000000297,
+          "debit_usd_sum": 35441.1,
+          "median_net_return": -0.1709997726066853
+        }
+      },
+      "gated": {
+        "development": {
+          "trades": 0,
+          "mean_net_return": null,
+          "win_rate": null,
+          "worst_trade": null,
+          "pnl_usd_one_straddle_sum": null,
+          "debit_usd_sum": null,
+          "median_net_return": null
+        },
+        "holdout": {
+          "trades": 0,
+          "mean_net_return": null,
+          "win_rate": null,
+          "worst_trade": null,
+          "pnl_usd_one_straddle_sum": null,
+          "debit_usd_sum": null,
+          "median_net_return": null
+        }
+      },
+      "coverage": {
+        "COMPLETED_BASELINE_ONLY": 118,
+        "NO_SIGNAL_CHAIN": 1
+      },
+      "scheduled_events": 119,
+      "baseline_count": 118,
+      "selected_count": 0,
+      "unresolved_exit": 0
+    },
+    "macro_repricing": {
+      "status": "HISTORICAL_SPY_CLOSE_PROXY_RESEARCH",
+      "SPY": {
+        "development": {
+          "trades": 7,
+          "mean_net_return": 0.004429555758069565,
+          "win_rate": 0.5714285714285714,
+          "worst_trade": -0.021368976817572993
+        },
+        "holdout": {
+          "trades": 7,
+          "mean_net_return": 0.014312173784235913,
+          "win_rate": 0.8571428571428571,
+          "worst_trade": -0.015578767207624744
+        }
+      },
+      "index_reference": {
+        "development": {
+          "trades": 1,
+          "mean_net_return": -0.021588306814405378,
+          "win_rate": 0.0,
+          "worst_trade": -0.021588306814405378
+        },
+        "holdout": {
+          "trades": 7,
+          "mean_net_return": 0.014792049429742691,
+          "win_rate": 0.8571428571428571,
+          "worst_trade": -0.01520773346625981
+        }
+      }
+    },
+    "fundamental_revision": {
+      "status": "HISTORICAL_AAPL_CLOSE_PROXY_RESEARCH",
+      "metrics": {
+        "development": {
+          "trades": 1,
+          "mean_net_return": -0.025989099353253886,
+          "win_rate": 0.0,
+          "worst_trade": -0.025989099353253886
+        },
+        "holdout": {
+          "trades": 5,
+          "mean_net_return": 0.019052904606809418,
+          "win_rate": 0.8,
+          "worst_trade": -0.011508595770576611
+        }
+      },
+      "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "eligible_revisions": 32,
+      "quarterly_revisions": 25
+    }
+  },
+  "last_refresh": {
+    "utc": "2026-12-30T02:07:12.999210+00:00",
+    "sources": {
+      "SEC": {
+        "status": "CONTACT_REQUIRED",
+        "cached": true
+      },
+      "AAPL": {
+        "status": "REFRESHED",
+        "sha256": "e847a192e890ed2f7330ee04a145a9fea6994639bd58ae3da00cfd2fca383e79"
+      },
+      "USMPD": {
+        "status": "REFRESHED",
+        "sha256": "5feac163a18b67d403b65007df31ee17d4e99c5d05d823f828908bb74b265bae"
+      },
+      "FRED": {
+        "status": "REFRESH_FAILED",
+        "cached": true,
+        "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      },
+      "SPY_daily_candidate": {
+        "status": "REFRESH_FAILED",
+        "date": "2026-12-29",
+        "error": "TimeoutError: The read operation timed out"
+      },
+      "SPY_archive": {
+        "status": "PINNED_STATIC",
+        "commit": "4b8be62fb9bfa8463f49d82639ba39bb22c95478",
+        "latest_archive_year": 2025
+      },
+      "SPY_marketdata_candidate": {
+        "status": "FREE_ACCOUNT_TOKEN_REQUIRED",
+        "note": "adapter implemented after the public refresh probe; authenticated source not tested"
+      }
+    }
+  }
+}

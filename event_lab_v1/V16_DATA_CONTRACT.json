@@ -1,0 +1,15 @@
+{
+  "status":"DEFERRED_BY_USER",
+  "mode":"research_staging_only",
+  "live_scheduler_changed":false,
+  "sources":[
+    {"id":"USMPD","kind":"official FOMC monetary event","existing":true,"field":"UST2Y","units":"percentage points -> bp","availability":"official event window; post-event only","url":"https://www.frbsf.org/research-and-insights/data-and-indicators/us-monetary-policy-event-study-database/"},
+    {"id":"EA_MPD","kind":"official ECB monetary event","existing":true,"field":"OIS_2Y","units":"bp","availability":"official event window; post-event only","url":"https://www.ecb.europa.eu/pub/pdf/annex/Dataset_EA-MPD.xlsx"},
+    {"id":"BLS_FIRST_PRINT","kind":"official release archive","existing":false,"fields":["CPI headline m/m percent","NFP thousands"],"availability":"release date, actual verification","url":"https://www.bls.gov/bls/news-release/"},
+    {"id":"FF_SNAPSHOT","kind":"retrospective third-party consensus candidate","existing":false,"sha256":"f4e92bca4168cfe6e4598d3d2a69ac933dfd6c7c94550e056498a418e3efaf5e","end":"2025-04-07","gates":["forecast vintage not certified","retention and reuse terms require verification","not continuous feed"],"url":"https://huggingface.co/datasets/Ehsanrs2/Forex_Factory_Calendar"},
+    {"id":"CLEVELAND_NOWCAST","kind":"official model forecast candidate, not consensus","existing":false,"gates":["historical forecast vintage and exact availability must verify"],"url":"https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"},
+    {"id":"MARKETDATA_FREE","kind":"delayed EOD options candidate","existing":false,"gates":["actual free token","confirmed retention","candidate quote validation","no archive splice"],"url":"https://www.marketdata.app/docs/api/options/chain/"}
+  ],
+  "unified_acceptance":["source and license verification","immutable raw snapshot and hashes","UTC availability timestamp and time zone","vintage and revision fields","contract and quote identity validation","coverage and missingness audit","separate candidate and backtest namespaces","daily scheduler smoke test on Mac","no paid fallback"],
+  "preserve":["ai.ztrader.eventlab.sync","ai.ztrader.eventlab.data-v13","existing chain collector","Z-QCC frozen","main"]
+}

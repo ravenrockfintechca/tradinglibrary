@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+local_state/
+outputs/
+*.executed.ipynb

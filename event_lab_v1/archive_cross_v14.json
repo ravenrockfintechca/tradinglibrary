@@ -1,0 +1,69 @@
+{
+  "commit": "4b8be62fb9bfa8463f49d82639ba39bb22c95478",
+  "files": {
+    "iwm/options_2019.parquet": {
+      "bytes": 26755837,
+      "git_blob_sha1": "d59b887c9bcf2f2a1878340f01809f3fc7fb2644"
+    },
+    "iwm/options_2020.parquet": {
+      "bytes": 38278654,
+      "git_blob_sha1": "120a5b2033f6aa970b574c992095e49e83ce4570"
+    },
+    "iwm/options_2021.parquet": {
+      "bytes": 47748887,
+      "git_blob_sha1": "c056814478a1d6777a29bad843dec33c32377491"
+    },
+    "iwm/options_2022.parquet": {
+      "bytes": 47465438,
+      "git_blob_sha1": "1bfc5d3fd5f04b0a5afd817a01b48c22e11262e6"
+    },
+    "iwm/options_2023.parquet": {
+      "bytes": 42289198,
+      "git_blob_sha1": "c94e47b8b5f1e1657fd1fd7871664bf8e09661db"
+    },
+    "iwm/options_2024.parquet": {
+      "bytes": 46366769,
+      "git_blob_sha1": "e7b81265b94d2a60a695eeb224182fcbf4edac26"
+    },
+    "iwm/options_2025.parquet": {
+      "bytes": 43819833,
+      "git_blob_sha1": "e64673b762a90eab9a77b12c04fe2e83574e1a99"
+    },
+    "iwm/underlying_prices.parquet": {
+      "bytes": 257707,
+      "git_blob_sha1": "669baaa4078bfdc82f94f2178e8c0b215b5afcf9"
+    },
+    "qqq/options_2019.parquet": {
+      "bytes": 30998008,
+      "git_blob_sha1": "95386cb37a6b1ca757e7fd6a0b0fd458c91e04ca"
+    },
+    "qqq/options_2020.parquet": {
+      "bytes": 59412637,
+      "git_blob_sha1": "9d7abe1144c55e0091d28eca61deec4ac72393a5"
+    },
+    "qqq/options_2021.parquet": {
+      "bytes": 74224966,
+      "git_blob_sha1": "3488cffd498a8851861a8dca7d1849a748bc759d"
+    },
+    "qqq/options_2022.parquet": {
+      "bytes": 69941736,
+      "git_blob_sha1": "e9bcb16986835e3eba304300aeb6d6a8ed56bbe9"
+    },
+    "qqq/options_2023.parquet": {
+      "bytes": 71647343,
+      "git_blob_sha1": "bbaa5aeefc54c76628142a6e95c7424995049063"
+    },
+    "qqq/options_2024.parquet": {
+      "bytes": 82434832,
+      "git_blob_sha1": "40c1c2fd986da9b5bcf363cd44c9d5ac3eecc8c3"
+    },
+    "qqq/options_2025.parquet": {
+      "bytes": 85765453,
+      "git_blob_sha1": "e92ad6b5c2e757d2c869f747a94853e630142cbf"
+    },
+    "qqq/underlying_prices.parquet": {
+      "bytes": 332454,
+      "git_blob_sha1": "f3a892bc4c88c692900b5c0071322c6db408996a"
+    }
+  }
+}

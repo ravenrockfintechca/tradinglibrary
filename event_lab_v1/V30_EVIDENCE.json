@@ -1,0 +1,693 @@
+{
+  "date_jst": "2026-12-31",
+  "owner_v29_log": {
+    "sync_commit": "d43ab388598e3d141b3393611c9136193bfb57ac",
+    "installed_jobs": 3,
+    "archive_verified": 33,
+    "macro_verified": 26,
+    "all_executor_missing_21_reported_match": true,
+    "bundles_absent": true
+  },
+  "executor_macro": {
+    "macro_verified": 224,
+    "macro_required": 245,
+    "archive_verified": 33,
+    "complete": false
+  },
+  "new_row_replay": "BLOCKED_AWAITING_OWNER_EXACT_FILES",
+  "tests": 154,
+  "tests_status": "PASS",
+  "http": [
+    {
+      "v30_api": "PASS",
+      "scan": {
+        "equities": "COMPLETE_SAMPLE",
+        "ethereum": "COMPLETE_SAMPLE",
+        "bitcoin": "COMPLETE_SAMPLE",
+        "funding": "COMPLETE_SAMPLE",
+        "liquidations": "COMPLETE_SAMPLE"
+      },
+      "AAPL_matches": 1,
+      "certified": 0,
+      "carry": "HISTORICAL_PROXY_RESEARCH_ONLY"
+    },
+    {
+      "os": "Linux",
+      "dashboard": "LIVE_HTTP_PASS",
+      "release": "manual checkout",
+      "sync": {
+        "status": null,
+        "commit": null,
+        "at": null,
+        "notebooks": null
+      },
+      "restart_required": false,
+      "checked_rows": 32,
+      "summary": 32,
+      "failed": [],
+      "results": [
+        {
+          "strategy": "25/CALENDAR/BASE_H3",
+          "status": "CHECKED",
+          "n": 16,
+          "net_pnl": 700.6141698648048
+        },
+        {
+          "strategy": "25/CALENDAR/FAMILY_SURFACE",
+          "status": "CHECKED",
+          "n": 4,
+          "net_pnl": -724.4098242853379
+        },
+        {
+          "strategy": "25/CALENDAR/ADAPTIVE_EXIT",
+          "status": "CHECKED",
+          "n": 16,
+          "net_pnl": -295.4573358906856
+        },
+        {
+          "strategy": "25/CALENDAR/STRICT_GATE",
+          "status": "CHECKED",
+          "n": 0,
+          "net_pnl": 0.0
+        },
+        {
+          "strategy": "25/DEBIT/BASE_H3",
+          "status": "CHECKED",
+          "n": 43,
+          "net_pnl": 1858.2251995162624
+        },
+        {
+          "strategy": "25/DEBIT/FAMILY_SURFACE",
+          "status": "CHECKED",
+          "n": 43,
+          "net_pnl": 1105.35250286694
+        },
+        {
+          "strategy": "25/DEBIT/ADAPTIVE_EXIT",
+          "status": "CHECKED",
+          "n": 43,
+          "net_pnl": 1018.6362250163195
+        },
+        {
+          "strategy": "25/DEBIT/STRICT_GATE",
+          "status": "CHECKED",
+          "n": 0,
+          "net_pnl": 0.0
+        },
+        {
+          "strategy": "24/CALENDAR/E1_H3",
+          "status": "CHECKED",
+          "n": 16,
+          "net_pnl": 700.6141698648048
+        },
+        {
+          "strategy": "24/CALENDAR/E2_H3",
+          "status": "CHECKED",
+          "n": 14,
+          "net_pnl": 744.1098576714732
+        },
+        {
+          "strategy": "24/CALENDAR/ENTRY_RANK",
+          "status": "CHECKED",
+          "n": 14,
+          "net_pnl": 744.1098576714732
+        },
+        {
+          "strategy": "24/CALENDAR/STOPPING",
+          "status": "CHECKED",
+          "n": 15,
+          "net_pnl": 923.7912313539045
+        },
+        {
+          "strategy": "24/CALENDAR/RISK_EXIT",
+          "status": "CHECKED",
+          "n": 15,
+          "net_pnl": 961.1180910680582
+        },
+        {
+          "strategy": "24/CALENDAR/CONDITIONAL_GATE",
+          "status": "CHECKED",
+          "n": 0,
+          "net_pnl": 0.0
+        },
+        {
+          "strategy": "24/DEBIT/E1_H3",
+          "status": "CHECKED",
+          "n": 43,
+          "net_pnl": 1858.2251995162624
+        },
+        {
+          "strategy": "24/DEBIT/E2_H3",
+          "status": "CHECKED",
+          "n": 42,
+          "net_pnl": -259.8860445588123
+        },
+        {
+          "strategy": "24/DEBIT/ENTRY_RANK",
+          "status": "CHECKED",
+          "n": 42,
+          "net_pnl": 170.67616895761034
+        },
+        {
+          "strategy": "24/DEBIT/STOPPING",
+          "status": "CHECKED",
+          "n": 43,
+          "net_pnl": 1105.35250286694
+        },
+        {
+          "strategy": "24/DEBIT/RISK_EXIT",
+          "status": "CHECKED",
+          "n": 40,
+          "net_pnl": 1178.0124487696596
+        },
+        {
+          "strategy": "24/DEBIT/CONDITIONAL_GATE",
+          "status": "CHECKED",
+          "n": 0,
+          "net_pnl": 0.0
+        },
+        {
+          "strategy": "23/CALENDAR/BASE",
+          "status": "CHECKED",
+          "n": 16,
+          "net_pnl": 637.4790929309278
+        },
+        {
+          "strategy": "23/CALENDAR/FRICTION",
+          "status": "CHECKED",
+          "n": 16,
+          "net_pnl": 649.2906355841765
+        },
+        {
+          "strategy": "23/CALENDAR/DEPTH",
+          "status": "CHECKED",
+          "n": 16,
+          "net_pnl": 700.6141698648048
+        },
+        {
+          "strategy": "23/CALENDAR/ATM",
+          "status": "CHECKED",
+          "n": 16,
+          "net_pnl": 637.4790929309278
+        },
+        {
+          "strategy": "23/CALENDAR/UTILITY_RANK",
+          "status": "CHECKED",
+          "n": 16,
+          "net_pnl": 649.2906355841765
+        },
+        {
+          "strategy": "23/CALENDAR/UTILITY_GATE",
+          "status": "CHECKED",
+          "n": 0,
+          "net_pnl": 0.0
+        },
+        {
+          "strategy": "23/DEBIT/BASE",
+          "status": "CHECKED",
+          "n": 44,
+          "net_pnl": 707.7420442403989
+        },
+        {
+          "strategy": "23/DEBIT/FRICTION",
+          "status": "CHECKED",
+          "n": 43,
+          "net_pnl": 1832.5263906436257
+        },
+        {
+          "strategy": "23/DEBIT/DEPTH",
+          "status": "CHECKED",
+          "n": 43,
+          "net_pnl": 1858.2251995162624
+        },
+        {
+          "strategy": "23/DEBIT/ATM",
+          "status": "CHECKED",
+          "n": 43,
+          "net_pnl": 1840.2644749411236
+        },
+        {
+          "strategy": "23/DEBIT/UTILITY_RANK",
+          "status": "CHECKED",
+          "n": 43,
+          "net_pnl": 1840.2644749411236
+        },
+        {
+          "strategy": "23/DEBIT/UTILITY_GATE",
+          "status": "CHECKED",
+          "n": 0,
+          "net_pnl": 0.0
+        },
+        {
+          "strategy": "22/CALENDAR/BASE",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 16,
+          "net_pnl": 740.3999999999999
+        },
+        {
+          "strategy": "22/CALENDAR/ROBUST",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 15,
+          "net_pnl": 699.0
+        },
+        {
+          "strategy": "22/CALENDAR/STRUCTURAL",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 3,
+          "net_pnl": 309.1999999999997
+        },
+        {
+          "strategy": "22/CALENDAR/CONDITIONAL",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 0,
+          "net_pnl": 0
+        },
+        {
+          "strategy": "22/CALENDAR/STRICT",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 0,
+          "net_pnl": 0
+        },
+        {
+          "strategy": "22/DEBIT/BASE",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 44,
+          "net_pnl": 1024.6000000000004
+        },
+        {
+          "strategy": "22/DEBIT/ROBUST",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 43,
+          "net_pnl": 2140.2
+        },
+        {
+          "strategy": "22/DEBIT/STRUCTURAL",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 19,
+          "net_pnl": 593.6000000000003
+        },
+        {
+          "strategy": "22/DEBIT/CONDITIONAL",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 0,
+          "net_pnl": 0
+        },
+        {
+          "strategy": "22/DEBIT/STRICT",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 0,
+          "net_pnl": 0
+        },
+        {
+          "strategy": "21/CALENDAR",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 38,
+          "net_pnl": 1011.2000000000005
+        },
+        {
+          "strategy": "21/DIAGONAL",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 60,
+          "net_pnl": -2144.9999999999986
+        },
+        {
+          "strategy": "21/DEBIT",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 234,
+          "net_pnl": 298.6000000000038
+        },
+        {
+          "strategy": "21/POOLED",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 0,
+          "net_pnl": 0
+        },
+        {
+          "strategy": "21/PARTIAL",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 30,
+          "net_pnl": -241.00000000000017
+        },
+        {
+          "strategy": "21/BAYES_GATE",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 0,
+          "net_pnl": 0
+        },
+        {
+          "strategy": "20/CALENDAR_SSVI",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 22,
+          "net_pnl": 270.80000000000075
+        },
+        {
+          "strategy": "20/DIAGONAL_SSVI",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 39,
+          "net_pnl": -2156.3999999999983
+        },
+        {
+          "strategy": "20/DEBIT_BASE",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 44,
+          "net_pnl": 1024.6000000000004
+        },
+        {
+          "strategy": "20/EQUAL_EXPERT",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 8,
+          "net_pnl": -146.8
+        },
+        {
+          "strategy": "20/ONLINE_MEAN",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 0,
+          "net_pnl": 0
+        },
+        {
+          "strategy": "20/ONLINE_NO_TRADE",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 0,
+          "net_pnl": 0
+        },
+        {
+          "strategy": "17/SHORT_H1",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 53,
+          "net_pnl": 554.200000000001
+        },
+        {
+          "strategy": "17/COMMON_H1",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 53,
+          "net_pnl": 97.2000000000017
+        },
+        {
+          "strategy": "17/COMMON_H3",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 53,
+          "net_pnl": 626.200000000001
+        },
+        {
+          "strategy": "17/COMMON_H5",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 50,
+          "net_pnl": 1836.000000000001
+        },
+        {
+          "strategy": "18/CALENDAR",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 103,
+          "net_pnl": -4737.800000000001
+        },
+        {
+          "strategy": "18/CALENDAR/SSVI",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 22,
+          "net_pnl": 270.80000000000086
+        },
+        {
+          "strategy": "18/DIAGONAL",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 104,
+          "net_pnl": -5190.399999999999
+        },
+        {
+          "strategy": "18/DIAGONAL/SSVI",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 39,
+          "net_pnl": -2156.3999999999974
+        },
+        {
+          "strategy": "19/CALENDAR",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 103,
+          "net_pnl": -4737.800000000001
+        },
+        {
+          "strategy": "19/CALENDAR/SSVI",
+          "status": "ARCHIVED_REPORT_MATCH",
+          "n": 22,
+          "net_pnl": 270.80000000000075
+        }
+      ]
+    },
+    {
+      "model": "BLOCKED",
+      "error": "HTTP 503: {\"error\": \"URLError: operation unavailable\"}",
+      "url": "http://127.0.0.1:11434/v1"
+    }
+  ],
+  "scan": {
+    "equities": {
+      "status": "COMPLETE_SAMPLE",
+      "universe": 7536,
+      "unique_issuers": 5992,
+      "events": 1665,
+      "scanned_days": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28"
+      ],
+      "invalid_rows": 0,
+      "errors": [],
+      "sources": [
+        {
+          "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+          "request": null,
+          "sha256": "101ab2cad5a42c3fbc071953fafdaa8345dc8b9c4bf60550ed08adc88ab01b8e",
+          "fetched_utc": "2026-12-31T12:20:18.874467+00:00"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261230.idx",
+          "request": null,
+          "sha256": "f085a8f6babcf7deede8b54944e3b99f94464093292100e227112d222a2079f0",
+          "fetched_utc": "2026-12-31T12:20:24.185283+00:00"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261229.idx",
+          "request": null,
+          "sha256": "79eb5e06f9bd6a9404125fb67ecc31d4bd7b580170f0d64dc4b4f9edff2e107c",
+          "fetched_utc": "2026-12-31T12:20:28.843807+00:00"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261228.idx",
+          "request": null,
+          "sha256": "d94136f0942394e7aca3d96f90f2e18d6f3ecca9f68d1e6cf22f87b621cd42e5",
+          "fetched_utc": "2026-12-31T12:20:32.419229+00:00"
+        }
+      ],
+      "scope": "Current SEC exchange mapping, last 3 available completed index dates; not survivorship-free or all security types; no price ranking."
+    },
+    "ethereum": {
+      "status": "COMPLETE_SAMPLE",
+      "block": 26750154,
+      "block_hash": "0x0f199c873667aadfb9551331971063dbd78f6fdcf883172296392e2569bf6aa3",
+      "block_time_utc": "2026-12-31T12:06:47+00:00",
+      "transactions": 299,
+      "candidate_count": 0,
+      "sources": [
+        {
+          "url": "https://ethereum-rpc.publicnode.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "finalized",
+              true
+            ]
+          },
+          "sha256": "796be180eea0cd38f357a58ce8d49863d8df1fb6906ecfe8bc64195ba83ed897",
+          "fetched_utc": "2026-12-31T12:20:36.243689+00:00"
+        }
+      ],
+      "errors": [],
+      "scope": "One finalized block per scan; native external transactions >=100 ETH, receipt success, not wallet identity, exchange netflows or ERC20."
+    },
+    "bitcoin": {
+      "status": "COMPLETE_SAMPLE",
+      "sources": [
+        {
+          "url": "https://mempool.space/api/blocks",
+          "request": null,
+          "sha256": "c797d95426c235a709bbf2ee8c4976a2088b681a5e7fce08ec35410f46694731",
+          "fetched_utc": "2026-12-31T12:20:39.432315+00:00"
+        }
+      ],
+      "scope": "Recent block statistics, not whale transfer or exchange flow"
+    },
+    "funding": {
+      "status": "COMPLETE_SAMPLE",
+      "sources": [
+        {
+          "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&limit=1000",
+          "request": null,
+          "sha256": "7e536f3889c6fcd36cd3b2bcae76cecc917996d622df239a0dad138837ae63f6",
+          "fetched_utc": "2026-12-31T12:20:43.105402+00:00"
+        },
+        {
+          "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&limit=1000",
+          "request": null,
+          "sha256": "d9fe9a712d0b6ec87a80d2a30661f880715f9e22aa18dabc3244c7e7ed44469f",
+          "fetched_utc": "2026-12-31T12:20:47.215237+00:00"
+        },
+        {
+          "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SOLUSDT&limit=1000",
+          "request": null,
+          "sha256": "b1be975a713cc276780e7cf8ae1062f99f9349544eec28d2f9477b8c90c6731b",
+          "fetched_utc": "2026-12-31T12:20:50.857513+00:00"
+        }
+      ],
+      "errors": {},
+      "series": {
+        "BTCUSDT": {
+          "n": 500,
+          "first": 1784332800000,
+          "last": 1798704000000,
+          "last_rate": 0.0001
+        },
+        "ETHUSDT": {
+          "n": 500,
+          "first": 1784332800000,
+          "last": 1798704000000,
+          "last_rate": 0.0001
+        },
+        "SOLUSDT": {
+          "n": 500,
+          "first": 1784332800000,
+          "last": 1798704000000,
+          "last_rate": 0.0001
+        }
+      },
+      "scope": "Binance settled historical funding, not realized strategy performance"
+    },
+    "liquidations": {
+      "status": "COMPLETE_SAMPLE",
+      "sources": [
+        {
+          "url": "https://www.okx.com/api/v5/public/liquidation-orders?instType=SWAP&uly=BTC-USDT&state=filled&limit=100",
+          "request": null,
+          "sha256": "20e44f2343602b1380dadcf5c0b5fedca8eafffb097c0561a74336d5104ef1b2",
+          "fetched_utc": "2026-12-31T12:20:53.831785+00:00"
+        }
+      ],
+      "scope": "OKX returned snapshot, contracts not USD, dedup within response; not exchange-wide historical coverage"
+    },
+    "stablecoin_flows": {
+      "status": "COMPLETE_SAMPLE",
+      "from_block": 26750123,
+      "to_block": 26750154,
+      "counts": {
+        "USDC": 3135,
+        "USDT": 3493
+      },
+      "gross_token_units": {
+        "USDC": 132680522.526603,
+        "USDT": 58712690.483532
+      },
+      "large_transfer_count": 23,
+      "sources": [
+        {
+          "url": "https://ethereum-rpc.publicnode.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "finalized",
+              false
+            ]
+          },
+          "sha256": "733ae50cf535fe8dadfa17532049a16731d9155b0905c9edda544778f7ae5c7d",
+          "fetched_utc": "2026-12-31T12:23:06.437486+00:00"
+        },
+        {
+          "url": "https://ethereum-rpc.publicnode.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getLogs",
+            "params": [
+              {
+                "fromBlock": "0x1982cab",
+                "toBlock": "0x1982cca",
+                "address": [
+                  "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+                  "0xdac17f958d2ee523a2206206994597c13d831ec7"
+                ],
+                "topics": [
+                  "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
+                ]
+              }
+            ]
+          },
+          "sha256": "822e7d529a5359e4a411895b142ebcead155e1e0e42195eb40b5dfb2c956d67b",
+          "fetched_utc": "2026-12-31T12:23:11.085973+00:00"
+        }
+      ],
+      "scope": "32 finalized Ethereum blocks USDC/USDT Transfer logs; gross token units, includes mint/burn/self/contract transfers, not net exchange flows or USD settlement"
+    }
+  },
+  "liquidation_rows": 100,
+  "btc_blocks": 10,
+  "eth_large_transfers_latest": 0,
+  "carry": {
+    "status": "HISTORICAL_PROXY_RESEARCH_ONLY",
+    "rule": {
+      "symbol": "BTCUSDT",
+      "window_days": 40,
+      "hold_hours": 8,
+      "delay_hours": 1,
+      "threshold": 0.0001,
+      "fee_per_leg_side": 0.0005,
+      "split": "first 20 days reference; last 20 days OOS; fixed thresholds, no optimization",
+      "capital": "fully funded spot plus short perpetual equal BTC amount; return denominator total entry gross notional"
+    },
+    "lo": 1795262400000,
+    "mid": 1796990400000,
+    "hi": 1798718400000,
+    "source": [
+      {
+        "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1795262400000&endTime=1798718400000&limit=1000",
+        "request": null,
+        "sha256": "b4f2bba7577179c8ac12c8df7c40d2eaf7d285daecc7d93fb3a3a9f9638b1536",
+        "fetched_utc": "2026-12-31T12:20:20.716220+00:00"
+      },
+      {
+        "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1795262400000&endTime=1798718400000&limit=1000",
+        "request": null,
+        "sha256": "22bcab60705de1789dec364d44b4df2aacfc70eb8ea454540c687395e470e861",
+        "fetched_utc": "2026-12-31T12:20:24.680685+00:00"
+      },
+      {
+        "url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1795262400000&endTime=1798718400000&limit=1000",
+        "request": null,
+        "sha256": "832969ad49aa88153bafda9acf560476b499829aad303b83464d835ac6a03496",
+        "fetched_utc": "2026-12-31T12:20:28.548675+00:00"
+      }
+    ],
+    "coverage": {
+      "funding": 120,
+      "spot": 961,
+      "perp": 961
+    },
+    "stats": {
+      "REFERENCE": {
+        "n": 0,
+        "net_pnl_usd_per_1_btc_each_leg": 0,
+        "mean_return_on_gross": null
+      },
+      "OOS": {
+        "n": 11,
+        "net_pnl_usd_per_1_btc_each_leg": -990.8030940261323,
+        "mean_return_on_gross": -0.0009486052529167194
+      }
+    },
+    "limitations": "Candle-open proxy not executable simultaneous fills. Fixed 5bp fees, no borrow/market impact, funding mark from exchange. Historical split not prospective certification."
+  },
+  "source_raw_files_verified": 15,
+  "qcc": "NOT_TOUCHED",
+  "new_cost": 0,
+  "source_raw_files_required": 15
+}

@@ -1,0 +1,2671 @@
+{
+  "version": "2.4",
+  "input_sha256": {
+    "paths.csv": "9005c59df810192865da00393aeb792f34fc22a0c117619a478f516c8c5e220b",
+    "opportunities.csv": "d804394e58d8a7bc21a8883c411e914fb4e7dd48cc61ce20a9f75df52a2becdb"
+  },
+  "folds": {
+    "2019/CALENDAR": {
+      "rank": 1,
+      "ce": {},
+      "entry_dates": 5,
+      "entry_rows": 14,
+      "policy": {},
+      "counts": {
+        "3/DOWN": {
+          "rows": 15,
+          "dates": 5
+        },
+        "3/UP": {
+          "rows": 2,
+          "dates": 2
+        },
+        "2/UP": {
+          "rows": 4,
+          "dates": 1
+        },
+        "2/DOWN": {
+          "rows": 22,
+          "dates": 6
+        },
+        "1/DOWN": {
+          "rows": 24,
+          "dates": 5
+        },
+        "1/UP": {
+          "rows": 4,
+          "dates": 2
+        },
+        "1/MISSING": {
+          "rows": 1,
+          "dates": 1
+        }
+      }
+    },
+    "2019/DEBIT": {
+      "rank": 1,
+      "ce": {},
+      "entry_dates": 4,
+      "entry_rows": 12,
+      "policy": {},
+      "counts": {
+        "3/DOWN": {
+          "rows": 11,
+          "dates": 4
+        },
+        "3/UP": {
+          "rows": 4,
+          "dates": 3
+        },
+        "2/DOWN": {
+          "rows": 15,
+          "dates": 4
+        },
+        "2/UP": {
+          "rows": 9,
+          "dates": 3
+        },
+        "1/DOWN": {
+          "rows": 16,
+          "dates": 4
+        },
+        "1/UP": {
+          "rows": 8,
+          "dates": 4
+        }
+      }
+    },
+    "2020/CALENDAR": {
+      "rank": 1,
+      "ce": {},
+      "entry_dates": 5,
+      "entry_rows": 14,
+      "policy": {},
+      "counts": {
+        "3/DOWN": {
+          "rows": 15,
+          "dates": 5
+        },
+        "3/UP": {
+          "rows": 2,
+          "dates": 2
+        },
+        "2/UP": {
+          "rows": 4,
+          "dates": 1
+        },
+        "2/DOWN": {
+          "rows": 22,
+          "dates": 6
+        },
+        "1/DOWN": {
+          "rows": 24,
+          "dates": 5
+        },
+        "1/UP": {
+          "rows": 4,
+          "dates": 2
+        },
+        "1/MISSING": {
+          "rows": 1,
+          "dates": 1
+        }
+      }
+    },
+    "2020/DEBIT": {
+      "rank": 1,
+      "ce": {},
+      "entry_dates": 11,
+      "entry_rows": 33,
+      "policy": {},
+      "counts": {
+        "3/DOWN": {
+          "rows": 23,
+          "dates": 8
+        },
+        "3/UP": {
+          "rows": 15,
+          "dates": 7
+        },
+        "2/DOWN": {
+          "rows": 38,
+          "dates": 11
+        },
+        "2/UP": {
+          "rows": 28,
+          "dates": 8
+        },
+        "1/DOWN": {
+          "rows": 47,
+          "dates": 11
+        },
+        "1/UP": {
+          "rows": 19,
+          "dates": 8
+        }
+      }
+    },
+    "2021/CALENDAR": {
+      "rank": 1,
+      "ce": {},
+      "entry_dates": 9,
+      "entry_rows": 22,
+      "policy": {},
+      "counts": {
+        "3/DOWN": {
+          "rows": 23,
+          "dates": 8
+        },
+        "3/UP": {
+          "rows": 3,
+          "dates": 3
+        },
+        "2/UP": {
+          "rows": 4,
+          "dates": 1
+        },
+        "2/DOWN": {
+          "rows": 36,
+          "dates": 10
+        },
+        "1/DOWN": {
+          "rows": 39,
+          "dates": 9
+        },
+        "1/UP": {
+          "rows": 5,
+          "dates": 3
+        },
+        "1/MISSING": {
+          "rows": 1,
+          "dates": 1
+        }
+      }
+    },
+    "2021/DEBIT": {
+      "rank": 1,
+      "ce": {},
+      "entry_dates": 12,
+      "entry_rows": 34,
+      "policy": {},
+      "counts": {
+        "3/DOWN": {
+          "rows": 24,
+          "dates": 9
+        },
+        "3/UP": {
+          "rows": 15,
+          "dates": 7
+        },
+        "2/DOWN": {
+          "rows": 40,
+          "dates": 12
+        },
+        "2/UP": {
+          "rows": 28,
+          "dates": 8
+        },
+        "1/DOWN": {
+          "rows": 49,
+          "dates": 12
+        },
+        "1/UP": {
+          "rows": 19,
+          "dates": 8
+        }
+      }
+    },
+    "2022/CALENDAR": {
+      "rank": 1,
+      "ce": {},
+      "entry_dates": 12,
+      "entry_rows": 27,
+      "policy": {},
+      "counts": {
+        "3/DOWN": {
+          "rows": 25,
+          "dates": 10
+        },
+        "3/UP": {
+          "rows": 5,
+          "dates": 4
+        },
+        "2/UP": {
+          "rows": 8,
+          "dates": 3
+        },
+        "2/DOWN": {
+          "rows": 40,
+          "dates": 13
+        },
+        "2/MISSING": {
+          "rows": 1,
+          "dates": 1
+        },
+        "1/DOWN": {
+          "rows": 45,
+          "dates": 12
+        },
+        "1/UP": {
+          "rows": 8,
+          "dates": 5
+        },
+        "1/MISSING": {
+          "rows": 2,
+          "dates": 2
+        }
+      }
+    },
+    "2022/DEBIT": {
+      "rank": 1,
+      "ce": {},
+      "entry_dates": 12,
+      "entry_rows": 34,
+      "policy": {},
+      "counts": {
+        "3/DOWN": {
+          "rows": 24,
+          "dates": 9
+        },
+        "3/UP": {
+          "rows": 15,
+          "dates": 7
+        },
+        "2/DOWN": {
+          "rows": 40,
+          "dates": 12
+        },
+        "2/UP": {
+          "rows": 28,
+          "dates": 8
+        },
+        "1/DOWN": {
+          "rows": 49,
+          "dates": 12
+        },
+        "1/UP": {
+          "rows": 19,
+          "dates": 8
+        }
+      }
+    },
+    "2023/CALENDAR": {
+      "rank": 2,
+      "ce": {
+        "1": -1.3946544122866609,
+        "2": -0.6065693358852284
+      },
+      "entry_dates": 17,
+      "entry_rows": 41,
+      "policy": {
+        "2/DOWN": true,
+        "1/DOWN": true
+      },
+      "counts": {
+        "3/DOWN": {
+          "rows": 28,
+          "dates": 11
+        },
+        "3/UP": {
+          "rows": 5,
+          "dates": 4
+        },
+        "2/UP": {
+          "rows": 15,
+          "dates": 7
+        },
+        "2/DOWN": {
+          "rows": 50,
+          "dates": 16
+        },
+        "2/MISSING": {
+          "rows": 1,
+          "dates": 1
+        },
+        "1/DOWN": {
+          "rows": 64,
+          "dates": 17
+        },
+        "1/UP": {
+          "rows": 17,
+          "dates": 9
+        },
+        "1/MISSING": {
+          "rows": 2,
+          "dates": 2
+        }
+      }
+    },
+    "2023/DEBIT": {
+      "rank": 2,
+      "ce": {
+        "1": -0.3585672436792873,
+        "2": -0.3510796555168536
+      },
+      "entry_dates": 25,
+      "entry_rows": 72,
+      "policy": {
+        "3/DOWN": true,
+        "2/DOWN": false,
+        "2/UP": false,
+        "1/DOWN": false,
+        "1/UP": false
+      },
+      "counts": {
+        "3/DOWN": {
+          "rows": 52,
+          "dates": 19
+        },
+        "3/UP": {
+          "rows": 34,
+          "dates": 13
+        },
+        "2/DOWN": {
+          "rows": 93,
+          "dates": 24
+        },
+        "2/UP": {
+          "rows": 54,
+          "dates": 16
+        },
+        "1/DOWN": {
+          "rows": 106,
+          "dates": 26
+        },
+        "1/UP": {
+          "rows": 41,
+          "dates": 17
+        }
+      }
+    },
+    "2024/CALENDAR": {
+      "rank": 2,
+      "ce": {
+        "1": -1.3078759260696549,
+        "2": -0.5712271539612086
+      },
+      "entry_dates": 20,
+      "entry_rows": 46,
+      "policy": {
+        "2/DOWN": true,
+        "1/DOWN": true
+      },
+      "counts": {
+        "3/DOWN": {
+          "rows": 28,
+          "dates": 11
+        },
+        "3/UP": {
+          "rows": 5,
+          "dates": 4
+        },
+        "2/UP": {
+          "rows": 19,
+          "dates": 9
+        },
+        "2/DOWN": {
+          "rows": 51,
+          "dates": 17
+        },
+        "2/MISSING": {
+          "rows": 1,
+          "dates": 1
+        },
+        "1/DOWN": {
+          "rows": 69,
+          "dates": 20
+        },
+        "1/UP": {
+          "rows": 22,
+          "dates": 12
+        },
+        "1/MISSING": {
+          "rows": 2,
+          "dates": 2
+        }
+      }
+    },
+    "2024/DEBIT": {
+      "rank": 1,
+      "ce": {
+        "1": -0.24068718682773316,
+        "2": -0.31710847274898146
+      },
+      "entry_dates": 35,
+      "entry_rows": 101,
+      "policy": {
+        "3/DOWN": false,
+        "3/UP": true,
+        "2/DOWN": false,
+        "2/UP": false,
+        "1/DOWN": false,
+        "1/UP": false
+      },
+      "counts": {
+        "3/DOWN": {
+          "rows": 62,
+          "dates": 24
+        },
+        "3/UP": {
+          "rows": 55,
+          "dates": 21
+        },
+        "2/DOWN": {
+          "rows": 117,
+          "dates": 32
+        },
+        "2/UP": {
+          "rows": 89,
+          "dates": 26
+        },
+        "1/DOWN": {
+          "rows": 138,
+          "dates": 35
+        },
+        "1/UP": {
+          "rows": 68,
+          "dates": 25
+        }
+      }
+    },
+    "2025/CALENDAR": {
+      "rank": 2,
+      "ce": {
+        "1": -1.2840925807810462,
+        "2": -0.5869997503840874
+      },
+      "entry_dates": 22,
+      "entry_rows": 48,
+      "policy": {
+        "2/DOWN": true,
+        "1/DOWN": true
+      },
+      "counts": {
+        "3/DOWN": {
+          "rows": 28,
+          "dates": 11
+        },
+        "3/UP": {
+          "rows": 5,
+          "dates": 4
+        },
+        "2/UP": {
+          "rows": 20,
+          "dates": 10
+        },
+        "2/DOWN": {
+          "rows": 52,
+          "dates": 18
+        },
+        "2/MISSING": {
+          "rows": 1,
+          "dates": 1
+        },
+        "1/DOWN": {
+          "rows": 72,
+          "dates": 22
+        },
+        "1/UP": {
+          "rows": 23,
+          "dates": 13
+        },
+        "1/MISSING": {
+          "rows": 2,
+          "dates": 2
+        }
+      }
+    },
+    "2025/DEBIT": {
+      "rank": 1,
+      "ce": {
+        "1": -0.2537430777200873,
+        "2": -0.3218048430047684
+      },
+      "entry_dates": 36,
+      "entry_rows": 104,
+      "policy": {
+        "3/DOWN": true,
+        "3/UP": true,
+        "2/DOWN": false,
+        "2/UP": false,
+        "1/DOWN": false,
+        "1/UP": false
+      },
+      "counts": {
+        "3/DOWN": {
+          "rows": 65,
+          "dates": 25
+        },
+        "3/UP": {
+          "rows": 55,
+          "dates": 21
+        },
+        "2/DOWN": {
+          "rows": 121,
+          "dates": 33
+        },
+        "2/UP": {
+          "rows": 91,
+          "dates": 27
+        },
+        "1/DOWN": {
+          "rows": 141,
+          "dates": 36
+        },
+        "1/UP": {
+          "rows": 71,
+          "dates": 26
+        }
+      }
+    }
+  },
+  "qualification": "RESEARCH_ONLY",
+  "promoted": 0,
+  "notes": "Restricted V22 historical filled cohort; EOD snapshots, no actual fills; missing exit debit-loss stress not maximum loss. Prior-year fit, 7-day embargo; 2023-25 repeatedly examined, not fresh holdout.",
+  "walk_forward": {
+    "CALENDAR": {
+      "E1_H3": {
+        "n": 43,
+        "dates": 20,
+        "opportunities": 43,
+        "no_entry": 0,
+        "unresolved": 0,
+        "pnl": -2374.292330985348,
+        "debit": 12635.897553637655,
+        "ret": -0.1879005682743788,
+        "stress_pnl": -2374.292330985348,
+        "mean_hold": 3.0,
+        "win_rate": 0.5581395348837209,
+        "es10": -1.8401351666203438,
+        "by_asset": {
+          "SPY": {
+            "n": 11,
+            "dates": 11,
+            "opportunities": 11,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -435.3146049032357,
+            "debit": 4099.681355965785,
+            "ret": -0.10618254618002775,
+            "stress_pnl": -435.3146049032357,
+            "mean_hold": 3.0,
+            "win_rate": 0.6363636363636364,
+            "es10": -0.9857571206636259
+          },
+          "QQQ": {
+            "n": 13,
+            "dates": 13,
+            "opportunities": 13,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -378.6461824291788,
+            "debit": 4565.896862622694,
+            "ret": -0.0829292018242569,
+            "stress_pnl": -378.6461824291788,
+            "mean_hold": 3.0,
+            "win_rate": 0.6153846153846154,
+            "es10": -1.2048884151852066
+          },
+          "IWM": {
+            "n": 19,
+            "dates": 19,
+            "opportunities": 19,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -1560.3315436529335,
+            "debit": 3970.3193350491756,
+            "ret": -0.3929990038530761,
+            "stress_pnl": -1560.3315436529335,
+            "mean_hold": 3.0,
+            "win_rate": 0.47368421052631576,
+            "es10": -2.8222078086380527
+          }
+        }
+      },
+      "E2_H3": {
+        "n": 38,
+        "dates": 17,
+        "opportunities": 43,
+        "no_entry": 0,
+        "unresolved": 5,
+        "pnl": -849.360485507341,
+        "debit": 11777.403034919198,
+        "ret": -0.07211780754968179,
+        "stress_pnl": -1534.4368938042633,
+        "mean_hold": 3.0,
+        "win_rate": 0.631578947368421,
+        "es10": -1.5695344198770276,
+        "by_asset": {
+          "SPY": {
+            "n": 10,
+            "dates": 10,
+            "opportunities": 11,
+            "no_entry": 0,
+            "unresolved": 1,
+            "pnl": -157.8885923821872,
+            "debit": 4030.000462484901,
+            "ret": -0.03917830626868787,
+            "stress_pnl": -357.86235573362205,
+            "mean_hold": 3.0,
+            "win_rate": 0.7,
+            "es10": -1.1199717642768892
+          },
+          "QQQ": {
+            "n": 12,
+            "dates": 12,
+            "opportunities": 13,
+            "no_entry": 0,
+            "unresolved": 1,
+            "pnl": -385.5138354387882,
+            "debit": 4555.188501037632,
+            "ret": -0.08463180730083322,
+            "stress_pnl": -555.8627027652967,
+            "mean_hold": 3.0,
+            "win_rate": 0.5,
+            "es10": -1.2931085986422066
+          },
+          "IWM": {
+            "n": 16,
+            "dates": 16,
+            "opportunities": 19,
+            "no_entry": 0,
+            "unresolved": 3,
+            "pnl": -305.9580576863656,
+            "debit": 3192.214071396665,
+            "ret": -0.09584509398284248,
+            "stress_pnl": -620.7118353053445,
+            "mean_hold": 3.0,
+            "win_rate": 0.6875,
+            "es10": -1.6544128330856154
+          }
+        }
+      },
+      "ENTRY_RANK": {
+        "n": 41,
+        "dates": 18,
+        "opportunities": 43,
+        "no_entry": 0,
+        "unresolved": 2,
+        "pnl": -2330.7966431786795,
+        "debit": 12729.137360392142,
+        "ret": -0.1831071954986646,
+        "stress_pnl": -2516.6941237399715,
+        "mean_hold": 3.0,
+        "win_rate": 0.5121951219512195,
+        "es10": -1.8401351666203438,
+        "by_asset": {
+          "SPY": {
+            "n": 11,
+            "dates": 11,
+            "opportunities": 11,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -379.74417229768255,
+            "debit": 4224.677716284282,
+            "ret": -0.08988713407272113,
+            "stress_pnl": -379.74417229768255,
+            "mean_hold": 3.0,
+            "win_rate": 0.6363636363636364,
+            "es10": -0.9857571206636259
+          },
+          "QQQ": {
+            "n": 13,
+            "dates": 13,
+            "opportunities": 13,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -449.0480875342911,
+            "debit": 4725.305962509175,
+            "ret": -0.09503047868160541,
+            "stress_pnl": -449.0480875342911,
+            "mean_hold": 3.0,
+            "win_rate": 0.46153846153846156,
+            "es10": -1.2048884151852066
+          },
+          "IWM": {
+            "n": 17,
+            "dates": 17,
+            "opportunities": 19,
+            "no_entry": 0,
+            "unresolved": 2,
+            "pnl": -1502.004383346706,
+            "debit": 3779.153681598686,
+            "ret": -0.39744464234418664,
+            "stress_pnl": -1687.9018639079977,
+            "mean_hold": 3.0,
+            "win_rate": 0.47058823529411764,
+            "es10": -2.8222078086380527
+          }
+        }
+      },
+      "STOPPING": {
+        "n": 42,
+        "dates": 19,
+        "opportunities": 43,
+        "no_entry": 0,
+        "unresolved": 1,
+        "pnl": -2151.1152694962484,
+        "debit": 12560.913257323076,
+        "ret": -0.17125468709388128,
+        "stress_pnl": -2226.099565810826,
+        "mean_hold": 3.142857142857143,
+        "win_rate": 0.5476190476190477,
+        "es10": -1.8401351666203438,
+        "by_asset": {
+          "SPY": {
+            "n": 11,
+            "dates": 11,
+            "opportunities": 11,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -366.52678129954677,
+            "debit": 4099.681355965785,
+            "ret": -0.08940372421046416,
+            "stress_pnl": -366.52678129954677,
+            "mean_hold": 3.090909090909091,
+            "win_rate": 0.6363636363636364,
+            "es10": -0.9857571206636259
+          },
+          "QQQ": {
+            "n": 13,
+            "dates": 13,
+            "opportunities": 13,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -322.18468561574036,
+            "debit": 4565.896862622694,
+            "ret": -0.07056328587997812,
+            "stress_pnl": -322.18468561574036,
+            "mean_hold": 3.1538461538461537,
+            "win_rate": 0.5384615384615384,
+            "es10": -1.2048884151852066
+          },
+          "IWM": {
+            "n": 18,
+            "dates": 18,
+            "opportunities": 19,
+            "no_entry": 0,
+            "unresolved": 1,
+            "pnl": -1462.4038025809612,
+            "debit": 3895.335038734598,
+            "ret": -0.37542439560116087,
+            "stress_pnl": -1537.3880988955386,
+            "mean_hold": 3.1666666666666665,
+            "win_rate": 0.5,
+            "es10": -2.8222078086380527
+          }
+        }
+      },
+      "RISK_EXIT": {
+        "n": 39,
+        "dates": 18,
+        "opportunities": 43,
+        "no_entry": 3,
+        "unresolved": 1,
+        "pnl": -1183.987175875379,
+        "debit": 11787.292213022838,
+        "ret": -0.10044606975699527,
+        "stress_pnl": -1258.9714721899566,
+        "mean_hold": 2.948717948717949,
+        "win_rate": 0.6410256410256411,
+        "es10": -1.0018935413137804,
+        "by_asset": {
+          "SPY": {
+            "n": 10,
+            "dates": 10,
+            "opportunities": 11,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -51.742094737660324,
+            "debit": 3728.1224506259937,
+            "ret": -0.013878861390127421,
+            "stress_pnl": -51.742094737660324,
+            "mean_hold": 2.9,
+            "win_rate": 0.7,
+            "es10": -0.8315147152815772
+          },
+          "QQQ": {
+            "n": 12,
+            "dates": 12,
+            "opportunities": 13,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -290.50330635447676,
+            "debit": 4322.025551386871,
+            "ret": -0.06721462029794312,
+            "stress_pnl": -290.50330635447676,
+            "mean_hold": 2.9166666666666665,
+            "win_rate": 0.75,
+            "es10": -0.9804907514167437
+          },
+          "IWM": {
+            "n": 17,
+            "dates": 17,
+            "opportunities": 19,
+            "no_entry": 1,
+            "unresolved": 1,
+            "pnl": -841.7417747832421,
+            "debit": 3737.144211009974,
+            "ret": -0.22523663183866247,
+            "stress_pnl": -916.7260710978196,
+            "mean_hold": 3.0,
+            "win_rate": 0.5294117647058824,
+            "es10": -0.969670216640016
+          }
+        }
+      },
+      "CONDITIONAL_GATE": {
+        "n": 0,
+        "dates": 0,
+        "opportunities": 43,
+        "no_entry": 43,
+        "unresolved": 0,
+        "pnl": 0,
+        "debit": 0,
+        "ret": null,
+        "stress_pnl": 0,
+        "mean_hold": null,
+        "win_rate": null,
+        "es10": null,
+        "by_asset": {
+          "SPY": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 11,
+            "no_entry": 11,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          },
+          "QQQ": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 13,
+            "no_entry": 13,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          },
+          "IWM": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 19,
+            "no_entry": 19,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          }
+        }
+      }
+    },
+    "DEBIT": {
+      "E1_H3": {
+        "n": 107,
+        "dates": 38,
+        "opportunities": 108,
+        "no_entry": 1,
+        "unresolved": 0,
+        "pnl": -109.06514108431755,
+        "debit": 20537.781596143155,
+        "ret": -0.005310463575325934,
+        "stress_pnl": -109.06514108431755,
+        "mean_hold": 3.0,
+        "win_rate": 0.514018691588785,
+        "es10": -0.974789306359292,
+        "by_asset": {
+          "SPY": {
+            "n": 37,
+            "dates": 37,
+            "opportunities": 38,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": 675.4111653159027,
+            "debit": 9679.314794468593,
+            "ret": 0.0697788200567542,
+            "stress_pnl": 675.4111653159027,
+            "mean_hold": 3.0,
+            "win_rate": 0.5675675675675675,
+            "es10": -0.9998479890005971
+          },
+          "QQQ": {
+            "n": 34,
+            "dates": 34,
+            "opportunities": 34,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -294.14444667908475,
+            "debit": 6806.6984707783395,
+            "ret": -0.043213967526528264,
+            "stress_pnl": -294.14444667908475,
+            "mean_hold": 3.0,
+            "win_rate": 0.5,
+            "es10": -0.9600264482928973
+          },
+          "IWM": {
+            "n": 36,
+            "dates": 36,
+            "opportunities": 36,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -490.33185972113546,
+            "debit": 4051.7683308962237,
+            "ret": -0.12101675606232831,
+            "stress_pnl": -490.33185972113546,
+            "mean_hold": 3.0,
+            "win_rate": 0.4722222222222222,
+            "es10": -0.9342800516570282
+          }
+        }
+      },
+      "E2_H3": {
+        "n": 101,
+        "dates": 37,
+        "opportunities": 108,
+        "no_entry": 5,
+        "unresolved": 2,
+        "pnl": -857.0290236675407,
+        "debit": 20055.974789897777,
+        "ret": -0.04273185585071774,
+        "stress_pnl": -945.6229414582556,
+        "mean_hold": 3.0,
+        "win_rate": 0.44554455445544555,
+        "es10": -1.009698923303178,
+        "by_asset": {
+          "SPY": {
+            "n": 35,
+            "dates": 35,
+            "opportunities": 38,
+            "no_entry": 2,
+            "unresolved": 1,
+            "pnl": 35.906642422971686,
+            "debit": 9539.15711001033,
+            "ret": 0.003764131569370158,
+            "stress_pnl": -27.724980159587453,
+            "mean_hold": 3.0,
+            "win_rate": 0.45714285714285713,
+            "es10": -1.062426229934814
+          },
+          "QQQ": {
+            "n": 33,
+            "dates": 33,
+            "opportunities": 34,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -584.4958080495265,
+            "debit": 6942.069361618173,
+            "ret": -0.0841961924611601,
+            "stress_pnl": -584.4958080495265,
+            "mean_hold": 3.0,
+            "win_rate": 0.45454545454545453,
+            "es10": -1.002503542729511
+          },
+          "IWM": {
+            "n": 33,
+            "dates": 33,
+            "opportunities": 36,
+            "no_entry": 2,
+            "unresolved": 1,
+            "pnl": -308.4398580409858,
+            "debit": 3574.7483182692745,
+            "ret": -0.08628295773010335,
+            "stress_pnl": -333.4021532491416,
+            "mean_hold": 3.0,
+            "win_rate": 0.42424242424242425,
+            "es10": -0.8814080767203564
+          }
+        }
+      },
+      "ENTRY_RANK": {
+        "n": 106,
+        "dates": 38,
+        "opportunities": 108,
+        "no_entry": 2,
+        "unresolved": 0,
+        "pnl": -1796.6141716429693,
+        "debit": 20847.737605441187,
+        "ret": -0.08617789640512644,
+        "stress_pnl": -1796.6141716429693,
+        "mean_hold": 3.0,
+        "win_rate": 0.4339622641509434,
+        "es10": -0.9843822710450648,
+        "by_asset": {
+          "SPY": {
+            "n": 37,
+            "dates": 37,
+            "opportunities": 38,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -113.15697785355768,
+            "debit": 9845.100534327561,
+            "ret": -0.011493735128351994,
+            "stress_pnl": -113.15697785355768,
+            "mean_hold": 3.0,
+            "win_rate": 0.4594594594594595,
+            "es10": -1.005889087654487
+          },
+          "QQQ": {
+            "n": 34,
+            "dates": 34,
+            "opportunities": 34,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -1064.8483424037363,
+            "debit": 7120.411559792266,
+            "ret": -0.14954870704619813,
+            "stress_pnl": -1064.8483424037363,
+            "mean_hold": 3.0,
+            "win_rate": 0.4411764705882353,
+            "es10": -0.9600264482928973
+          },
+          "IWM": {
+            "n": 35,
+            "dates": 35,
+            "opportunities": 36,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -618.6088513856752,
+            "debit": 3882.22551132136,
+            "ret": -0.15934387365743843,
+            "stress_pnl": -618.6088513856752,
+            "mean_hold": 3.0,
+            "win_rate": 0.4,
+            "es10": -0.9644877848786911
+          }
+        }
+      },
+      "STOPPING": {
+        "n": 107,
+        "dates": 38,
+        "opportunities": 108,
+        "no_entry": 1,
+        "unresolved": 0,
+        "pnl": -861.9378377336393,
+        "debit": 20537.781596143155,
+        "ret": -0.041968400223688467,
+        "stress_pnl": -861.9378377336393,
+        "mean_hold": 2.5981308411214954,
+        "win_rate": 0.48598130841121495,
+        "es10": -0.9650359880815457,
+        "by_asset": {
+          "SPY": {
+            "n": 37,
+            "dates": 37,
+            "opportunities": 38,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -11.901575142239842,
+            "debit": 9679.314794468593,
+            "ret": -0.0012295886015651848,
+            "stress_pnl": -11.901575142239842,
+            "mean_hold": 2.5945945945945947,
+            "win_rate": 0.5405405405405406,
+            "es10": -0.9998479890005971
+          },
+          "QQQ": {
+            "n": 34,
+            "dates": 34,
+            "opportunities": 34,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -210.63622904252742,
+            "debit": 6806.6984707783395,
+            "ret": -0.030945432642095774,
+            "stress_pnl": -210.63622904252742,
+            "mean_hold": 2.6176470588235294,
+            "win_rate": 0.5,
+            "es10": -0.917894719124865
+          },
+          "IWM": {
+            "n": 36,
+            "dates": 36,
+            "opportunities": 36,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -639.4000335488721,
+            "debit": 4051.7683308962237,
+            "ret": -0.15780764874270123,
+            "stress_pnl": -639.4000335488721,
+            "mean_hold": 2.5833333333333335,
+            "win_rate": 0.4166666666666667,
+            "es10": -0.9342800516570282
+          }
+        }
+      },
+      "RISK_EXIT": {
+        "n": 102,
+        "dates": 36,
+        "opportunities": 108,
+        "no_entry": 6,
+        "unresolved": 0,
+        "pnl": -618.0502305245531,
+        "debit": 19736.0154496001,
+        "ret": -0.03131585664304272,
+        "stress_pnl": -618.0502305245531,
+        "mean_hold": 2.5588235294117645,
+        "win_rate": 0.49019607843137253,
+        "es10": -0.9279000023221454,
+        "by_asset": {
+          "SPY": {
+            "n": 35,
+            "dates": 35,
+            "opportunities": 38,
+            "no_entry": 3,
+            "unresolved": 0,
+            "pnl": 52.19092821090475,
+            "debit": 9300.803700213137,
+            "ret": 0.005611442827215969,
+            "stress_pnl": 52.19092821090475,
+            "mean_hold": 2.6,
+            "win_rate": 0.5428571428571428,
+            "es10": -0.8889381867163298
+          },
+          "QQQ": {
+            "n": 32,
+            "dates": 32,
+            "opportunities": 34,
+            "no_entry": 2,
+            "unresolved": 0,
+            "pnl": -85.98793571007604,
+            "debit": 6468.397854825034,
+            "ret": -0.013293544652009034,
+            "stress_pnl": -85.98793571007604,
+            "mean_hold": 2.5625,
+            "win_rate": 0.5,
+            "es10": -0.917894719124865
+          },
+          "IWM": {
+            "n": 35,
+            "dates": 35,
+            "opportunities": 36,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -584.2532230253818,
+            "debit": 3966.8138945619307,
+            "ret": -0.1472852618133483,
+            "stress_pnl": -584.2532230253818,
+            "mean_hold": 2.5142857142857142,
+            "win_rate": 0.42857142857142855,
+            "es10": -0.9342800516570282
+          }
+        }
+      },
+      "CONDITIONAL_GATE": {
+        "n": 0,
+        "dates": 0,
+        "opportunities": 108,
+        "no_entry": 108,
+        "unresolved": 0,
+        "pnl": 0,
+        "debit": 0,
+        "ret": null,
+        "stress_pnl": 0,
+        "mean_hold": null,
+        "win_rate": null,
+        "es10": null,
+        "by_asset": {
+          "SPY": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 38,
+            "no_entry": 38,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          },
+          "QQQ": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 34,
+            "no_entry": 34,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          },
+          "IWM": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 36,
+            "no_entry": 36,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          }
+        }
+      }
+    }
+  },
+  "holdout": {
+    "CALENDAR": {
+      "E1_H3": {
+        "n": 16,
+        "dates": 8,
+        "opportunities": 16,
+        "no_entry": 0,
+        "unresolved": 0,
+        "pnl": 700.6141698648048,
+        "debit": 4781.181993850617,
+        "ret": 0.14653576683880876,
+        "stress_pnl": 700.6141698648048,
+        "mean_hold": 3.0,
+        "win_rate": 0.8125,
+        "es10": -0.5723243515833261,
+        "by_asset": {
+          "SPY": {
+            "n": 4,
+            "dates": 4,
+            "opportunities": 4,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 404.3471487086686,
+            "debit": 1680.6527816107082,
+            "ret": 0.24058934310104754,
+            "stress_pnl": 404.3471487086686,
+            "mean_hold": 3.0,
+            "win_rate": 1.0,
+            "es10": 0.12936637481656696
+          },
+          "QQQ": {
+            "n": 4,
+            "dates": 4,
+            "opportunities": 4,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 294.4706540152535,
+            "debit": 1749.559973122454,
+            "ret": 0.1683112659977636,
+            "stress_pnl": 294.4706540152535,
+            "mean_hold": 3.0,
+            "win_rate": 1.0,
+            "es10": 0.01857559726583435
+          },
+          "IWM": {
+            "n": 8,
+            "dates": 8,
+            "opportunities": 8,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 1.7963671408826656,
+            "debit": 1350.969239117455,
+            "ret": 0.001329687670798615,
+            "stress_pnl": 1.7963671408826656,
+            "mean_hold": 3.0,
+            "win_rate": 0.625,
+            "es10": -0.696204880721235
+          }
+        }
+      },
+      "E2_H3": {
+        "n": 14,
+        "dates": 6,
+        "opportunities": 16,
+        "no_entry": 0,
+        "unresolved": 2,
+        "pnl": 744.1098576714733,
+        "debit": 4874.421800605104,
+        "ret": 0.15265602529085612,
+        "stress_pnl": 558.2123771101815,
+        "mean_hold": 3.0,
+        "win_rate": 0.7142857142857143,
+        "es10": -0.4805512923657599,
+        "by_asset": {
+          "SPY": {
+            "n": 4,
+            "dates": 4,
+            "opportunities": 4,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 459.91758131422176,
+            "debit": 1805.6491419292051,
+            "ret": 0.25471038123321854,
+            "stress_pnl": 459.91758131422176,
+            "mean_hold": 3.0,
+            "win_rate": 1.0,
+            "es10": 0.17405273443496777
+          },
+          "QQQ": {
+            "n": 4,
+            "dates": 4,
+            "opportunities": 4,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 224.0687489101412,
+            "debit": 1908.9690730089337,
+            "ret": 0.11737683552775535,
+            "stress_pnl": 224.0687489101412,
+            "mean_hold": 3.0,
+            "win_rate": 0.5,
+            "es10": -0.18472111234555758
+          },
+          "IWM": {
+            "n": 6,
+            "dates": 6,
+            "opportunities": 8,
+            "no_entry": 0,
+            "unresolved": 2,
+            "pnl": 60.12352744711029,
+            "debit": 1159.8035856669653,
+            "ret": 0.05183940469759386,
+            "stress_pnl": -125.77395311418155,
+            "mean_hold": 3.0,
+            "win_rate": 0.6666666666666666,
+            "es10": -0.7763814723859622
+          }
+        }
+      },
+      "ENTRY_RANK": {
+        "n": 14,
+        "dates": 6,
+        "opportunities": 16,
+        "no_entry": 0,
+        "unresolved": 2,
+        "pnl": 744.1098576714733,
+        "debit": 4874.421800605104,
+        "ret": 0.15265602529085612,
+        "stress_pnl": 558.2123771101815,
+        "mean_hold": 3.0,
+        "win_rate": 0.7142857142857143,
+        "es10": -0.4805512923657599,
+        "by_asset": {
+          "SPY": {
+            "n": 4,
+            "dates": 4,
+            "opportunities": 4,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 459.91758131422176,
+            "debit": 1805.6491419292051,
+            "ret": 0.25471038123321854,
+            "stress_pnl": 459.91758131422176,
+            "mean_hold": 3.0,
+            "win_rate": 1.0,
+            "es10": 0.17405273443496777
+          },
+          "QQQ": {
+            "n": 4,
+            "dates": 4,
+            "opportunities": 4,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 224.0687489101412,
+            "debit": 1908.9690730089337,
+            "ret": 0.11737683552775535,
+            "stress_pnl": 224.0687489101412,
+            "mean_hold": 3.0,
+            "win_rate": 0.5,
+            "es10": -0.18472111234555758
+          },
+          "IWM": {
+            "n": 6,
+            "dates": 6,
+            "opportunities": 8,
+            "no_entry": 0,
+            "unresolved": 2,
+            "pnl": 60.12352744711029,
+            "debit": 1159.8035856669653,
+            "ret": 0.05183940469759386,
+            "stress_pnl": -125.77395311418155,
+            "mean_hold": 3.0,
+            "win_rate": 0.6666666666666666,
+            "es10": -0.7763814723859622
+          }
+        }
+      },
+      "STOPPING": {
+        "n": 15,
+        "dates": 7,
+        "opportunities": 16,
+        "no_entry": 0,
+        "unresolved": 1,
+        "pnl": 923.7912313539045,
+        "debit": 4706.197697536039,
+        "ret": 0.19629248296083301,
+        "stress_pnl": 848.8069350393271,
+        "mean_hold": 3.4,
+        "win_rate": 0.8,
+        "es10": -0.47854202347385655,
+        "by_asset": {
+          "SPY": {
+            "n": 4,
+            "dates": 4,
+            "opportunities": 4,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 473.13497231235755,
+            "debit": 1680.6527816107082,
+            "ret": 0.28151857271727077,
+            "stress_pnl": 473.13497231235755,
+            "mean_hold": 3.25,
+            "win_rate": 1.0,
+            "es10": 0.2751072823084224
+          },
+          "QQQ": {
+            "n": 4,
+            "dates": 4,
+            "opportunities": 4,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 350.93215082869193,
+            "debit": 1749.559973122454,
+            "ret": 0.20058309301760055,
+            "stress_pnl": 350.93215082869193,
+            "mean_hold": 3.5,
+            "win_rate": 0.75,
+            "es10": -0.03849622119595311
+          },
+          "IWM": {
+            "n": 7,
+            "dates": 7,
+            "opportunities": 8,
+            "no_entry": 0,
+            "unresolved": 1,
+            "pnl": 99.72410821285504,
+            "debit": 1275.9849428028774,
+            "ret": 0.07815461207073278,
+            "stress_pnl": 24.739811898277566,
+            "mean_hold": 3.4285714285714284,
+            "win_rate": 0.7142857142857143,
+            "es10": -0.7596167655065913
+          }
+        }
+      },
+      "RISK_EXIT": {
+        "n": 15,
+        "dates": 7,
+        "opportunities": 16,
+        "no_entry": 0,
+        "unresolved": 1,
+        "pnl": 961.1180910680581,
+        "debit": 4706.197697536039,
+        "ret": 0.20422390915945962,
+        "stress_pnl": 886.1337947534806,
+        "mean_hold": 3.2,
+        "win_rate": 0.8666666666666667,
+        "es10": -0.44495019701238614,
+        "by_asset": {
+          "SPY": {
+            "n": 4,
+            "dates": 4,
+            "opportunities": 4,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 473.13497231235755,
+            "debit": 1680.6527816107082,
+            "ret": 0.28151857271727077,
+            "stress_pnl": 473.13497231235755,
+            "mean_hold": 3.25,
+            "win_rate": 1.0,
+            "es10": 0.2751072823084224
+          },
+          "QQQ": {
+            "n": 4,
+            "dates": 4,
+            "opportunities": 4,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 377.4927703100206,
+            "debit": 1749.559973122454,
+            "ret": 0.2157644071133533,
+            "stress_pnl": 377.4927703100206,
+            "mean_hold": 3.25,
+            "win_rate": 1.0,
+            "es10": 0.01857559726583435
+          },
+          "IWM": {
+            "n": 7,
+            "dates": 7,
+            "opportunities": 8,
+            "no_entry": 0,
+            "unresolved": 1,
+            "pnl": 110.49034844567993,
+            "debit": 1275.9849428028774,
+            "ret": 0.08659220398241738,
+            "stress_pnl": 35.50605213110245,
+            "mean_hold": 3.142857142857143,
+            "win_rate": 0.7142857142857143,
+            "es10": -0.6924331125836505
+          }
+        }
+      },
+      "CONDITIONAL_GATE": {
+        "n": 0,
+        "dates": 0,
+        "opportunities": 16,
+        "no_entry": 16,
+        "unresolved": 0,
+        "pnl": 0,
+        "debit": 0,
+        "ret": null,
+        "stress_pnl": 0,
+        "mean_hold": null,
+        "win_rate": null,
+        "es10": null,
+        "by_asset": {
+          "SPY": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 4,
+            "no_entry": 4,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          },
+          "QQQ": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 4,
+            "no_entry": 4,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          },
+          "IWM": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 8,
+            "no_entry": 8,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          }
+        }
+      }
+    },
+    "DEBIT": {
+      "E1_H3": {
+        "n": 43,
+        "dates": 16,
+        "opportunities": 44,
+        "no_entry": 1,
+        "unresolved": 0,
+        "pnl": 1858.2251995162621,
+        "debit": 9136.277201534534,
+        "ret": 0.20338975695747866,
+        "stress_pnl": 1858.2251995162621,
+        "mean_hold": 3.0,
+        "win_rate": 0.6511627906976745,
+        "es10": -0.8121404920227014,
+        "by_asset": {
+          "SPY": {
+            "n": 15,
+            "dates": 15,
+            "opportunities": 16,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": 1378.4175499337164,
+            "debit": 4449.139885763388,
+            "ret": 0.3098166354230524,
+            "stress_pnl": 1378.4175499337164,
+            "mean_hold": 3.0,
+            "win_rate": 0.7333333333333333,
+            "es10": -0.5600098632304705
+          },
+          "QQQ": {
+            "n": 13,
+            "dates": 13,
+            "opportunities": 13,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 380.6325827342241,
+            "debit": 2962.87615702077,
+            "ret": 0.12846726037883327,
+            "stress_pnl": 380.6325827342241,
+            "mean_hold": 3.0,
+            "win_rate": 0.6153846153846154,
+            "es10": -0.8998520429686852
+          },
+          "IWM": {
+            "n": 15,
+            "dates": 15,
+            "opportunities": 15,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 99.17506684832169,
+            "debit": 1724.2611587503766,
+            "ret": 0.05751742788209462,
+            "stress_pnl": 99.17506684832169,
+            "mean_hold": 3.0,
+            "win_rate": 0.6,
+            "es10": -0.7350655997605231
+          }
+        }
+      },
+      "E2_H3": {
+        "n": 42,
+        "dates": 16,
+        "opportunities": 44,
+        "no_entry": 2,
+        "unresolved": 0,
+        "pnl": -259.88604455881205,
+        "debit": 10354.924325864697,
+        "ret": -0.02509782171074534,
+        "stress_pnl": -259.88604455881205,
+        "mean_hold": 3.0,
+        "win_rate": 0.42857142857142855,
+        "es10": -0.8841244685025338,
+        "by_asset": {
+          "SPY": {
+            "n": 15,
+            "dates": 15,
+            "opportunities": 16,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": 307.9105422017352,
+            "debit": 5049.649581973261,
+            "ret": 0.060976615743980486,
+            "stress_pnl": 307.9105422017352,
+            "mean_hold": 3.0,
+            "win_rate": 0.4666666666666667,
+            "es10": -0.8459671362461824
+          },
+          "QQQ": {
+            "n": 13,
+            "dates": 13,
+            "opportunities": 13,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -480.6647568100366,
+            "debit": 3654.2084277703657,
+            "ret": -0.13153731274800784,
+            "stress_pnl": -480.6647568100366,
+            "mean_hold": 3.0,
+            "win_rate": 0.38461538461538464,
+            "es10": -0.8769607756418868
+          },
+          "IWM": {
+            "n": 14,
+            "dates": 14,
+            "opportunities": 15,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -87.13182995051069,
+            "debit": 1651.0663161210705,
+            "ret": -0.05277306495793197,
+            "stress_pnl": -87.13182995051069,
+            "mean_hold": 3.0,
+            "win_rate": 0.42857142857142855,
+            "es10": -0.8421549507802174
+          }
+        }
+      },
+      "ENTRY_RANK": {
+        "n": 42,
+        "dates": 16,
+        "opportunities": 44,
+        "no_entry": 2,
+        "unresolved": 0,
+        "pnl": 170.67616895761049,
+        "debit": 9446.233210832566,
+        "ret": 0.018068172270179168,
+        "stress_pnl": 170.67616895761049,
+        "mean_hold": 3.0,
+        "win_rate": 0.4523809523809524,
+        "es10": -0.8919061087866392,
+        "by_asset": {
+          "SPY": {
+            "n": 15,
+            "dates": 15,
+            "opportunities": 16,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": 589.8494067642561,
+            "debit": 4614.925625622355,
+            "ret": 0.12781341555958678,
+            "stress_pnl": 589.8494067642561,
+            "mean_hold": 3.0,
+            "win_rate": 0.4666666666666667,
+            "es10": -0.8206267936413648
+          },
+          "QQQ": {
+            "n": 13,
+            "dates": 13,
+            "opportunities": 13,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -390.0713129904275,
+            "debit": 3276.589246034697,
+            "ret": -0.11904797449435835,
+            "stress_pnl": -390.0713129904275,
+            "mean_hold": 3.0,
+            "win_rate": 0.46153846153846156,
+            "es10": -0.8998520429686852
+          },
+          "IWM": {
+            "n": 14,
+            "dates": 14,
+            "opportunities": 15,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -29.101924816218038,
+            "debit": 1554.718339175513,
+            "ret": -0.018718454708427226,
+            "stress_pnl": -29.101924816218038,
+            "mean_hold": 3.0,
+            "win_rate": 0.42857142857142855,
+            "es10": -0.8421549507802174
+          }
+        }
+      },
+      "STOPPING": {
+        "n": 43,
+        "dates": 16,
+        "opportunities": 44,
+        "no_entry": 1,
+        "unresolved": 0,
+        "pnl": 1105.3525028669405,
+        "debit": 9136.277201534534,
+        "ret": 0.120985000617241,
+        "stress_pnl": 1105.3525028669405,
+        "mean_hold": 2.0,
+        "win_rate": 0.5813953488372093,
+        "es10": -0.5537532960014577,
+        "by_asset": {
+          "SPY": {
+            "n": 15,
+            "dates": 15,
+            "opportunities": 16,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": 691.1048094755739,
+            "debit": 4449.139885763388,
+            "ret": 0.15533447525149988,
+            "stress_pnl": 691.1048094755739,
+            "mean_hold": 2.0,
+            "win_rate": 0.6666666666666666,
+            "es10": -0.5153857988166883
+          },
+          "QQQ": {
+            "n": 13,
+            "dates": 13,
+            "opportunities": 13,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": 464.14080037078145,
+            "debit": 2962.87615702077,
+            "ret": 0.15665210956285264,
+            "stress_pnl": 464.14080037078145,
+            "mean_hold": 2.0,
+            "win_rate": 0.6153846153846154,
+            "es10": -0.41928512999330475
+          },
+          "IWM": {
+            "n": 15,
+            "dates": 15,
+            "opportunities": 15,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -49.8931069794149,
+            "debit": 1724.2611587503766,
+            "ret": -0.028935933936813797,
+            "stress_pnl": -49.8931069794149,
+            "mean_hold": 2.0,
+            "win_rate": 0.4666666666666667,
+            "es10": -0.5266792310582027
+          }
+        }
+      },
+      "RISK_EXIT": {
+        "n": 40,
+        "dates": 15,
+        "opportunities": 44,
+        "no_entry": 4,
+        "unresolved": 0,
+        "pnl": 1178.0124487696596,
+        "debit": 8516.015529290875,
+        "ret": 0.13832906301284684,
+        "stress_pnl": 1178.0124487696596,
+        "mean_hold": 2.0,
+        "win_rate": 0.575,
+        "es10": -0.5210325149374455,
+        "by_asset": {
+          "SPY": {
+            "n": 14,
+            "dates": 14,
+            "opportunities": 16,
+            "no_entry": 2,
+            "unresolved": 0,
+            "pnl": 639.222274863618,
+            "debit": 4167.178829473032,
+            "ret": 0.15339449085856774,
+            "stress_pnl": 639.222274863618,
+            "mean_hold": 2.0,
+            "win_rate": 0.6428571428571429,
+            "es10": -0.5153857988166883
+          },
+          "QQQ": {
+            "n": 11,
+            "dates": 11,
+            "opportunities": 13,
+            "no_entry": 2,
+            "unresolved": 0,
+            "pnl": 588.6832808854565,
+            "debit": 2624.5755410674647,
+            "ret": 0.2242965659300581,
+            "stress_pnl": 588.6832808854565,
+            "mean_hold": 2.0,
+            "win_rate": 0.6363636363636364,
+            "es10": -0.1395700868036871
+          },
+          "IWM": {
+            "n": 15,
+            "dates": 15,
+            "opportunities": 15,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -49.8931069794149,
+            "debit": 1724.2611587503766,
+            "ret": -0.028935933936813797,
+            "stress_pnl": -49.8931069794149,
+            "mean_hold": 2.0,
+            "win_rate": 0.4666666666666667,
+            "es10": -0.5266792310582027
+          }
+        }
+      },
+      "CONDITIONAL_GATE": {
+        "n": 0,
+        "dates": 0,
+        "opportunities": 44,
+        "no_entry": 44,
+        "unresolved": 0,
+        "pnl": 0,
+        "debit": 0,
+        "ret": null,
+        "stress_pnl": 0,
+        "mean_hold": null,
+        "win_rate": null,
+        "es10": null,
+        "by_asset": {
+          "SPY": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 16,
+            "no_entry": 16,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          },
+          "QQQ": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 13,
+            "no_entry": 13,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          },
+          "IWM": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 15,
+            "no_entry": 15,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          }
+        }
+      }
+    }
+  },
+  "development": {
+    "CALENDAR": {
+      "E1_H3": {
+        "n": 27,
+        "dates": 12,
+        "opportunities": 27,
+        "no_entry": 0,
+        "unresolved": 0,
+        "pnl": -3074.906500850153,
+        "debit": 7854.715559787037,
+        "ret": -0.3914726736372771,
+        "stress_pnl": -3074.906500850153,
+        "mean_hold": 3.0,
+        "win_rate": 0.4074074074074074,
+        "es10": -2.4472223106940256,
+        "by_asset": {
+          "SPY": {
+            "n": 7,
+            "dates": 7,
+            "opportunities": 7,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -839.6617536119043,
+            "debit": 2419.028574355076,
+            "ret": -0.3471070009314635,
+            "stress_pnl": -839.6617536119043,
+            "mean_hold": 3.0,
+            "win_rate": 0.42857142857142855,
+            "es10": -1.1399995260456746
+          },
+          "QQQ": {
+            "n": 9,
+            "dates": 9,
+            "opportunities": 9,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -673.1168364444322,
+            "debit": 2816.3368895002404,
+            "ret": -0.23900437442477876,
+            "stress_pnl": -673.1168364444322,
+            "mean_hold": 3.0,
+            "win_rate": 0.4444444444444444,
+            "es10": -1.584745974498364
+          },
+          "IWM": {
+            "n": 11,
+            "dates": 11,
+            "opportunities": 11,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -1562.1279107938162,
+            "debit": 2619.3500959317207,
+            "ret": -0.5963799620448051,
+            "stress_pnl": -1562.1279107938162,
+            "mean_hold": 3.0,
+            "win_rate": 0.36363636363636365,
+            "es10": -2.8222078086380527
+          }
+        }
+      },
+      "E2_H3": {
+        "n": 24,
+        "dates": 11,
+        "opportunities": 27,
+        "no_entry": 0,
+        "unresolved": 3,
+        "pnl": -1593.4703431788141,
+        "debit": 6902.981234314094,
+        "ret": -0.230837994352037,
+        "stress_pnl": -2092.6492709144445,
+        "mean_hold": 3.0,
+        "win_rate": 0.5833333333333334,
+        "es10": -1.719388638410407,
+        "by_asset": {
+          "SPY": {
+            "n": 6,
+            "dates": 6,
+            "opportunities": 7,
+            "no_entry": 0,
+            "unresolved": 1,
+            "pnl": -617.8061736964089,
+            "debit": 2224.351320555696,
+            "ret": -0.27774667067523584,
+            "stress_pnl": -817.7799370478438,
+            "mean_hold": 3.0,
+            "win_rate": 0.5,
+            "es10": -1.1199717642768892
+          },
+          "QQQ": {
+            "n": 8,
+            "dates": 8,
+            "opportunities": 9,
+            "no_entry": 0,
+            "unresolved": 1,
+            "pnl": -609.5825843489293,
+            "debit": 2646.2194280286976,
+            "ret": -0.23035980232487302,
+            "stress_pnl": -779.9314516754379,
+            "mean_hold": 3.0,
+            "win_rate": 0.5,
+            "es10": -1.849340249059991
+          },
+          "IWM": {
+            "n": 10,
+            "dates": 10,
+            "opportunities": 11,
+            "no_entry": 0,
+            "unresolved": 1,
+            "pnl": -366.08158513347587,
+            "debit": 2032.4104857296998,
+            "ret": -0.1801218738556355,
+            "stress_pnl": -494.93788219116294,
+            "mean_hold": 3.0,
+            "win_rate": 0.7,
+            "es10": -2.152694213460611
+          }
+        }
+      },
+      "ENTRY_RANK": {
+        "n": 27,
+        "dates": 12,
+        "opportunities": 27,
+        "no_entry": 0,
+        "unresolved": 0,
+        "pnl": -3074.906500850153,
+        "debit": 7854.715559787037,
+        "ret": -0.3914726736372771,
+        "stress_pnl": -3074.906500850153,
+        "mean_hold": 3.0,
+        "win_rate": 0.4074074074074074,
+        "es10": -2.4472223106940256,
+        "by_asset": {
+          "SPY": {
+            "n": 7,
+            "dates": 7,
+            "opportunities": 7,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -839.6617536119043,
+            "debit": 2419.028574355076,
+            "ret": -0.3471070009314635,
+            "stress_pnl": -839.6617536119043,
+            "mean_hold": 3.0,
+            "win_rate": 0.42857142857142855,
+            "es10": -1.1399995260456746
+          },
+          "QQQ": {
+            "n": 9,
+            "dates": 9,
+            "opportunities": 9,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -673.1168364444322,
+            "debit": 2816.3368895002404,
+            "ret": -0.23900437442477876,
+            "stress_pnl": -673.1168364444322,
+            "mean_hold": 3.0,
+            "win_rate": 0.4444444444444444,
+            "es10": -1.584745974498364
+          },
+          "IWM": {
+            "n": 11,
+            "dates": 11,
+            "opportunities": 11,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -1562.1279107938162,
+            "debit": 2619.3500959317207,
+            "ret": -0.5963799620448051,
+            "stress_pnl": -1562.1279107938162,
+            "mean_hold": 3.0,
+            "win_rate": 0.36363636363636365,
+            "es10": -2.8222078086380527
+          }
+        }
+      },
+      "STOPPING": {
+        "n": 27,
+        "dates": 12,
+        "opportunities": 27,
+        "no_entry": 0,
+        "unresolved": 0,
+        "pnl": -3074.906500850153,
+        "debit": 7854.715559787037,
+        "ret": -0.3914726736372771,
+        "stress_pnl": -3074.906500850153,
+        "mean_hold": 3.0,
+        "win_rate": 0.4074074074074074,
+        "es10": -2.4472223106940256,
+        "by_asset": {
+          "SPY": {
+            "n": 7,
+            "dates": 7,
+            "opportunities": 7,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -839.6617536119043,
+            "debit": 2419.028574355076,
+            "ret": -0.3471070009314635,
+            "stress_pnl": -839.6617536119043,
+            "mean_hold": 3.0,
+            "win_rate": 0.42857142857142855,
+            "es10": -1.1399995260456746
+          },
+          "QQQ": {
+            "n": 9,
+            "dates": 9,
+            "opportunities": 9,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -673.1168364444322,
+            "debit": 2816.3368895002404,
+            "ret": -0.23900437442477876,
+            "stress_pnl": -673.1168364444322,
+            "mean_hold": 3.0,
+            "win_rate": 0.4444444444444444,
+            "es10": -1.584745974498364
+          },
+          "IWM": {
+            "n": 11,
+            "dates": 11,
+            "opportunities": 11,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -1562.1279107938162,
+            "debit": 2619.3500959317207,
+            "ret": -0.5963799620448051,
+            "stress_pnl": -1562.1279107938162,
+            "mean_hold": 3.0,
+            "win_rate": 0.36363636363636365,
+            "es10": -2.8222078086380527
+          }
+        }
+      },
+      "RISK_EXIT": {
+        "n": 24,
+        "dates": 11,
+        "opportunities": 27,
+        "no_entry": 3,
+        "unresolved": 0,
+        "pnl": -2145.105266943437,
+        "debit": 7081.094515486799,
+        "ret": -0.30293413853634593,
+        "stress_pnl": -2145.105266943437,
+        "mean_hold": 2.7916666666666665,
+        "win_rate": 0.5,
+        "es10": -1.0608477697943572,
+        "by_asset": {
+          "SPY": {
+            "n": 6,
+            "dates": 6,
+            "opportunities": 7,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -524.8770670500179,
+            "debit": 2047.4696690152855,
+            "ret": -0.2563540134406257,
+            "stress_pnl": -524.8770670500179,
+            "mean_hold": 2.6666666666666665,
+            "win_rate": 0.5,
+            "es10": -0.8315147152815772
+          },
+          "QQQ": {
+            "n": 8,
+            "dates": 8,
+            "opportunities": 9,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -667.9960766644974,
+            "debit": 2572.4655782644168,
+            "ret": -0.25967153158767586,
+            "stress_pnl": -667.9960766644974,
+            "mean_hold": 2.75,
+            "win_rate": 0.625,
+            "es10": -1.135950646961438
+          },
+          "IWM": {
+            "n": 10,
+            "dates": 10,
+            "opportunities": 11,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -952.232123228922,
+            "debit": 2461.1592682070964,
+            "ret": -0.38690390155961074,
+            "stress_pnl": -952.232123228922,
+            "mean_hold": 2.9,
+            "win_rate": 0.4,
+            "es10": -1.2150779471400568
+          }
+        }
+      },
+      "CONDITIONAL_GATE": {
+        "n": 0,
+        "dates": 0,
+        "opportunities": 27,
+        "no_entry": 27,
+        "unresolved": 0,
+        "pnl": 0,
+        "debit": 0,
+        "ret": null,
+        "stress_pnl": 0,
+        "mean_hold": null,
+        "win_rate": null,
+        "es10": null,
+        "by_asset": {
+          "SPY": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 7,
+            "no_entry": 7,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          },
+          "QQQ": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 9,
+            "no_entry": 9,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          },
+          "IWM": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 11,
+            "no_entry": 11,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          }
+        }
+      }
+    },
+    "DEBIT": {
+      "E1_H3": {
+        "n": 64,
+        "dates": 22,
+        "opportunities": 64,
+        "no_entry": 0,
+        "unresolved": 0,
+        "pnl": -1967.2903406005798,
+        "debit": 11401.50439460862,
+        "ret": -0.17254655811305425,
+        "stress_pnl": -1967.2903406005798,
+        "mean_hold": 3.0,
+        "win_rate": 0.421875,
+        "es10": -1.0124110816145862,
+        "by_asset": {
+          "SPY": {
+            "n": 22,
+            "dates": 22,
+            "opportunities": 22,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -703.0063846178138,
+            "debit": 5230.174908705205,
+            "ret": -0.13441355153299295,
+            "stress_pnl": -703.0063846178138,
+            "mean_hold": 3.0,
+            "win_rate": 0.45454545454545453,
+            "es10": -1.0433826829364532
+          },
+          "QQQ": {
+            "n": 21,
+            "dates": 21,
+            "opportunities": 21,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -674.7770294133089,
+            "debit": 3843.8223137575696,
+            "ret": -0.17554844483788676,
+            "stress_pnl": -674.7770294133089,
+            "mean_hold": 3.0,
+            "win_rate": 0.42857142857142855,
+            "es10": -0.9596279020888335
+          },
+          "IWM": {
+            "n": 21,
+            "dates": 21,
+            "opportunities": 21,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -589.5069265694572,
+            "debit": 2327.507172145847,
+            "ret": -0.25327824275873695,
+            "stress_pnl": -589.5069265694572,
+            "mean_hold": 3.0,
+            "win_rate": 0.38095238095238093,
+            "es10": -0.9610615402594114
+          }
+        }
+      },
+      "E2_H3": {
+        "n": 59,
+        "dates": 21,
+        "opportunities": 64,
+        "no_entry": 3,
+        "unresolved": 2,
+        "pnl": -597.1429791087287,
+        "debit": 9701.05046403308,
+        "ret": -0.06155446580992989,
+        "stress_pnl": -685.7368968994435,
+        "mean_hold": 3.0,
+        "win_rate": 0.4576271186440678,
+        "es10": -1.0783463470180232,
+        "by_asset": {
+          "SPY": {
+            "n": 20,
+            "dates": 20,
+            "opportunities": 22,
+            "no_entry": 1,
+            "unresolved": 1,
+            "pnl": -272.0038997787635,
+            "debit": 4489.507528037069,
+            "ret": -0.06058657838974396,
+            "stress_pnl": -335.63552236132267,
+            "mean_hold": 3.0,
+            "win_rate": 0.45,
+            "es10": -1.2150077361229774
+          },
+          "QQQ": {
+            "n": 20,
+            "dates": 20,
+            "opportunities": 21,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -103.83105123949,
+            "debit": 3287.8609338478077,
+            "ret": -0.03158012255645368,
+            "stress_pnl": -103.83105123949,
+            "mean_hold": 3.0,
+            "win_rate": 0.5,
+            "es10": -1.0594822148487344
+          },
+          "IWM": {
+            "n": 19,
+            "dates": 19,
+            "opportunities": 21,
+            "no_entry": 1,
+            "unresolved": 1,
+            "pnl": -221.30802809047515,
+            "debit": 1923.682002148204,
+            "ret": -0.11504397704159898,
+            "stress_pnl": -246.27032329863087,
+            "mean_hold": 3.0,
+            "win_rate": 0.42105263157894735,
+            "es10": -0.9029958962176867
+          }
+        }
+      },
+      "ENTRY_RANK": {
+        "n": 64,
+        "dates": 22,
+        "opportunities": 64,
+        "no_entry": 0,
+        "unresolved": 0,
+        "pnl": -1967.2903406005798,
+        "debit": 11401.50439460862,
+        "ret": -0.17254655811305425,
+        "stress_pnl": -1967.2903406005798,
+        "mean_hold": 3.0,
+        "win_rate": 0.421875,
+        "es10": -1.0124110816145862,
+        "by_asset": {
+          "SPY": {
+            "n": 22,
+            "dates": 22,
+            "opportunities": 22,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -703.0063846178138,
+            "debit": 5230.174908705205,
+            "ret": -0.13441355153299295,
+            "stress_pnl": -703.0063846178138,
+            "mean_hold": 3.0,
+            "win_rate": 0.45454545454545453,
+            "es10": -1.0433826829364532
+          },
+          "QQQ": {
+            "n": 21,
+            "dates": 21,
+            "opportunities": 21,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -674.7770294133089,
+            "debit": 3843.8223137575696,
+            "ret": -0.17554844483788676,
+            "stress_pnl": -674.7770294133089,
+            "mean_hold": 3.0,
+            "win_rate": 0.42857142857142855,
+            "es10": -0.9596279020888335
+          },
+          "IWM": {
+            "n": 21,
+            "dates": 21,
+            "opportunities": 21,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -589.5069265694572,
+            "debit": 2327.507172145847,
+            "ret": -0.25327824275873695,
+            "stress_pnl": -589.5069265694572,
+            "mean_hold": 3.0,
+            "win_rate": 0.38095238095238093,
+            "es10": -0.9610615402594114
+          }
+        }
+      },
+      "STOPPING": {
+        "n": 64,
+        "dates": 22,
+        "opportunities": 64,
+        "no_entry": 0,
+        "unresolved": 0,
+        "pnl": -1967.2903406005798,
+        "debit": 11401.50439460862,
+        "ret": -0.17254655811305425,
+        "stress_pnl": -1967.2903406005798,
+        "mean_hold": 3.0,
+        "win_rate": 0.421875,
+        "es10": -1.0124110816145862,
+        "by_asset": {
+          "SPY": {
+            "n": 22,
+            "dates": 22,
+            "opportunities": 22,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -703.0063846178138,
+            "debit": 5230.174908705205,
+            "ret": -0.13441355153299295,
+            "stress_pnl": -703.0063846178138,
+            "mean_hold": 3.0,
+            "win_rate": 0.45454545454545453,
+            "es10": -1.0433826829364532
+          },
+          "QQQ": {
+            "n": 21,
+            "dates": 21,
+            "opportunities": 21,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -674.7770294133089,
+            "debit": 3843.8223137575696,
+            "ret": -0.17554844483788676,
+            "stress_pnl": -674.7770294133089,
+            "mean_hold": 3.0,
+            "win_rate": 0.42857142857142855,
+            "es10": -0.9596279020888335
+          },
+          "IWM": {
+            "n": 21,
+            "dates": 21,
+            "opportunities": 21,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -589.5069265694572,
+            "debit": 2327.507172145847,
+            "ret": -0.25327824275873695,
+            "stress_pnl": -589.5069265694572,
+            "mean_hold": 3.0,
+            "win_rate": 0.38095238095238093,
+            "es10": -0.9610615402594114
+          }
+        }
+      },
+      "RISK_EXIT": {
+        "n": 62,
+        "dates": 21,
+        "opportunities": 64,
+        "no_entry": 2,
+        "unresolved": 0,
+        "pnl": -1796.0626792942126,
+        "debit": 11219.999920309228,
+        "ret": -0.16007688877458676,
+        "stress_pnl": -1796.0626792942126,
+        "mean_hold": 2.9193548387096775,
+        "win_rate": 0.43548387096774194,
+        "es10": -0.9705400358832074,
+        "by_asset": {
+          "SPY": {
+            "n": 21,
+            "dates": 21,
+            "opportunities": 22,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -587.0313466527133,
+            "debit": 5133.624870740105,
+            "ret": -0.11435026154688278,
+            "stress_pnl": -587.0313466527133,
+            "mean_hold": 3.0,
+            "win_rate": 0.47619047619047616,
+            "es10": -0.9327336474720092
+          },
+          "QQQ": {
+            "n": 21,
+            "dates": 21,
+            "opportunities": 21,
+            "no_entry": 0,
+            "unresolved": 0,
+            "pnl": -674.6712165955325,
+            "debit": 3843.8223137575696,
+            "ret": -0.17552091681782253,
+            "stress_pnl": -674.6712165955325,
+            "mean_hold": 2.857142857142857,
+            "win_rate": 0.42857142857142855,
+            "es10": -0.9596279020888335
+          },
+          "IWM": {
+            "n": 20,
+            "dates": 20,
+            "opportunities": 21,
+            "no_entry": 1,
+            "unresolved": 0,
+            "pnl": -534.3601160459668,
+            "debit": 2242.552735811554,
+            "ret": -0.23828207359974882,
+            "stress_pnl": -534.3601160459668,
+            "mean_hold": 2.9,
+            "win_rate": 0.4,
+            "es10": -0.9875454636557625
+          }
+        }
+      },
+      "CONDITIONAL_GATE": {
+        "n": 0,
+        "dates": 0,
+        "opportunities": 64,
+        "no_entry": 64,
+        "unresolved": 0,
+        "pnl": 0,
+        "debit": 0,
+        "ret": null,
+        "stress_pnl": 0,
+        "mean_hold": null,
+        "win_rate": null,
+        "es10": null,
+        "by_asset": {
+          "SPY": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 22,
+            "no_entry": 22,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          },
+          "QQQ": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 21,
+            "no_entry": 21,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          },
+          "IWM": {
+            "n": 0,
+            "dates": 0,
+            "opportunities": 21,
+            "no_entry": 21,
+            "unresolved": 0,
+            "pnl": 0,
+            "debit": 0,
+            "ret": null,
+            "stress_pnl": 0,
+            "mean_hold": null,
+            "win_rate": null,
+            "es10": null
+          }
+        }
+      }
+    }
+  }
+}

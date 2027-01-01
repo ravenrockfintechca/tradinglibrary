@@ -1,0 +1,2 @@
+# Install in the existing JupyterLab/kernel environment, no new service.
+ipywidgets>=8.1,<9

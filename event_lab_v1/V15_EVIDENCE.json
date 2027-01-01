@@ -1,0 +1,1401 @@
+{
+  "version": "1.5",
+  "utc": "2026-12-30T02:57:05.240678+00:00",
+  "holdout": {
+    "forecast": {
+      "GARCH_NORMAL": {
+        "n": 43,
+        "crps": 0.022088981379960997,
+        "coverage90": 0.7674418604651163,
+        "brier_up": 0.25054051120613896
+      },
+      "GARCH_EMPIRICAL": {
+        "n": 43,
+        "crps": 0.0220814190425668,
+        "coverage90": 0.7441860465116279,
+        "brier_up": 0.2463907751926156
+      },
+      "GARCH_EVT": {
+        "n": 43,
+        "crps": 0.022007489855057835,
+        "coverage90": 0.7441860465116279,
+        "brier_up": 0.2453375405003858
+      },
+      "GARCH_EVT_EVENT": {
+        "n": 43,
+        "crps": 0.02178321680221279,
+        "coverage90": 0.7209302325581395,
+        "brier_up": 0.24584466227611831
+      }
+    },
+    "structures": {
+      "STRANGLE": {
+        "trades": 0
+      },
+      "STRADDLE": {
+        "trades": 2,
+        "event_clusters": 2,
+        "pnl_usd": -1398.1999999999998,
+        "debit_usd": 1471.6,
+        "debit_weighted_return": -0.9501223158466974,
+        "mean_trade_return": -0.9463441707131338,
+        "win_rate": 0.0,
+        "mean_pnl_ci95": [
+          -878.6,
+          -519.5999999999999
+        ],
+        "qualifies": false
+      },
+      "CALL_DEBIT": {
+        "trades": 1,
+        "event_clusters": 1,
+        "pnl_usd": 288.3999999999999,
+        "debit_usd": 195.3,
+        "debit_weighted_return": 1.476702508960573,
+        "mean_trade_return": 1.476702508960573,
+        "win_rate": 1.0,
+        "mean_pnl_ci95": [
+          288.3999999999999,
+          288.3999999999999
+        ],
+        "qualifies": false
+      },
+      "PUT_DEBIT": {
+        "trades": 2,
+        "event_clusters": 1,
+        "pnl_usd": 89.79999999999997,
+        "debit_usd": 166.60000000000002,
+        "debit_weighted_return": 0.5390156062424968,
+        "mean_trade_return": 0.152154403130717,
+        "win_rate": 0.5,
+        "mean_pnl_ci95": [
+          44.899999999999984,
+          44.899999999999984
+        ],
+        "qualifies": false
+      }
+    },
+    "selected": {
+      "trades": 0
+    },
+    "selected_missing_exit": 2,
+    "all_missing_exit": 76,
+    "terminal_proxy": {
+      "STRANGLE": {
+        "trades": 20,
+        "event_clusters": 16,
+        "pnl_usd": -2359.0000000000005,
+        "debit_usd": 5230.0,
+        "debit_weighted_return": -0.4510516252390058,
+        "mean_trade_return": -0.2120250268252278,
+        "win_rate": 0.2,
+        "mean_pnl_ci95": [
+          -222.36568322981373,
+          23.090550595237985
+        ],
+        "qualifies": false
+      },
+      "STRADDLE": {
+        "trades": 20,
+        "event_clusters": 14,
+        "pnl_usd": -3758.000000000003,
+        "debit_usd": 15326.999999999996,
+        "debit_weighted_return": -0.2451882299210546,
+        "mean_trade_return": -0.14473743232059272,
+        "win_rate": 0.3,
+        "mean_pnl_ci95": [
+          -370.44782608695647,
+          22.348684210526045
+        ],
+        "qualifies": false
+      },
+      "CALL_DEBIT": {
+        "trades": 16,
+        "event_clusters": 11,
+        "pnl_usd": -1040.6000000000004,
+        "debit_usd": 3388.8,
+        "debit_weighted_return": -0.3070703493862135,
+        "mean_trade_return": -0.5535008101161729,
+        "win_rate": 0.25,
+        "mean_pnl_ci95": [
+          -179.50714285714312,
+          82.15208333333338
+        ],
+        "qualifies": false
+      },
+      "PUT_DEBIT": {
+        "trades": 25,
+        "event_clusters": 19,
+        "pnl_usd": -816.0000000000008,
+        "debit_usd": 2537.5,
+        "debit_weighted_return": -0.3215763546798033,
+        "mean_trade_return": -0.7130337600601551,
+        "win_rate": 0.16,
+        "mean_pnl_ci95": [
+          -83.83809523809524,
+          17.06696428571433
+        ],
+        "qualifies": false
+      }
+    },
+    "terminal_selected_proxy": {
+      "trades": 2,
+      "event_clusters": 2,
+      "pnl_usd": -590.2000000000016,
+      "debit_usd": 770.6,
+      "debit_weighted_return": -0.7658967038671186,
+      "mean_trade_return": -0.6829026444412838,
+      "win_rate": 0.0,
+      "mean_pnl_ci95": [
+        -486.6,
+        -103.60000000000161
+      ],
+      "qualifies": false
+    },
+    "selected_pessimistic": {
+      "trades": 2,
+      "event_clusters": 2,
+      "pnl_usd": -770.6,
+      "debit_usd": 770.6,
+      "debit_weighted_return": -1.0,
+      "mean_trade_return": -1.0,
+      "win_rate": 0.0,
+      "mean_pnl_ci95": [
+        -485.3,
+        -285.3
+      ],
+      "qualifies": false
+    },
+    "selected_unfilled": 6
+  },
+  "rules": {
+    "window": 1250,
+    "paths": 16384,
+    "tail_fraction": 0.1,
+    "event_min": 20,
+    "edge": 0.1
+  },
+  "assets": {
+    "SPY": {
+      "archive_rows": 15400737,
+      "features": 17,
+      "audit": {
+        "UNRESOLVED_EXIT": 30,
+        "ENTRY_LIMIT_UNFILLED": 31,
+        "COMPLETED": 7
+      },
+      "development": {
+        "forecast": {
+          "GARCH_NORMAL": {
+            "n": 12,
+            "crps": 0.020542619582481107,
+            "coverage90": 0.75,
+            "brier_up": 0.24890276975929737
+          },
+          "GARCH_EMPIRICAL": {
+            "n": 12,
+            "crps": 0.020587189553855117,
+            "coverage90": 0.75,
+            "brier_up": 0.25512616988271475
+          },
+          "GARCH_EVT": {
+            "n": 12,
+            "crps": 0.020544917491845307,
+            "coverage90": 0.75,
+            "brier_up": 0.25586924764017266
+          },
+          "GARCH_EVT_EVENT": {
+            "n": 12,
+            "crps": 0.02047259710704157,
+            "coverage90": 0.75,
+            "brier_up": 0.2499228868012627
+          }
+        },
+        "structures": {
+          "STRANGLE": {
+            "trades": 0
+          },
+          "STRADDLE": {
+            "trades": 2,
+            "event_clusters": 2,
+            "pnl_usd": -1613.1999999999998,
+            "debit_usd": 1960.6,
+            "debit_weighted_return": -0.8228093440783433,
+            "mean_trade_return": -0.8157981677526015,
+            "win_rate": 0.0,
+            "mean_pnl_ci95": [
+              -972.5999999999999,
+              -640.5999999999999
+            ],
+            "qualifies": false
+          },
+          "CALL_DEBIT": {
+            "trades": 1,
+            "event_clusters": 1,
+            "pnl_usd": 557.4000000000001,
+            "debit_usd": 134.3,
+            "debit_weighted_return": 4.150409530900968,
+            "mean_trade_return": 4.150409530900968,
+            "win_rate": 1.0,
+            "mean_pnl_ci95": [
+              557.4000000000001,
+              557.4000000000001
+            ],
+            "qualifies": false
+          },
+          "PUT_DEBIT": {
+            "trades": 4,
+            "event_clusters": 4,
+            "pnl_usd": 1453.6,
+            "debit_usd": 759.2,
+            "debit_weighted_return": 1.9146469968387774,
+            "mean_trade_return": 3.2232451683369003,
+            "win_rate": 1.0,
+            "mean_pnl_ci95": [
+              148.64999999999998,
+              574.9000000000001
+            ],
+            "qualifies": false
+          }
+        },
+        "selected": {
+          "trades": 0
+        },
+        "selected_missing_exit": 1,
+        "all_missing_exit": 22,
+        "terminal_proxy": {
+          "STRANGLE": {
+            "trades": 9,
+            "event_clusters": 9,
+            "pnl_usd": -922.3999999999976,
+            "debit_usd": 2820.7,
+            "debit_weighted_return": -0.3270110256319345,
+            "mean_trade_return": 0.22504657587299487,
+            "win_rate": 0.3333333333333333,
+            "mean_pnl_ci95": [
+              -388.7194444444446,
+              206.1833333333338
+            ],
+            "qualifies": false
+          },
+          "STRADDLE": {
+            "trades": 8,
+            "event_clusters": 8,
+            "pnl_usd": 1316.2000000000075,
+            "debit_usd": 7128.4,
+            "debit_weighted_return": 0.18464171483081865,
+            "mean_trade_return": 0.25290679354455214,
+            "win_rate": 0.75,
+            "mean_pnl_ci95": [
+              -306.24374999999986,
+              604.4125000000016
+            ],
+            "qualifies": false
+          },
+          "CALL_DEBIT": {
+            "trades": 4,
+            "event_clusters": 4,
+            "pnl_usd": 28.600000000000023,
+            "debit_usd": 766.2,
+            "debit_weighted_return": 0.03732706865048293,
+            "mean_trade_return": 0.4814995276483064,
+            "win_rate": 0.25,
+            "mean_pnl_ci95": [
+              -285.6,
+              459.6500000000001
+            ],
+            "qualifies": false
+          },
+          "PUT_DEBIT": {
+            "trades": 8,
+            "event_clusters": 8,
+            "pnl_usd": 1249.1999999999985,
+            "debit_usd": 1198.4,
+            "debit_weighted_return": 1.0423898531375153,
+            "mean_trade_return": 1.2435625999634126,
+            "win_rate": 0.5,
+            "mean_pnl_ci95": [
+              -47.978125000000276,
+              382.42812499999957
+            ],
+            "qualifies": false
+          }
+        },
+        "terminal_selected_proxy": {
+          "trades": 1,
+          "event_clusters": 1,
+          "pnl_usd": -205.60000000000005,
+          "debit_usd": 204.30000000000004,
+          "debit_weighted_return": -1.0063631913852178,
+          "mean_trade_return": -1.0063631913852178,
+          "win_rate": 0.0,
+          "mean_pnl_ci95": [
+            -205.60000000000005,
+            -205.60000000000005
+          ],
+          "qualifies": false
+        },
+        "selected_pessimistic": {
+          "trades": 1,
+          "event_clusters": 1,
+          "pnl_usd": -204.30000000000004,
+          "debit_usd": 204.30000000000004,
+          "debit_weighted_return": -1.0,
+          "mean_trade_return": -1.0,
+          "win_rate": 0.0,
+          "mean_pnl_ci95": [
+            -204.30000000000004,
+            -204.30000000000004
+          ],
+          "qualifies": false
+        },
+        "selected_unfilled": 0
+      },
+      "holdout": {
+        "forecast": {
+          "GARCH_NORMAL": {
+            "n": 5,
+            "crps": 0.02492219156341766,
+            "coverage90": 0.6,
+            "brier_up": 0.2503017753362656
+          },
+          "GARCH_EMPIRICAL": {
+            "n": 5,
+            "crps": 0.02521866531975107,
+            "coverage90": 0.6,
+            "brier_up": 0.24450993165373802
+          },
+          "GARCH_EVT": {
+            "n": 5,
+            "crps": 0.025143933314258,
+            "coverage90": 0.6,
+            "brier_up": 0.24670432060956954
+          },
+          "GARCH_EVT_EVENT": {
+            "n": 5,
+            "crps": 0.023944269351101742,
+            "coverage90": 0.6,
+            "brier_up": 0.23639479279518127
+          }
+        },
+        "structures": {
+          "STRANGLE": {
+            "trades": 0
+          },
+          "STRADDLE": {
+            "trades": 0
+          },
+          "CALL_DEBIT": {
+            "trades": 0
+          },
+          "PUT_DEBIT": {
+            "trades": 0
+          }
+        },
+        "selected": {
+          "trades": 0
+        },
+        "selected_missing_exit": 0,
+        "all_missing_exit": 8,
+        "terminal_proxy": {
+          "STRANGLE": {
+            "trades": 2,
+            "event_clusters": 2,
+            "pnl_usd": -677.199999999996,
+            "debit_usd": 732.6,
+            "debit_weighted_return": -0.9243789243789188,
+            "mean_trade_return": -0.9298333289495551,
+            "win_rate": 0.0,
+            "mean_pnl_ci95": [
+              -340.6,
+              -336.59999999999593
+            ],
+            "qualifies": false
+          },
+          "STRADDLE": {
+            "trades": 2,
+            "event_clusters": 2,
+            "pnl_usd": -776.1999999999985,
+            "debit_usd": 2059.6,
+            "debit_weighted_return": -0.37686929500873884,
+            "mean_trade_return": -0.4043437967518858,
+            "win_rate": 0.0,
+            "mean_pnl_ci95": [
+              -583.6000000000026,
+              -192.59999999999582
+            ],
+            "qualifies": false
+          },
+          "CALL_DEBIT": {
+            "trades": 3,
+            "event_clusters": 3,
+            "pnl_usd": -508.8000000000028,
+            "debit_usd": 832.9000000000001,
+            "debit_weighted_return": -0.6108776563813216,
+            "mean_trade_return": -0.6561098468879455,
+            "win_rate": 0.3333333333333333,
+            "mean_pnl_ci95": [
+              -342.6000000000001,
+              13.399999999997249
+            ],
+            "qualifies": false
+          },
+          "PUT_DEBIT": {
+            "trades": 1,
+            "event_clusters": 1,
+            "pnl_usd": -13.600000000000003,
+            "debit_usd": 12.300000000000002,
+            "debit_weighted_return": -1.1056910569105691,
+            "mean_trade_return": -1.1056910569105691,
+            "win_rate": 0.0,
+            "mean_pnl_ci95": [
+              -13.600000000000003,
+              -13.600000000000003
+            ],
+            "qualifies": false
+          }
+        },
+        "terminal_selected_proxy": {
+          "trades": 0
+        },
+        "selected_pessimistic": {
+          "trades": 0
+        },
+        "selected_unfilled": 1
+      }
+    },
+    "QQQ": {
+      "archive_rows": 11482076,
+      "features": 32,
+      "audit": {
+        "ENTRY_LIMIT_UNFILLED": 59,
+        "UNRESOLVED_EXIT": 62,
+        "COMPLETED": 6
+      },
+      "development": {
+        "forecast": {
+          "GARCH_NORMAL": {
+            "n": 12,
+            "crps": 0.02254057955713359,
+            "coverage90": 0.75,
+            "brier_up": 0.25097919162362814
+          },
+          "GARCH_EMPIRICAL": {
+            "n": 12,
+            "crps": 0.022921918013415383,
+            "coverage90": 0.75,
+            "brier_up": 0.26755565342803794
+          },
+          "GARCH_EVT": {
+            "n": 12,
+            "crps": 0.02293896195952645,
+            "coverage90": 0.75,
+            "brier_up": 0.2674220527211825
+          },
+          "GARCH_EVT_EVENT": {
+            "n": 12,
+            "crps": 0.022569394738374104,
+            "coverage90": 0.75,
+            "brier_up": 0.2584220143035054
+          }
+        },
+        "structures": {
+          "STRANGLE": {
+            "trades": 0
+          },
+          "STRADDLE": {
+            "trades": 1,
+            "event_clusters": 1,
+            "pnl_usd": -523.6,
+            "debit_usd": 556.3000000000001,
+            "debit_weighted_return": -0.9412187668524177,
+            "mean_trade_return": -0.9412187668524177,
+            "win_rate": 0.0,
+            "mean_pnl_ci95": [
+              -523.6,
+              -523.6
+            ],
+            "qualifies": false
+          },
+          "CALL_DEBIT": {
+            "trades": 1,
+            "event_clusters": 1,
+            "pnl_usd": 547.3999999999999,
+            "debit_usd": 123.30000000000001,
+            "debit_weighted_return": 4.439578264395781,
+            "mean_trade_return": 4.439578264395781,
+            "win_rate": 1.0,
+            "mean_pnl_ci95": [
+              547.3999999999999,
+              547.3999999999999
+            ],
+            "qualifies": false
+          },
+          "PUT_DEBIT": {
+            "trades": 2,
+            "event_clusters": 2,
+            "pnl_usd": 829.8000000000002,
+            "debit_usd": 289.59999999999997,
+            "debit_weighted_return": 2.865331491712708,
+            "mean_trade_return": 2.8937306303543266,
+            "win_rate": 1.0,
+            "mean_pnl_ci95": [
+              396.4000000000002,
+              433.4
+            ],
+            "qualifies": false
+          }
+        },
+        "selected": {
+          "trades": 0
+        },
+        "selected_missing_exit": 1,
+        "all_missing_exit": 22,
+        "terminal_proxy": {
+          "STRANGLE": {
+            "trades": 8,
+            "event_clusters": 8,
+            "pnl_usd": 746.1999999999966,
+            "debit_usd": 2028.4,
+            "debit_weighted_return": 0.36787615854860806,
+            "mean_trade_return": 0.6552092762398419,
+            "win_rate": 0.5,
+            "mean_pnl_ci95": [
+              -166.7249999999999,
+              354.8999999999995
+            ],
+            "qualifies": false
+          },
+          "STRADDLE": {
+            "trades": 7,
+            "event_clusters": 7,
+            "pnl_usd": -571.2000000000021,
+            "debit_usd": 5271.1,
+            "debit_weighted_return": -0.10836447800269433,
+            "mean_trade_return": -0.04769004626537115,
+            "win_rate": 0.42857142857142855,
+            "mean_pnl_ci95": [
+              -501.4571428571424,
+              380.1142857142849
+            ],
+            "qualifies": false
+          },
+          "CALL_DEBIT": {
+            "trades": 7,
+            "event_clusters": 7,
+            "pnl_usd": -245.20000000000002,
+            "debit_usd": 936.0999999999999,
+            "debit_weighted_return": -0.2619378271552185,
+            "mean_trade_return": -0.20299420003071125,
+            "win_rate": 0.14285714285714285,
+            "mean_pnl_ci95": [
+              -196.3142857142857,
+              188.9714285714286
+            ],
+            "qualifies": false
+          },
+          "PUT_DEBIT": {
+            "trades": 4,
+            "event_clusters": 4,
+            "pnl_usd": 630.6000000000001,
+            "debit_usd": 564.2,
+            "debit_weighted_return": 1.1176887628500534,
+            "mean_trade_return": 1.0745583415836477,
+            "win_rate": 0.5,
+            "mean_pnl_ci95": [
+              -138.60000000000002,
+              453.9000000000001
+            ],
+            "qualifies": false
+          }
+        },
+        "terminal_selected_proxy": {
+          "trades": 1,
+          "event_clusters": 1,
+          "pnl_usd": -199.60000000000002,
+          "debit_usd": 198.3,
+          "debit_weighted_return": -1.0065557236510339,
+          "mean_trade_return": -1.0065557236510339,
+          "win_rate": 0.0,
+          "mean_pnl_ci95": [
+            -199.60000000000002,
+            -199.60000000000002
+          ],
+          "qualifies": false
+        },
+        "selected_pessimistic": {
+          "trades": 1,
+          "event_clusters": 1,
+          "pnl_usd": -198.3,
+          "debit_usd": 198.3,
+          "debit_weighted_return": -1.0,
+          "mean_trade_return": -1.0,
+          "win_rate": 0.0,
+          "mean_pnl_ci95": [
+            -198.3,
+            -198.3
+          ],
+          "qualifies": false
+        },
+        "selected_unfilled": 0
+      },
+      "holdout": {
+        "forecast": {
+          "GARCH_NORMAL": {
+            "n": 20,
+            "crps": 0.023348498944076843,
+            "coverage90": 0.75,
+            "brier_up": 0.2511452352628112
+          },
+          "GARCH_EMPIRICAL": {
+            "n": 20,
+            "crps": 0.02318588030691275,
+            "coverage90": 0.75,
+            "brier_up": 0.24187608640640973
+          },
+          "GARCH_EVT": {
+            "n": 20,
+            "crps": 0.023080890911455994,
+            "coverage90": 0.75,
+            "brier_up": 0.23983611706644298
+          },
+          "GARCH_EVT_EVENT": {
+            "n": 20,
+            "crps": 0.022977682668037683,
+            "coverage90": 0.75,
+            "brier_up": 0.24677667245268822
+          }
+        },
+        "structures": {
+          "STRANGLE": {
+            "trades": 0
+          },
+          "STRADDLE": {
+            "trades": 1,
+            "event_clusters": 1,
+            "pnl_usd": -878.6,
+            "debit_usd": 913.3000000000001,
+            "debit_weighted_return": -0.9620059126245483,
+            "mean_trade_return": -0.9620059126245483,
+            "win_rate": 0.0,
+            "mean_pnl_ci95": [
+              -878.6,
+              -878.6
+            ],
+            "qualifies": false
+          },
+          "CALL_DEBIT": {
+            "trades": 0
+          },
+          "PUT_DEBIT": {
+            "trades": 1,
+            "event_clusters": 1,
+            "pnl_usd": 111.39999999999998,
+            "debit_usd": 128.3,
+            "debit_weighted_return": 0.8682774746687448,
+            "mean_trade_return": 0.8682774746687448,
+            "win_rate": 1.0,
+            "mean_pnl_ci95": [
+              111.39999999999998,
+              111.39999999999998
+            ],
+            "qualifies": false
+          }
+        },
+        "selected": {
+          "trades": 0
+        },
+        "selected_missing_exit": 2,
+        "all_missing_exit": 40,
+        "terminal_proxy": {
+          "STRANGLE": {
+            "trades": 11,
+            "event_clusters": 11,
+            "pnl_usd": -1733.6000000000056,
+            "debit_usd": 3456.3,
+            "debit_weighted_return": -0.501576830714928,
+            "mean_trade_return": -0.4706128005693319,
+            "win_rate": 0.18181818181818182,
+            "mean_pnl_ci95": [
+              -310.05454545454575,
+              27.49318181818085
+            ],
+            "qualifies": false
+          },
+          "STRADDLE": {
+            "trades": 10,
+            "event_clusters": 10,
+            "pnl_usd": -2619.0000000000064,
+            "debit_usd": 9451.0,
+            "debit_weighted_return": -0.2771135329594759,
+            "mean_trade_return": -0.207784692619927,
+            "win_rate": 0.3,
+            "mean_pnl_ci95": [
+              -550.6025000000009,
+              19.9024999999997
+            ],
+            "qualifies": false
+          },
+          "CALL_DEBIT": {
+            "trades": 6,
+            "event_clusters": 6,
+            "pnl_usd": -172.5999999999974,
+            "debit_usd": 1705.8,
+            "debit_weighted_return": -0.10118419509907223,
+            "mean_trade_return": -0.3932655486989929,
+            "win_rate": 0.3333333333333333,
+            "mean_pnl_ci95": [
+              -247.59999999999968,
+              209.56666666666797
+            ],
+            "qualifies": false
+          },
+          "PUT_DEBIT": {
+            "trades": 15,
+            "event_clusters": 15,
+            "pnl_usd": -586.0000000000025,
+            "debit_usd": 2025.5,
+            "debit_weighted_return": -0.28931128116514565,
+            "mean_trade_return": -0.6098908268383441,
+            "win_rate": 0.2,
+            "mean_pnl_ci95": [
+              -108.40166666666667,
+              37.26833333333231
+            ],
+            "qualifies": false
+          }
+        },
+        "terminal_selected_proxy": {
+          "trades": 2,
+          "event_clusters": 2,
+          "pnl_usd": -590.2000000000016,
+          "debit_usd": 770.6,
+          "debit_weighted_return": -0.7658967038671186,
+          "mean_trade_return": -0.6829026444412838,
+          "win_rate": 0.0,
+          "mean_pnl_ci95": [
+            -486.6,
+            -103.60000000000161
+          ],
+          "qualifies": false
+        },
+        "selected_pessimistic": {
+          "trades": 2,
+          "event_clusters": 2,
+          "pnl_usd": -770.6,
+          "debit_usd": 770.6,
+          "debit_weighted_return": -1.0,
+          "mean_trade_return": -1.0,
+          "win_rate": 0.0,
+          "mean_pnl_ci95": [
+            -485.3,
+            -285.3
+          ],
+          "qualifies": false
+        },
+        "selected_unfilled": 4
+      }
+    },
+    "IWM": {
+      "archive_rows": 7651110,
+      "features": 26,
+      "audit": {
+        "UNRESOLVED_EXIT": 48,
+        "ENTRY_LIMIT_UNFILLED": 50,
+        "COMPLETED": 6
+      },
+      "development": {
+        "forecast": {
+          "GARCH_NORMAL": {
+            "n": 8,
+            "crps": 0.020805411619350643,
+            "coverage90": 0.75,
+            "brier_up": 0.2510422635823488
+          },
+          "GARCH_EMPIRICAL": {
+            "n": 8,
+            "crps": 0.020651084233043036,
+            "coverage90": 0.875,
+            "brier_up": 0.24991051200777292
+          },
+          "GARCH_EVT": {
+            "n": 8,
+            "crps": 0.020700747152325644,
+            "coverage90": 0.875,
+            "brier_up": 0.25066848937422037
+          },
+          "GARCH_EVT_EVENT": {
+            "n": 8,
+            "crps": 0.020967112215513777,
+            "coverage90": 0.75,
+            "brier_up": 0.2498473208397627
+          }
+        },
+        "structures": {
+          "STRANGLE": {
+            "trades": 0
+          },
+          "STRADDLE": {
+            "trades": 1,
+            "event_clusters": 1,
+            "pnl_usd": -519.5999999999999,
+            "debit_usd": 568.3,
+            "debit_weighted_return": -0.9143058243885271,
+            "mean_trade_return": -0.9143058243885271,
+            "win_rate": 0.0,
+            "mean_pnl_ci95": [
+              -519.5999999999999,
+              -519.5999999999999
+            ],
+            "qualifies": false
+          },
+          "CALL_DEBIT": {
+            "trades": 1,
+            "event_clusters": 1,
+            "pnl_usd": 309.40000000000003,
+            "debit_usd": 57.29999999999999,
+            "debit_weighted_return": 5.399650959860385,
+            "mean_trade_return": 5.399650959860385,
+            "win_rate": 1.0,
+            "mean_pnl_ci95": [
+              309.40000000000003,
+              309.40000000000003
+            ],
+            "qualifies": false
+          },
+          "PUT_DEBIT": {
+            "trades": 1,
+            "event_clusters": 1,
+            "pnl_usd": 147.39999999999998,
+            "debit_usd": 118.3,
+            "debit_weighted_return": 1.2459847844463228,
+            "mean_trade_return": 1.2459847844463228,
+            "win_rate": 1.0,
+            "mean_pnl_ci95": [
+              147.39999999999998,
+              147.39999999999998
+            ],
+            "qualifies": false
+          }
+        },
+        "selected": {
+          "trades": 0
+        },
+        "selected_missing_exit": 0,
+        "all_missing_exit": 20,
+        "terminal_proxy": {
+          "STRANGLE": {
+            "trades": 7,
+            "event_clusters": 7,
+            "pnl_usd": 4.79999999999896,
+            "debit_usd": 1134.1,
+            "debit_weighted_return": 0.004232431002556177,
+            "mean_trade_return": 0.09067197862037912,
+            "win_rate": 0.2857142857142857,
+            "mean_pnl_ci95": [
+              -173.0285714285715,
+              217.8285714285712
+            ],
+            "qualifies": false
+          },
+          "STRADDLE": {
+            "trades": 7,
+            "event_clusters": 7,
+            "pnl_usd": 4.800000000000637,
+            "debit_usd": 3212.1000000000004,
+            "debit_weighted_return": 0.0014943494909874027,
+            "mean_trade_return": 0.0688548935344965,
+            "win_rate": 0.42857142857142855,
+            "mean_pnl_ci95": [
+              -242.6142857142853,
+              257.57499999999936
+            ],
+            "qualifies": false
+          },
+          "CALL_DEBIT": {
+            "trades": 6,
+            "event_clusters": 6,
+            "pnl_usd": -165.59999999999945,
+            "debit_usd": 747.7999999999998,
+            "debit_weighted_return": -0.22144958545065457,
+            "mean_trade_return": 0.7550746492964043,
+            "win_rate": 0.3333333333333333,
+            "mean_pnl_ci95": [
+              -171.9333333333333,
+              142.23333333333343
+            ],
+            "qualifies": false
+          },
+          "PUT_DEBIT": {
+            "trades": 3,
+            "event_clusters": 3,
+            "pnl_usd": -38.80000000000004,
+            "debit_usd": 334.90000000000003,
+            "debit_weighted_return": -0.11585547924753668,
+            "mean_trade_return": -0.16693015753385132,
+            "win_rate": 0.3333333333333333,
+            "mean_pnl_ci95": [
+              -137.60000000000002,
+              180.39999999999998
+            ],
+            "qualifies": false
+          }
+        },
+        "terminal_selected_proxy": {
+          "trades": 0
+        },
+        "selected_pessimistic": {
+          "trades": 0
+        },
+        "selected_unfilled": 0
+      },
+      "holdout": {
+        "forecast": {
+          "GARCH_NORMAL": {
+            "n": 18,
+            "crps": 0.019902514591094326,
+            "coverage90": 0.8333333333333334,
+            "brier_up": 0.24993491110702357
+          },
+          "GARCH_EMPIRICAL": {
+            "n": 18,
+            "crps": 0.019982782560742336,
+            "coverage90": 0.7777777777777778,
+            "brier_up": 0.25192955260475475
+          },
+          "GARCH_EVT": {
+            "n": 18,
+            "crps": 0.01994358772039316,
+            "coverage90": 0.7777777777777778,
+            "brier_up": 0.25107057206332684
+          },
+          "GARCH_EVT_EVENT": {
+            "n": 18,
+            "crps": 0.019855740132160418,
+            "coverage90": 0.7222222222222222,
+            "brier_up": 0.24743405915796757
+          }
+        },
+        "structures": {
+          "STRANGLE": {
+            "trades": 0
+          },
+          "STRADDLE": {
+            "trades": 1,
+            "event_clusters": 1,
+            "pnl_usd": -519.5999999999999,
+            "debit_usd": 558.3,
+            "debit_weighted_return": -0.9306824288017194,
+            "mean_trade_return": -0.9306824288017194,
+            "win_rate": 0.0,
+            "mean_pnl_ci95": [
+              -519.5999999999999,
+              -519.5999999999999
+            ],
+            "qualifies": false
+          },
+          "CALL_DEBIT": {
+            "trades": 1,
+            "event_clusters": 1,
+            "pnl_usd": 288.3999999999999,
+            "debit_usd": 195.3,
+            "debit_weighted_return": 1.476702508960573,
+            "mean_trade_return": 1.476702508960573,
+            "win_rate": 1.0,
+            "mean_pnl_ci95": [
+              288.3999999999999,
+              288.3999999999999
+            ],
+            "qualifies": false
+          },
+          "PUT_DEBIT": {
+            "trades": 1,
+            "event_clusters": 1,
+            "pnl_usd": -21.600000000000012,
+            "debit_usd": 38.30000000000001,
+            "debit_weighted_return": -0.5639686684073109,
+            "mean_trade_return": -0.5639686684073109,
+            "win_rate": 0.0,
+            "mean_pnl_ci95": [
+              -21.600000000000012,
+              -21.600000000000012
+            ],
+            "qualifies": false
+          }
+        },
+        "selected": {
+          "trades": 0
+        },
+        "selected_missing_exit": 0,
+        "all_missing_exit": 28,
+        "terminal_proxy": {
+          "STRANGLE": {
+            "trades": 7,
+            "event_clusters": 7,
+            "pnl_usd": 51.800000000001006,
+            "debit_usd": 1041.1,
+            "debit_weighted_return": 0.049755066756316406,
+            "mean_trade_return": 0.3994152753796006,
+            "win_rate": 0.2857142857142857,
+            "mean_pnl_ci95": [
+              -121.74285714285739,
+              151.4035714285716
+            ],
+            "qualifies": false
+          },
+          "STRADDLE": {
+            "trades": 8,
+            "event_clusters": 8,
+            "pnl_usd": -362.79999999999825,
+            "debit_usd": 3816.3999999999996,
+            "debit_weighted_return": -0.09506341054396769,
+            "mean_trade_return": -0.0010267658386016038,
+            "win_rate": 0.375,
+            "mean_pnl_ci95": [
+              -272.34999999999957,
+              192.52500000000083
+            ],
+            "qualifies": false
+          },
+          "CALL_DEBIT": {
+            "trades": 7,
+            "event_clusters": 7,
+            "pnl_usd": -359.20000000000005,
+            "debit_usd": 850.0999999999999,
+            "debit_weighted_return": -0.42253852487942606,
+            "mean_trade_return": -0.6468700184287106,
+            "win_rate": 0.14285714285714285,
+            "mean_pnl_ci95": [
+              -131.8857142857143,
+              72.68571428571427
+            ],
+            "qualifies": false
+          },
+          "PUT_DEBIT": {
+            "trades": 9,
+            "event_clusters": 9,
+            "pnl_usd": -216.39999999999827,
+            "debit_usd": 499.7,
+            "debit_weighted_return": -0.43305983590153746,
+            "mean_trade_return": -0.8413100602242388,
+            "win_rate": 0.1111111111111111,
+            "mean_pnl_ci95": [
+              -54.71111111111073,
+              16.62222222222254
+            ],
+            "qualifies": false
+          }
+        },
+        "terminal_selected_proxy": {
+          "trades": 0
+        },
+        "selected_pessimistic": {
+          "trades": 0
+        },
+        "selected_unfilled": 1
+      }
+    }
+  },
+  "limitations": [
+    "V14 frozen features; retrospective 2020-25; 2023-25 reused in earlier research, not prospective",
+    "event calendar ex-post dates, no archived scheduling timestamp",
+    "surface eligible sample only; quotes are snapshots, not actual fills; close at expiry, assignment and dividend risk not modeled",
+    "physical terminal intrinsic EV not exit value model; capped EVT tails, event residual mixture not identified causal jump",
+    "same dates across assets clustered; per-trade not portfolio returns",
+    "terminal proxy uses observed underlying close and intrinsic value, not actual option exit; ignores early assignment, settlement mechanics; selected missing-exit full debit stress not guaranteed bound"
+  ],
+  "development": {
+    "forecast": {
+      "GARCH_NORMAL": {
+        "n": 32,
+        "crps": 0.02135755258219317,
+        "coverage90": 0.75,
+        "brier_up": 0.2502163014141843
+      },
+      "GARCH_EMPIRICAL": {
+        "n": 32,
+        "crps": 0.021478686395987198,
+        "coverage90": 0.78125,
+        "brier_up": 0.2584833117434755
+      },
+      "GARCH_EVT": {
+        "n": 32,
+        "crps": 0.02148164158234582,
+        "coverage90": 0.78125,
+        "brier_up": 0.2589013599790633
+      },
+      "GARCH_EVT_EVENT": {
+        "n": 32,
+        "crps": 0.02138252499590932,
+        "coverage90": 0.75,
+        "brier_up": 0.2530911681242287
+      }
+    },
+    "structures": {
+      "STRANGLE": {
+        "trades": 0
+      },
+      "STRADDLE": {
+        "trades": 4,
+        "event_clusters": 3,
+        "pnl_usd": -2656.3999999999996,
+        "debit_usd": 3085.2,
+        "debit_weighted_return": -0.8610138726824841,
+        "mean_trade_return": -0.8717802316865368,
+        "win_rate": 0.0,
+        "mean_pnl_ci95": [
+          -746.0999999999999,
+          -523.6
+        ],
+        "qualifies": false
+      },
+      "CALL_DEBIT": {
+        "trades": 3,
+        "event_clusters": 1,
+        "pnl_usd": 1414.2,
+        "debit_usd": 314.90000000000003,
+        "debit_weighted_return": 4.490949507780248,
+        "mean_trade_return": 4.663212918385711,
+        "win_rate": 1.0,
+        "mean_pnl_ci95": [
+          471.40000000000003,
+          471.40000000000003
+        ],
+        "qualifies": false
+      },
+      "PUT_DEBIT": {
+        "trades": 7,
+        "event_clusters": 7,
+        "pnl_usd": 2430.8,
+        "debit_usd": 1167.1,
+        "debit_weighted_return": 2.0827692571330654,
+        "mean_trade_return": 2.8466323883575106,
+        "win_rate": 1.0,
+        "mean_pnl_ci95": [
+          194.38928571428576,
+          485.54285714285726
+        ],
+        "qualifies": false
+      }
+    },
+    "selected": {
+      "trades": 0
+    },
+    "selected_missing_exit": 2,
+    "all_missing_exit": 64,
+    "terminal_proxy": {
+      "STRANGLE": {
+        "trades": 24,
+        "event_clusters": 14,
+        "pnl_usd": -171.40000000000208,
+        "debit_usd": 5983.200000000001,
+        "debit_weighted_return": -0.02864687792485661,
+        "mean_trade_return": 0.32924155179659764,
+        "win_rate": 0.375,
+        "mean_pnl_ci95": [
+          -200.4349137931037,
+          203.3170833333335
+        ],
+        "qualifies": false
+      },
+      "STRADDLE": {
+        "trades": 22,
+        "event_clusters": 11,
+        "pnl_usd": 749.8000000000059,
+        "debit_usd": 15611.599999999995,
+        "debit_weighted_return": 0.04802838914653246,
+        "mean_trade_return": 0.09870037632910433,
+        "win_rate": 0.5454545454545454,
+        "mean_pnl_ci95": [
+          -296.05520833333304,
+          367.77159090909106
+        ],
+        "qualifies": false
+      },
+      "CALL_DEBIT": {
+        "trades": 17,
+        "event_clusters": 8,
+        "pnl_usd": -382.19999999999936,
+        "debit_usd": 2450.1000000000004,
+        "debit_weighted_return": -0.15599363291294205,
+        "mean_trade_return": 0.29620509447980425,
+        "win_rate": 0.23529411764705882,
+        "mean_pnl_ci95": [
+          -195.18218201754385,
+          211.81911764705876
+        ],
+        "qualifies": false
+      },
+      "PUT_DEBIT": {
+        "trades": 15,
+        "event_clusters": 13,
+        "pnl_usd": 1840.9999999999986,
+        "debit_usd": 2097.5,
+        "debit_weighted_return": 0.8777115613825976,
+        "mean_trade_return": 0.9163962462293559,
+        "win_rate": 0.4666666666666667,
+        "mean_pnl_ci95": [
+          -24.953328173374725,
+          313.93999999999977
+        ],
+        "qualifies": false
+      }
+    },
+    "terminal_selected_proxy": {
+      "trades": 2,
+      "event_clusters": 2,
+      "pnl_usd": -405.20000000000005,
+      "debit_usd": 402.6,
+      "debit_weighted_return": -1.0064580228514655,
+      "mean_trade_return": -1.0064594575181258,
+      "win_rate": 0.0,
+      "mean_pnl_ci95": [
+        -205.60000000000005,
+        -199.60000000000002
+      ],
+      "qualifies": false
+    },
+    "selected_pessimistic": {
+      "trades": 2,
+      "event_clusters": 2,
+      "pnl_usd": -402.6,
+      "debit_usd": 402.6,
+      "debit_weighted_return": -1.0,
+      "mean_trade_return": -1.0,
+      "win_rate": 0.0,
+      "mean_pnl_ci95": [
+        -204.30000000000004,
+        -198.3
+      ],
+      "qualifies": false
+    },
+    "selected_unfilled": 0
+  },
+  "broad_forecast": {
+    "holdout": "2023-2025",
+    "scope": "all single-family event sessions, before option filters; ex-post calendar",
+    "assets": {
+      "SPY": {
+        "forecast": {
+          "GARCH_NORMAL": {
+            "n": 125,
+            "crps": 0.006031461628745207,
+            "coverage90": 0.848,
+            "brier_up": 0.2501213225722313
+          },
+          "GARCH_EMPIRICAL": {
+            "n": 125,
+            "crps": 0.0060138805712464695,
+            "coverage90": 0.88,
+            "brier_up": 0.2467680994272232
+          },
+          "GARCH_EVT": {
+            "n": 125,
+            "crps": 0.006032190577533924,
+            "coverage90": 0.864,
+            "brier_up": 0.24746173810958863
+          },
+          "GARCH_EVT_EVENT": {
+            "n": 125,
+            "crps": 0.0061610802653667375,
+            "coverage90": 0.888,
+            "brier_up": 0.25485681012272837
+          }
+        },
+        "excluded_model_errors": 0
+      },
+      "QQQ": {
+        "forecast": {
+          "GARCH_NORMAL": {
+            "n": 125,
+            "crps": 0.0079150347521997,
+            "coverage90": 0.848,
+            "brier_up": 0.24975024437904358
+          },
+          "GARCH_EMPIRICAL": {
+            "n": 125,
+            "crps": 0.007874047107278525,
+            "coverage90": 0.832,
+            "brier_up": 0.24472133034467697
+          },
+          "GARCH_EVT": {
+            "n": 125,
+            "crps": 0.007883463771983042,
+            "coverage90": 0.832,
+            "brier_up": 0.24498161044716835
+          },
+          "GARCH_EVT_EVENT": {
+            "n": 125,
+            "crps": 0.008055046434231631,
+            "coverage90": 0.872,
+            "brier_up": 0.2559153890311718
+          }
+        },
+        "excluded_model_errors": 0
+      },
+      "IWM": {
+        "forecast": {
+          "GARCH_NORMAL": {
+            "n": 125,
+            "crps": 0.00902269504214655,
+            "coverage90": 0.848,
+            "brier_up": 0.24999596446752548
+          },
+          "GARCH_EMPIRICAL": {
+            "n": 125,
+            "crps": 0.009031442741552896,
+            "coverage90": 0.848,
+            "brier_up": 0.2492442255318165
+          },
+          "GARCH_EVT": {
+            "n": 125,
+            "crps": 0.009031953745704499,
+            "coverage90": 0.848,
+            "brier_up": 0.24917762270569802
+          },
+          "GARCH_EVT_EVENT": {
+            "n": 125,
+            "crps": 0.009192377577889767,
+            "coverage90": 0.856,
+            "brier_up": 0.2579981411099434
+          }
+        },
+        "excluded_model_errors": 0
+      }
+    },
+    "pooled": {
+      "GARCH_NORMAL": {
+        "n": 375,
+        "crps": 0.0076563971410304865,
+        "coverage90": 0.848,
+        "brier_up": 0.2499558438062668
+      },
+      "GARCH_EMPIRICAL": {
+        "n": 375,
+        "crps": 0.0076397901400259635,
+        "coverage90": 0.8533333333333334,
+        "brier_up": 0.24691121843457223
+      },
+      "GARCH_EVT": {
+        "n": 375,
+        "crps": 0.007649202698407157,
+        "coverage90": 0.848,
+        "brier_up": 0.24720699042081834
+      },
+      "GARCH_EVT_EVENT": {
+        "n": 375,
+        "crps": 0.0078028347591627125,
+        "coverage90": 0.872,
+        "brier_up": 0.25625678008794783
+      }
+    }
+  },
+  "verification": {
+    "cloud_replay_exit": 0,
+    "broad_replay_exit": 0,
+    "unit_tests_passed": 49,
+    "provider": "TOKEN_REQUIRED",
+    "mac_install": "PENDING",
+    "zqcc_touched": false
+  }
+}

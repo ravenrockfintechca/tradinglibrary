@@ -1,0 +1,1330 @@
+{
+  "version": "1.6",
+  "utc": "2026-12-30T03:11:27.613264+00:00",
+  "holdout": {
+    "vrp_features": 43,
+    "long_gates": 6,
+    "short_gates": 28,
+    "vrp_mean": 0.0004203819347983081,
+    "vrp_long_baseline": {
+      "trades": 35,
+      "clusters": 24,
+      "pnl": -4665.000000000001,
+      "risk_sum": 14788.499999999996,
+      "risk_weighted_return": -0.3154478141799372,
+      "win_rate": 0.3142857142857143,
+      "mean_pnl_ci95": [
+        -277.6263721804511,
+        -2.284598214285727
+      ],
+      "qualifies": false
+    },
+    "vrp_condor_baseline": {
+      "trades": 21,
+      "clusters": 15,
+      "pnl": 586.8000000000001,
+      "risk_sum": 13406.6,
+      "risk_weighted_return": 0.04376948667074426,
+      "win_rate": 0.6666666666666666,
+      "mean_pnl_ci95": [
+        -22.810583524027443,
+        72.19999999999999
+      ],
+      "qualifies": false
+    },
+    "vrp_selected": {
+      "trades": 17,
+      "clusters": 12,
+      "pnl": -871.3999999999997,
+      "risk_sum": 10189.7,
+      "risk_weighted_return": -0.08551772868681116,
+      "win_rate": 0.47058823529411764,
+      "mean_pnl_ci95": [
+        -147.73499999999993,
+        44.771428571428544
+      ],
+      "qualifies": false
+    },
+    "vrp_selected_missing": 4,
+    "vrp_selected_stress": {
+      "trades": 21,
+      "clusters": 14,
+      "pnl": -3111.7999999999993,
+      "risk_sum": 12430.100000000002,
+      "risk_weighted_return": -0.2503439232186385,
+      "win_rate": 0.38095238095238093,
+      "mean_pnl_ci95": [
+        -254.71725000000006,
+        -28.579547619047645
+      ],
+      "qualifies": false
+    },
+    "iv_crush": {
+      "n": 35,
+      "iv_change_mean": -0.020487428571428566,
+      "fraction_iv_down": 0.6,
+      "pnl_attribution": {
+        "delta": -1676.6375652433283,
+        "gamma": 2829.41609708593,
+        "vega": -1850.5540479292772,
+        "theta": -3658.84723355549,
+        "rho": 0.3287368927013036,
+        "nonlinear_model_residual": 433.09797489759507,
+        "market_model_residual": -24.803962148130243,
+        "execution_drag": -717.0,
+        "net_pnl": -4665.0,
+        "exact_spot": 1117.3523229112184,
+        "exact_iv": -1594.5553500101237,
+        "exact_time": -3445.9655228402735,
+        "exact_rate": -0.027487912690205007
+      }
+    },
+    "surprise": {
+      "trades": 50,
+      "clusters": 18,
+      "pnl": 842.0000000000009,
+      "risk_sum": 7907.999999999999,
+      "risk_weighted_return": 0.10647445624683877,
+      "win_rate": 0.56,
+      "mean_pnl_ci95": [
+        -15.17717391304344,
+        49.243355119825715
+      ],
+      "qualifies": false
+    },
+    "surprise_missing": 1,
+    "surprise_stress": {
+      "trades": 51,
+      "clusters": 18,
+      "pnl": 806.700000000001,
+      "risk_sum": 7943.299999999999,
+      "risk_weighted_return": 0.10155728727355143,
+      "win_rate": 0.5490196078431373,
+      "mean_pnl_ci95": [
+        -15.608809183673443,
+        48.03938529411764
+      ],
+      "qualifies": false
+    },
+    "surprise_by_family": {
+      "CPI": {
+        "trades": 6,
+        "clusters": 2,
+        "pnl": 50.400000000000254,
+        "risk_sum": 938.7999999999997,
+        "risk_weighted_return": 0.053685556028973444,
+        "win_rate": 0.5,
+        "mean_pnl_ci95": [
+          -35.93333333333333,
+          52.73333333333341
+        ],
+        "qualifies": false
+      },
+      "ECB": {
+        "trades": 19,
+        "clusters": 7,
+        "pnl": 1048.6000000000004,
+        "risk_sum": 2371.7000000000007,
+        "risk_weighted_return": 0.44213011763713794,
+        "win_rate": 0.631578947368421,
+        "mean_pnl_ci95": [
+          -3.968421052631566,
+          107.63809523809525
+        ],
+        "qualifies": false
+      },
+      "FOMC": {
+        "trades": 25,
+        "clusters": 9,
+        "pnl": -256.99999999999943,
+        "risk_sum": 4597.499999999999,
+        "risk_weighted_return": -0.05589994562262088,
+        "win_rate": 0.52,
+        "mean_pnl_ci95": [
+          -50.5565217391304,
+          25.209499999999995
+        ],
+        "qualifies": false
+      }
+    },
+    "vrp_audit": {
+      "COMPLETED": 56,
+      "UNRESOLVED_EXIT": 8,
+      "INVALID_ENTRY": 22
+    },
+    "surprise_audit": {
+      "COMPLETED": 50,
+      "INVALID_ENTRY": 2,
+      "SIGNAL_QUOTE": 1,
+      "UNRESOLVED_EXIT": 1
+    }
+  },
+  "rules": {
+    "vrp_ratio": 1.25,
+    "surprise_z": 1.0
+  },
+  "assets": {
+    "SPY": {
+      "archive_rows": 15400737,
+      "development": {
+        "vrp_features": 12,
+        "long_gates": 1,
+        "short_gates": 9,
+        "vrp_mean": 0.0010693418581675146,
+        "vrp_long_baseline": {
+          "trades": 11,
+          "clusters": 11,
+          "pnl": -77.59999999999974,
+          "risk_sum": 3570.3,
+          "risk_weighted_return": -0.021734868218356927,
+          "win_rate": 0.45454545454545453,
+          "mean_pnl_ci95": [
+            -127.5090909090909,
+            118.8568181818182
+          ],
+          "qualifies": false
+        },
+        "vrp_condor_baseline": {
+          "trades": 7,
+          "clusters": 7,
+          "pnl": -221.39999999999995,
+          "risk_sum": 4844.200000000001,
+          "risk_weighted_return": -0.045704141034639344,
+          "win_rate": 0.42857142857142855,
+          "mean_pnl_ci95": [
+            -124.62857142857139,
+            49.946428571428505
+          ],
+          "qualifies": false
+        },
+        "vrp_selected": {
+          "trades": 5,
+          "clusters": 5,
+          "pnl": -22.39999999999992,
+          "risk_sum": 3056.7,
+          "risk_weighted_return": -0.007328164360257769,
+          "win_rate": 0.6,
+          "mean_pnl_ci95": [
+            -134.39999999999995,
+            83.84
+          ],
+          "qualifies": false
+        },
+        "vrp_selected_missing": 2,
+        "vrp_selected_stress": {
+          "trades": 7,
+          "clusters": 7,
+          "pnl": -1850.6,
+          "risk_sum": 4884.9,
+          "risk_weighted_return": -0.37884091793076624,
+          "win_rate": 0.42857142857142855,
+          "mean_pnl_ci95": [
+            -599.0,
+            27.82857142857144
+          ],
+          "qualifies": false
+        },
+        "iv_crush": {
+          "n": 11,
+          "iv_change_mean": 0.05498681818181819,
+          "fraction_iv_down": 0.36363636363636365,
+          "pnl_attribution": {
+            "delta": -1633.2105920950496,
+            "gamma": 3174.553742252777,
+            "vega": 862.0850753673501,
+            "theta": -1731.984013271333,
+            "rho": -0.08553711203363791,
+            "nonlinear_model_residual": -628.4536086015481,
+            "market_model_residual": -1.4050665401620517,
+            "execution_drag": -119.1000000000004,
+            "net_pnl": -77.60000000000002,
+            "exact_spot": 1573.6685892558326,
+            "exact_iv": 568.6273323075311,
+            "exact_time": -2099.4477818304003,
+            "exact_rate": 0.05692680719950882
+          }
+        },
+        "surprise": {
+          "trades": 15,
+          "clusters": 15,
+          "pnl": -432.0000000000005,
+          "risk_sum": 2825.5,
+          "risk_weighted_return": -0.1528932932224387,
+          "win_rate": 0.3333333333333333,
+          "mean_pnl_ci95": [
+            -60.93333333333332,
+            3.7349999999999324
+          ],
+          "qualifies": false
+        },
+        "surprise_missing": 0,
+        "surprise_stress": {
+          "trades": 15,
+          "clusters": 15,
+          "pnl": -432.0000000000005,
+          "risk_sum": 2825.5,
+          "risk_weighted_return": -0.1528932932224387,
+          "win_rate": 0.3333333333333333,
+          "mean_pnl_ci95": [
+            -60.93333333333332,
+            3.7349999999999324
+          ],
+          "qualifies": false
+        },
+        "surprise_by_family": {
+          "ECB": {
+            "trades": 8,
+            "clusters": 8,
+            "pnl": -44.80000000000034,
+            "risk_sum": 1513.4,
+            "risk_weighted_return": -0.029602220166512712,
+            "win_rate": 0.5,
+            "mean_pnl_ci95": [
+              -45.47812500000004,
+              34.274999999999956
+            ],
+            "qualifies": false
+          },
+          "FOMC": {
+            "trades": 7,
+            "clusters": 7,
+            "pnl": -387.20000000000016,
+            "risk_sum": 1312.1,
+            "risk_weighted_return": -0.2950994588827073,
+            "win_rate": 0.14285714285714285,
+            "mean_pnl_ci95": [
+              -102.18214285714285,
+              -8.742857142857149
+            ],
+            "qualifies": false
+          }
+        },
+        "vrp_audit": {
+          "SHORT_GATE_WINGS_MISSING": 1,
+          "COMPLETED": 18,
+          "UNRESOLVED_EXIT": 3,
+          "INVALID_ENTRY": 2
+        },
+        "surprise_audit": {
+          "COMPLETED": 15
+        }
+      },
+      "holdout": {
+        "vrp_features": 5,
+        "long_gates": 1,
+        "short_gates": 3,
+        "vrp_mean": 0.0004239451625401076,
+        "vrp_long_baseline": {
+          "trades": 4,
+          "clusters": 4,
+          "pnl": -668.4000000000002,
+          "risk_sum": 2722.2,
+          "risk_weighted_return": -0.2455366982587614,
+          "win_rate": 0.25,
+          "mean_pnl_ci95": [
+            -325.34999999999985,
+            80.64999999999974
+          ],
+          "qualifies": false
+        },
+        "vrp_condor_baseline": {
+          "trades": 2,
+          "clusters": 2,
+          "pnl": 215.60000000000014,
+          "risk_sum": 1399.1999999999998,
+          "risk_weighted_return": 0.1540880503144655,
+          "win_rate": 1.0,
+          "mean_pnl_ci95": [
+            82.80000000000018,
+            132.79999999999995
+          ],
+          "qualifies": false
+        },
+        "vrp_selected": {
+          "trades": 2,
+          "clusters": 2,
+          "pnl": -224.79999999999984,
+          "risk_sum": 1460.8999999999999,
+          "risk_weighted_return": -0.1538777465945649,
+          "win_rate": 0.5,
+          "mean_pnl_ci95": [
+            -357.5999999999998,
+            132.79999999999995
+          ],
+          "qualifies": false
+        },
+        "vrp_selected_missing": 1,
+        "vrp_selected_stress": {
+          "trades": 3,
+          "clusters": 3,
+          "pnl": -1305.3999999999996,
+          "risk_sum": 2541.5,
+          "risk_weighted_return": -0.5136336808971078,
+          "win_rate": 0.3333333333333333,
+          "mean_pnl_ci95": [
+            -1080.6,
+            132.79999999999995
+          ],
+          "qualifies": false
+        },
+        "iv_crush": {
+          "n": 4,
+          "iv_change_mean": -0.049999999999999996,
+          "fraction_iv_down": 0.75,
+          "pnl_attribution": {
+            "delta": 157.1006918298887,
+            "gamma": 156.2301507088334,
+            "vega": -608.4603502751776,
+            "theta": -496.42717860908266,
+            "rho": 0.21412809495176702,
+            "nonlinear_model_residual": 225.9639674129472,
+            "market_model_residual": 18.378590837639162,
+            "execution_drag": -121.39999999999985,
+            "net_pnl": -668.4,
+            "exact_spot": 309.4907592908623,
+            "exact_iv": -553.9105852075925,
+            "exact_time": -321.0357432986909,
+            "exact_rate": 0.07697837778177785
+          }
+        },
+        "surprise": {
+          "trades": 18,
+          "clusters": 18,
+          "pnl": 482.2000000000004,
+          "risk_sum": 3518.3999999999996,
+          "risk_weighted_return": 0.13705093224192827,
+          "win_rate": 0.6111111111111112,
+          "mean_pnl_ci95": [
+            -20.323611111111095,
+            78.4013888888889
+          ],
+          "qualifies": false
+        },
+        "surprise_missing": 0,
+        "surprise_stress": {
+          "trades": 18,
+          "clusters": 18,
+          "pnl": 482.2000000000004,
+          "risk_sum": 3518.3999999999996,
+          "risk_weighted_return": 0.13705093224192827,
+          "win_rate": 0.6111111111111112,
+          "mean_pnl_ci95": [
+            -20.323611111111095,
+            78.4013888888889
+          ],
+          "qualifies": false
+        },
+        "surprise_by_family": {
+          "CPI": {
+            "trades": 2,
+            "clusters": 2,
+            "pnl": 52.80000000000009,
+            "risk_sum": 413.59999999999997,
+            "risk_weighted_return": 0.12765957446808535,
+            "win_rate": 0.5,
+            "mean_pnl_ci95": [
+              -28.6,
+              81.40000000000009
+            ],
+            "qualifies": false
+          },
+          "ECB": {
+            "trades": 7,
+            "clusters": 7,
+            "pnl": 620.8000000000001,
+            "risk_sum": 1010.0999999999999,
+            "risk_weighted_return": 0.6145926145926147,
+            "win_rate": 0.7142857142857143,
+            "mean_pnl_ci95": [
+              4.685714285714296,
+              179.54285714285714
+            ],
+            "qualifies": false
+          },
+          "FOMC": {
+            "trades": 9,
+            "clusters": 9,
+            "pnl": -191.39999999999986,
+            "risk_sum": 2094.7,
+            "risk_weighted_return": -0.09137346636749887,
+            "win_rate": 0.5555555555555556,
+            "mean_pnl_ci95": [
+              -76.16111111111105,
+              26.17777777777777
+            ],
+            "qualifies": false
+          }
+        },
+        "vrp_audit": {
+          "COMPLETED": 6,
+          "UNRESOLVED_EXIT": 1,
+          "INVALID_ENTRY": 3
+        },
+        "surprise_audit": {
+          "COMPLETED": 18
+        }
+      }
+    },
+    "QQQ": {
+      "archive_rows": 11482076,
+      "development": {
+        "vrp_features": 12,
+        "long_gates": 0,
+        "short_gates": 9,
+        "vrp_mean": 0.0010924370691502657,
+        "vrp_long_baseline": {
+          "trades": 9,
+          "clusters": 9,
+          "pnl": 1310.6000000000004,
+          "risk_sum": 2322.7,
+          "risk_weighted_return": 0.5642571145649462,
+          "win_rate": 0.5555555555555556,
+          "mean_pnl_ci95": [
+            -20.044444444444455,
+            309.30555555555543
+          ],
+          "qualifies": false
+        },
+        "vrp_condor_baseline": {
+          "trades": 4,
+          "clusters": 4,
+          "pnl": -144.8,
+          "risk_sum": 2338.4,
+          "risk_weighted_return": -0.06192268217584673,
+          "win_rate": 0.5,
+          "mean_pnl_ci95": [
+            -217.94999999999996,
+            115.05
+          ],
+          "qualifies": false
+        },
+        "vrp_selected": {
+          "trades": 4,
+          "clusters": 4,
+          "pnl": -144.8,
+          "risk_sum": 2338.4,
+          "risk_weighted_return": -0.06192268217584673,
+          "win_rate": 0.5,
+          "mean_pnl_ci95": [
+            -217.94999999999996,
+            115.05
+          ],
+          "qualifies": false
+        },
+        "vrp_selected_missing": 2,
+        "vrp_selected_stress": {
+          "trades": 6,
+          "clusters": 6,
+          "pnl": -1509.0,
+          "risk_sum": 3702.6,
+          "risk_weighted_return": -0.40755145033219903,
+          "win_rate": 0.3333333333333333,
+          "mean_pnl_ci95": [
+            -514.9666666666666,
+            3.7999999999999923
+          ],
+          "qualifies": false
+        },
+        "iv_crush": {
+          "n": 9,
+          "iv_change_mean": 0.05961944444444446,
+          "fraction_iv_down": 0.3333333333333333,
+          "pnl_attribution": {
+            "delta": -770.8600620135576,
+            "gamma": 2859.836720014642,
+            "vega": 990.1059643601196,
+            "theta": -1131.5998537258786,
+            "rho": 0.030479245106941853,
+            "nonlinear_model_residual": -561.1434075651929,
+            "market_model_residual": 3.130159684760215,
+            "execution_drag": -78.89999999999982,
+            "net_pnl": 1310.6000000000001,
+            "exact_spot": 2036.6880954311957,
+            "exact_iv": 693.9219823819858,
+            "exact_time": -1344.2001203983436,
+            "exact_rate": -0.04011709959794718
+          }
+        },
+        "surprise": {
+          "trades": 14,
+          "clusters": 14,
+          "pnl": -384.4,
+          "risk_sum": 2346.2,
+          "risk_weighted_return": -0.1638393998806581,
+          "win_rate": 0.21428571428571427,
+          "mean_pnl_ci95": [
+            -58.244642857142885,
+            2.471428571428562
+          ],
+          "qualifies": false
+        },
+        "surprise_missing": 0,
+        "surprise_stress": {
+          "trades": 14,
+          "clusters": 14,
+          "pnl": -384.4,
+          "risk_sum": 2346.2,
+          "risk_weighted_return": -0.1638393998806581,
+          "win_rate": 0.21428571428571427,
+          "mean_pnl_ci95": [
+            -58.244642857142885,
+            2.471428571428562
+          ],
+          "qualifies": false
+        },
+        "surprise_by_family": {
+          "ECB": {
+            "trades": 7,
+            "clusters": 7,
+            "pnl": -55.19999999999993,
+            "risk_sum": 1265.1,
+            "risk_weighted_return": -0.04363291439411899,
+            "win_rate": 0.2857142857142857,
+            "mean_pnl_ci95": [
+              -50.60000000000002,
+              32.6857142857143
+            ],
+            "qualifies": false
+          },
+          "FOMC": {
+            "trades": 7,
+            "clusters": 7,
+            "pnl": -329.20000000000005,
+            "risk_sum": 1081.1,
+            "risk_weighted_return": -0.30450467116825464,
+            "win_rate": 0.14285714285714285,
+            "mean_pnl_ci95": [
+              -91.0285714285714,
+              -7.310714285714289
+            ],
+            "qualifies": false
+          }
+        },
+        "vrp_audit": {
+          "INVALID_ENTRY": 6,
+          "COMPLETED": 13,
+          "UNRESOLVED_EXIT": 5
+        },
+        "surprise_audit": {
+          "INVALID_ENTRY": 1,
+          "COMPLETED": 14
+        }
+      },
+      "holdout": {
+        "vrp_features": 20,
+        "long_gates": 4,
+        "short_gates": 11,
+        "vrp_mean": 0.0002057154721536219,
+        "vrp_long_baseline": {
+          "trades": 17,
+          "clusters": 17,
+          "pnl": -2292.1999999999994,
+          "risk_sum": 8916.099999999999,
+          "risk_weighted_return": -0.25708549702224065,
+          "win_rate": 0.4117647058823529,
+          "mean_pnl_ci95": [
+            -381.01911764705886,
+            58.111764705882294
+          ],
+          "qualifies": false
+        },
+        "vrp_condor_baseline": {
+          "trades": 11,
+          "clusters": 11,
+          "pnl": 4.80000000000021,
+          "risk_sum": 9068.6,
+          "risk_weighted_return": 0.0005292988994993947,
+          "win_rate": 0.45454545454545453,
+          "mean_pnl_ci95": [
+            -75.11363636363635,
+            74.16590909090907
+          ],
+          "qualifies": false
+        },
+        "vrp_selected": {
+          "trades": 8,
+          "clusters": 8,
+          "pnl": -728.7999999999997,
+          "risk_sum": 6156.9,
+          "risk_weighted_return": -0.1183712582630869,
+          "win_rate": 0.25,
+          "mean_pnl_ci95": [
+            -195.69999999999993,
+            22.750000000000004
+          ],
+          "qualifies": false
+        },
+        "vrp_selected_missing": 1,
+        "vrp_selected_stress": {
+          "trades": 9,
+          "clusters": 9,
+          "pnl": -1181.3999999999996,
+          "risk_sum": 6609.5,
+          "risk_weighted_return": -0.17874271881382853,
+          "win_rate": 0.2222222222222222,
+          "mean_pnl_ci95": [
+            -254.4683333333333,
+            -10.020555555555562
+          ],
+          "qualifies": false
+        },
+        "iv_crush": {
+          "n": 17,
+          "iv_change_mean": -0.0071735294117647175,
+          "fraction_iv_down": 0.47058823529411764,
+          "pnl_attribution": {
+            "delta": -1024.8814934861707,
+            "gamma": 2084.2219476435816,
+            "vega": -767.8342718928872,
+            "theta": -2230.723754807051,
+            "rho": 0.028100800051753697,
+            "nonlinear_model_residual": 138.97636930897386,
+            "market_model_residual": -27.786897566498553,
+            "execution_drag": -464.2000000000002,
+            "net_pnl": -2292.2,
+            "exact_spot": 1013.29084193019,
+            "exact_iv": -533.0849530692061,
+            "exact_time": -2280.2996560938445,
+            "exact_rate": -0.11933520064033587
+          }
+        },
+        "surprise": {
+          "trades": 15,
+          "clusters": 15,
+          "pnl": 401.0000000000002,
+          "risk_sum": 2592.5,
+          "risk_weighted_return": 0.15467695274831253,
+          "win_rate": 0.6666666666666666,
+          "mean_pnl_ci95": [
+            -10.069999999999983,
+            61.201666666666675
+          ],
+          "qualifies": false
+        },
+        "surprise_missing": 0,
+        "surprise_stress": {
+          "trades": 15,
+          "clusters": 15,
+          "pnl": 401.0000000000002,
+          "risk_sum": 2592.5,
+          "risk_weighted_return": 0.15467695274831253,
+          "win_rate": 0.6666666666666666,
+          "mean_pnl_ci95": [
+            -10.069999999999983,
+            61.201666666666675
+          ],
+          "qualifies": false
+        },
+        "surprise_by_family": {
+          "CPI": {
+            "trades": 2,
+            "clusters": 2,
+            "pnl": -27.199999999999918,
+            "risk_sum": 354.59999999999997,
+            "risk_weighted_return": -0.0767061477721374,
+            "win_rate": 0.5,
+            "mean_pnl_ci95": [
+              -57.60000000000001,
+              30.40000000000009
+            ],
+            "qualifies": false
+          },
+          "ECB": {
+            "trades": 6,
+            "clusters": 6,
+            "pnl": 341.4,
+            "risk_sum": 851.8,
+            "risk_weighted_return": 0.4007983094623151,
+            "win_rate": 0.6666666666666666,
+            "mean_pnl_ci95": [
+              2.400000000000039,
+              105.56666666666665
+            ],
+            "qualifies": false
+          },
+          "FOMC": {
+            "trades": 7,
+            "clusters": 7,
+            "pnl": 86.80000000000024,
+            "risk_sum": 1386.0999999999997,
+            "risk_weighted_return": 0.06262174446288166,
+            "win_rate": 0.7142857142857143,
+            "mean_pnl_ci95": [
+              -44.7428571428571,
+              63.25714285714288
+            ],
+            "qualifies": false
+          }
+        },
+        "vrp_audit": {
+          "COMPLETED": 28,
+          "INVALID_ENTRY": 10,
+          "UNRESOLVED_EXIT": 2
+        },
+        "surprise_audit": {
+          "COMPLETED": 15,
+          "INVALID_ENTRY": 2,
+          "SIGNAL_QUOTE": 1
+        }
+      }
+    },
+    "IWM": {
+      "archive_rows": 7651110,
+      "development": {
+        "vrp_features": 8,
+        "long_gates": 0,
+        "short_gates": 6,
+        "vrp_mean": 0.0008475218824957069,
+        "vrp_long_baseline": {
+          "trades": 7,
+          "clusters": 7,
+          "pnl": -125.19999999999995,
+          "risk_sum": 1160.1,
+          "risk_weighted_return": -0.10792173088526848,
+          "win_rate": 0.2857142857142857,
+          "mean_pnl_ci95": [
+            -86.45714285714287,
+            65.97142857142859
+          ],
+          "qualifies": false
+        },
+        "vrp_condor_baseline": {
+          "trades": 5,
+          "clusters": 5,
+          "pnl": -95.0,
+          "risk_sum": 2089.0,
+          "risk_weighted_return": -0.04547630445189086,
+          "win_rate": 0.6,
+          "mean_pnl_ci95": [
+            -98.60000000000001,
+            49.79999999999999
+          ],
+          "qualifies": false
+        },
+        "vrp_selected": {
+          "trades": 4,
+          "clusters": 4,
+          "pnl": -108.80000000000003,
+          "risk_sum": 1751.4,
+          "risk_weighted_return": -0.0621217311864794,
+          "win_rate": 0.5,
+          "mean_pnl_ci95": [
+            -113.20000000000002,
+            58.79999999999999
+          ],
+          "qualifies": false
+        },
+        "vrp_selected_missing": 1,
+        "vrp_selected_stress": {
+          "trades": 5,
+          "clusters": 5,
+          "pnl": -530.4000000000001,
+          "risk_sum": 2173.0,
+          "risk_weighted_return": -0.24408651633686151,
+          "win_rate": 0.4,
+          "mean_pnl_ci95": [
+            -273.24000000000007,
+            34.79999999999999
+          ],
+          "qualifies": false
+        },
+        "iv_crush": {
+          "n": 7,
+          "iv_change_mean": 0.028570000000000016,
+          "fraction_iv_down": 0.42857142857142855,
+          "pnl_attribution": {
+            "delta": -521.7207858157024,
+            "gamma": 886.5890076096053,
+            "vega": 159.49119523879878,
+            "theta": -508.47351753046246,
+            "rho": -0.027253607832944813,
+            "nonlinear_model_residual": -84.30021149131726,
+            "market_model_residual": 1.4415655969109964,
+            "execution_drag": -58.20000000000014,
+            "net_pnl": -125.20000000000013,
+            "exact_spot": 403.2856100482204,
+            "exact_iv": 91.2911204524728,
+            "exact_time": -563.0296206758547,
+            "exact_rate": 0.011324578250526685
+          }
+        },
+        "surprise": {
+          "trades": 13,
+          "clusters": 13,
+          "pnl": -121.79999999999984,
+          "risk_sum": 1263.8999999999996,
+          "risk_weighted_return": -0.0963683835746498,
+          "win_rate": 0.38461538461538464,
+          "mean_pnl_ci95": [
+            -25.830769230769224,
+            8.707692307692335
+          ],
+          "qualifies": false
+        },
+        "surprise_missing": 1,
+        "surprise_stress": {
+          "trades": 14,
+          "clusters": 14,
+          "pnl": -133.09999999999985,
+          "risk_sum": 1275.1999999999996,
+          "risk_weighted_return": -0.1043757841907151,
+          "win_rate": 0.35714285714285715,
+          "mean_pnl_ci95": [
+            -24.935714285714276,
+            6.757142857142863
+          ],
+          "qualifies": false
+        },
+        "surprise_by_family": {
+          "ECB": {
+            "trades": 7,
+            "clusters": 7,
+            "pnl": 4.800000000000061,
+            "risk_sum": 682.0999999999998,
+            "risk_weighted_return": 0.007037091335581384,
+            "win_rate": 0.42857142857142855,
+            "mean_pnl_ci95": [
+              -22.6,
+              25.400000000000038
+            ],
+            "qualifies": false
+          },
+          "FOMC": {
+            "trades": 6,
+            "clusters": 6,
+            "pnl": -126.5999999999999,
+            "risk_sum": 581.8,
+            "risk_weighted_return": -0.21760055001718787,
+            "win_rate": 0.3333333333333333,
+            "mean_pnl_ci95": [
+              -43.76666666666666,
+              -0.7666666666666456
+            ],
+            "qualifies": false
+          }
+        },
+        "vrp_audit": {
+          "COMPLETED": 12,
+          "UNRESOLVED_EXIT": 2,
+          "INVALID_ENTRY": 2
+        },
+        "surprise_audit": {
+          "SIGNAL_QUOTE": 1,
+          "COMPLETED": 13,
+          "UNRESOLVED_EXIT": 1
+        }
+      },
+      "holdout": {
+        "vrp_features": 18,
+        "long_gates": 1,
+        "short_gates": 14,
+        "vrp_mean": 0.0006579104411419042,
+        "vrp_long_baseline": {
+          "trades": 14,
+          "clusters": 14,
+          "pnl": -1704.3999999999996,
+          "risk_sum": 3150.2,
+          "risk_weighted_return": -0.5410450130150466,
+          "win_rate": 0.21428571428571427,
+          "mean_pnl_ci95": [
+            -209.95892857142854,
+            -38.0982142857143
+          ],
+          "qualifies": false
+        },
+        "vrp_condor_baseline": {
+          "trades": 8,
+          "clusters": 8,
+          "pnl": 366.3999999999998,
+          "risk_sum": 2938.8,
+          "risk_weighted_return": 0.12467673880495433,
+          "win_rate": 0.875,
+          "mean_pnl_ci95": [
+            7.171874999999983,
+            76.42499999999997
+          ],
+          "qualifies": false
+        },
+        "vrp_selected": {
+          "trades": 7,
+          "clusters": 7,
+          "pnl": 82.19999999999987,
+          "risk_sum": 2571.9,
+          "risk_weighted_return": 0.031960807185349306,
+          "win_rate": 0.7142857142857143,
+          "mean_pnl_ci95": [
+            -56.028571428571446,
+            70.22857142857141
+          ],
+          "qualifies": false
+        },
+        "vrp_selected_missing": 2,
+        "vrp_selected_stress": {
+          "trades": 9,
+          "clusters": 9,
+          "pnl": -625.0000000000002,
+          "risk_sum": 3279.1,
+          "risk_weighted_return": -0.19060107956451472,
+          "win_rate": 0.5555555555555556,
+          "mean_pnl_ci95": [
+            -184.35555555555558,
+            35.648333333333234
+          ],
+          "qualifies": false
+        },
+        "iv_crush": {
+          "n": 14,
+          "iv_change_mean": -0.028222142857142828,
+          "fraction_iv_down": 0.7142857142857143,
+          "pnl_attribution": {
+            "delta": -808.8567635870463,
+            "gamma": 588.963998733515,
+            "vega": -474.2594257612134,
+            "theta": -931.6963001393559,
+            "rho": 0.08650799769778283,
+            "nonlinear_model_residual": 68.15763817567371,
+            "market_model_residual": -15.395655419270863,
+            "execution_drag": -131.39999999999998,
+            "net_pnl": -1704.3999999999999,
+            "exact_spot": -205.42927830983396,
+            "exact_iv": -507.55981173332515,
+            "exact_time": -844.6301234477385,
+            "exact_rate": 0.014868910168353011
+          }
+        },
+        "surprise": {
+          "trades": 17,
+          "clusters": 17,
+          "pnl": -41.19999999999962,
+          "risk_sum": 1797.0999999999997,
+          "risk_weighted_return": -0.022925824940181194,
+          "win_rate": 0.4117647058823529,
+          "mean_pnl_ci95": [
+            -20.776470588235263,
+            16.223529411764726
+          ],
+          "qualifies": false
+        },
+        "surprise_missing": 1,
+        "surprise_stress": {
+          "trades": 18,
+          "clusters": 18,
+          "pnl": -76.49999999999962,
+          "risk_sum": 1832.3999999999996,
+          "risk_weighted_return": -0.041748526522593116,
+          "win_rate": 0.3888888888888889,
+          "mean_pnl_ci95": [
+            -21.677777777777766,
+            14.06666666666668
+          ],
+          "qualifies": false
+        },
+        "surprise_by_family": {
+          "CPI": {
+            "trades": 2,
+            "clusters": 2,
+            "pnl": 24.800000000000075,
+            "risk_sum": 170.59999999999997,
+            "risk_weighted_return": 0.1453692848769055,
+            "win_rate": 0.5,
+            "mean_pnl_ci95": [
+              -21.599999999999987,
+              46.40000000000006
+            ],
+            "qualifies": false
+          },
+          "ECB": {
+            "trades": 6,
+            "clusters": 6,
+            "pnl": 86.40000000000012,
+            "risk_sum": 509.8,
+            "risk_weighted_return": 0.16947822675559066,
+            "win_rate": 0.5,
+            "mean_pnl_ci95": [
+              -22.26666666666664,
+              46.73333333333333
+            ],
+            "qualifies": false
+          },
+          "FOMC": {
+            "trades": 9,
+            "clusters": 9,
+            "pnl": -152.3999999999998,
+            "risk_sum": 1116.6999999999998,
+            "risk_weighted_return": -0.13647353810334004,
+            "win_rate": 0.3333333333333333,
+            "mean_pnl_ci95": [
+              -36.15555555555554,
+              2.733333333333322
+            ],
+            "qualifies": false
+          }
+        },
+        "vrp_audit": {
+          "COMPLETED": 22,
+          "UNRESOLVED_EXIT": 5,
+          "INVALID_ENTRY": 9
+        },
+        "surprise_audit": {
+          "COMPLETED": 17,
+          "UNRESOLVED_EXIT": 1
+        }
+      }
+    }
+  },
+  "macro_coverage": [
+    {
+      "family": "BOJ",
+      "check": "SNAPSHOT_DATE_MATCH_ONLY",
+      "rows": 61
+    },
+    {
+      "family": "CPI",
+      "check": "BLS_ACTUAL_MATCH",
+      "rows": 25
+    },
+    {
+      "family": "CPI",
+      "check": "SNAPSHOT_DATE_MATCH_ONLY",
+      "rows": 144
+    },
+    {
+      "family": "ECB",
+      "check": "OFFICIAL_HIGH_FREQUENCY",
+      "rows": 135
+    },
+    {
+      "family": "FOMC",
+      "check": "OFFICIAL_HIGH_FREQUENCY",
+      "rows": 119
+    },
+    {
+      "family": "NFP",
+      "check": "BLS_ACTUAL_MATCH",
+      "rows": 26
+    },
+    {
+      "family": "NFP",
+      "check": "SNAPSHOT_DATE_MATCH_ONLY",
+      "rows": 146
+    }
+  ],
+  "limitations": [
+    "retrospective calendar and consensus snapshot not point-in-time certified; BLS actual check not forecast vintage",
+    "Q is SSVI model log contract truncated +/-2 log-moneyness, not observed variance swap; P is daily sampled RV expectation; American ETF exercise and dividends not modeled",
+    "quote snapshot execution proxy; condor assignment/legging/fees beyond stated commissions not modeled",
+    "same dates correlated; prior versions saw 2023-25, not prospectively untouched"
+  ],
+  "development": {
+    "vrp_features": 32,
+    "long_gates": 1,
+    "short_gates": 24,
+    "vrp_mean": 0.0010225475683680943,
+    "vrp_long_baseline": {
+      "trades": 27,
+      "clusters": 16,
+      "pnl": 1107.8000000000004,
+      "risk_sum": 7053.100000000001,
+      "risk_weighted_return": 0.15706568742822308,
+      "win_rate": 0.4444444444444444,
+      "mean_pnl_ci95": [
+        -58.67638888888889,
+        143.16982142857137
+      ],
+      "qualifies": false
+    },
+    "vrp_condor_baseline": {
+      "trades": 16,
+      "clusters": 11,
+      "pnl": -461.20000000000005,
+      "risk_sum": 9271.6,
+      "risk_weighted_return": -0.04974330212692524,
+      "win_rate": 0.5,
+      "mean_pnl_ci95": [
+        -107.26692307692305,
+        35.468333333333305
+      ],
+      "qualifies": false
+    },
+    "vrp_selected": {
+      "trades": 13,
+      "clusters": 9,
+      "pnl": -275.99999999999994,
+      "risk_sum": 7146.500000000002,
+      "risk_weighted_return": -0.03862030364514096,
+      "win_rate": 0.5384615384615384,
+      "mean_pnl_ci95": [
+        -124.7454545454545,
+        52.952963800904975
+      ],
+      "qualifies": false
+    },
+    "vrp_selected_missing": 5,
+    "vrp_selected_stress": {
+      "trades": 18,
+      "clusters": 12,
+      "pnl": -3890.0,
+      "risk_sum": 10760.5,
+      "risk_weighted_return": -0.3615073648994006,
+      "win_rate": 0.3888888888888889,
+      "mean_pnl_ci95": [
+        -448.0278125,
+        -22.99843750000001
+      ],
+      "qualifies": false
+    },
+    "iv_crush": {
+      "n": 27,
+      "iv_change_mean": 0.04968222222222224,
+      "fraction_iv_down": 0.37037037037037035,
+      "pnl_attribution": {
+        "delta": -2925.7914399243095,
+        "gamma": 6920.979469877025,
+        "vega": 2011.6822349662682,
+        "theta": -3372.057384527674,
+        "rho": -0.08231147475964087,
+        "nonlinear_model_residual": -1273.8972276580582,
+        "market_model_residual": 3.1666587415091585,
+        "execution_drag": -256.2000000000004,
+        "net_pnl": 1107.8000000000002,
+        "exact_spot": 4013.642294735249,
+        "exact_iv": 1353.84043514199,
+        "exact_time": -4006.6775229045984,
+        "exact_rate": 0.028134285852088325
+      }
+    },
+    "surprise": {
+      "trades": 42,
+      "clusters": 15,
+      "pnl": -938.2000000000002,
+      "risk_sum": 6435.6,
+      "risk_weighted_return": -0.1457828329914849,
+      "win_rate": 0.30952380952380953,
+      "mean_pnl_ci95": [
+        -48.20477878615996,
+        4.472142857142826
+      ],
+      "qualifies": false
+    },
+    "surprise_missing": 1,
+    "surprise_stress": {
+      "trades": 43,
+      "clusters": 15,
+      "pnl": -949.5000000000001,
+      "risk_sum": 6446.900000000001,
+      "risk_weighted_return": -0.14728008810436025,
+      "win_rate": 0.3023255813953488,
+      "mean_pnl_ci95": [
+        -47.48944444444446,
+        4.115547362450332
+      ],
+      "qualifies": false
+    },
+    "surprise_by_family": {
+      "ECB": {
+        "trades": 22,
+        "clusters": 8,
+        "pnl": -95.20000000000022,
+        "risk_sum": 3460.600000000001,
+        "risk_weighted_return": -0.027509680402242442,
+        "win_rate": 0.4090909090909091,
+        "mean_pnl_ci95": [
+          -37.9003125,
+          30.068749999999948
+        ],
+        "qualifies": false
+      },
+      "FOMC": {
+        "trades": 20,
+        "clusters": 7,
+        "pnl": -843.0000000000001,
+        "risk_sum": 2975.0,
+        "risk_weighted_return": -0.28336134453781514,
+        "win_rate": 0.2,
+        "mean_pnl_ci95": [
+          -78.51071428571429,
+          -5.95
+        ],
+        "qualifies": false
+      }
+    },
+    "vrp_audit": {
+      "SHORT_GATE_WINGS_MISSING": 1,
+      "COMPLETED": 43,
+      "UNRESOLVED_EXIT": 10,
+      "INVALID_ENTRY": 10
+    },
+    "surprise_audit": {
+      "COMPLETED": 42,
+      "INVALID_ENTRY": 1,
+      "SIGNAL_QUOTE": 1,
+      "UNRESOLVED_EXIT": 1
+    }
+  },
+  "source_hashes": {
+    "bls/cpi_01112024.htm": "60864b1faaf889d98bace35ef1cf93d29f330c6c661130d0cc85989a87ec1b06",
+    "bls/cpi_01122023.htm": "6a080db9b0f09de658b68cc995a241524407bd76fedaa933d1b451e5d72b9e5c",
+    "bls/cpi_01152025.htm": "73601e35ed334ceb7820f2504f05df32c676683f6ba682bf6b0f8a8fbba7d75c",
+    "bls/cpi_02122025.htm": "f10245cf69dc14d8d05398fe68b4b5d50f9a1f4b00dc87ae3a40ec447d12864e",
+    "bls/cpi_02132024.htm": "bb72a8da0721487e5e89e94c7549e7b4968b5ceb561094a981a932e3298ba50b",
+    "bls/cpi_02142023.htm": "6322038b51264524a613f41d695ee4307336bdad17652f563515e058015ce352",
+    "bls/cpi_03122024.htm": "d18143a4caaec68330fb1e43e567065e34efe39cbfb2f0f218afc53868edab7e",
+    "bls/cpi_03122025.htm": "3e338b9623ba4eeac17e43ab0b4fae7377ac7f306984b624e2e6225e9bce8522",
+    "bls/cpi_03142023.htm": "70c7207969d72baf28a9b7e7855895c9236f226d21d45bc112008df612a3805f",
+    "bls/cpi_04102024.htm": "cf3075603db10e8d13cd73ccd10412ebd5a318fdd1a12dcb3c53581ad6b43517",
+    "bls/cpi_04122023.htm": "3b3b9eae49842824eb2b6c76e286733b43cd0bd0d71935361d9273366ea20c3f",
+    "bls/cpi_05102023.htm": "7bbfaba2dfd3511d095162a73e41d21f053f913a483e10255a8ac1d98ca15ba1",
+    "bls/cpi_05152024.htm": "f78fa237813f1dd6b2705fc64ec6aba93b2106bf90c81d20a9640f10fe603108",
+    "bls/cpi_06122024.htm": "6a7eb14801dc6c02c0c31badbe16176494551b146a6b415f6ee24ce860a682e5",
+    "bls/cpi_06132023.htm": "6516fe790b74be4d715a53aa92ad7551a64da36b685506b767a292f232cf6d6e",
+    "bls/cpi_07112024.htm": "24a6d185d0292b9992a5e1308a8855451231d47c990ce4d7364eed976bd0c439",
+    "bls/cpi_07122023.htm": "33227cb124c0efde0cf5a4492583170888a6343d0218c45907fdc911ad15c3e1",
+    "bls/cpi_08102023.htm": "79c67bbae8bda7dda00239fbc7b2dba4fc4cad746f100eb1dad9c23c6fb1a4df",
+    "bls/cpi_08142024.htm": "a0d703916336ebfe2d364d91eaf81ea00096af12dfc58e26f5140b2a085cb525",
+    "bls/cpi_09112024.htm": "bcbad97fb429961ff48c20980098f6df96a8befeda5c1035c0e20a1db5249f00",
+    "bls/cpi_09132023.htm": "20a0bbcb1a0a15444f8937809f7285a42a1e9756615f51ff93513db6ff5f0624",
+    "bls/cpi_10102024.htm": "1a2b2f4cf19e0eb95f4b408e77f699363a0986ff227a540daabc260cf06e3a27",
+    "bls/cpi_10122023.htm": "2c1d70dadf4bbc762e3b6856f403133171e6e3c27b699f12c9baa291e731caa3",
+    "bls/cpi_11132024.htm": "ebc521dedf0b40d4decb10a0abdf03a9f1e7fa6b5e652013b4e7e5448b5142fd",
+    "bls/cpi_11142023.htm": "73edb086de179efe3b701d1fae407d00945938a5203ecf1719cf3b0c09fcc5ae",
+    "bls/cpi_12112024.htm": "c285ff86594acd46027b617c599089a9d3620c7c76ce64cd50233ea493112a87",
+    "bls/cpi_12122023.htm": "aadb1415aa7e38f5456de8f3b36523a0d096f1f9c4415872cdc2ea0c74bd50a4",
+    "bls/empsit_01052024.htm": "03f6989c9f2e874f40fa83eec3d3632e8702500367e39448ca43c91f48a9bdac",
+    "bls/empsit_01062023.htm": "615cc3f5bd91a7be37c3b2ab0eb926e3148d94d8d5c070d910da754cc3ee8aca",
+    "bls/empsit_01102025.htm": "1cbd9f99a1a1261e2618a5344f6bfff06a5c1d440c770a9705c6a35246568858",
+    "bls/empsit_02022024.htm": "404f294d0040b0d7dc54338d4d51fa4589921604087ab66b713884b37a93efb9",
+    "bls/empsit_02032023.htm": "74fa6a640bf30761bd5123c5f00bdcbae898eb3f8337d246d792218b8f4f6278",
+    "bls/empsit_02072025.htm": "08c5a3fe5cf7b6f044a2e8b88d30501fb36b06dffc475579198ddda0ddbcc092",
+    "bls/empsit_03072025.htm": "4e36aa226137bd04c2dce7d6570186b7c4c135fa679a757ae5d4ee5c9cdd393a",
+    "bls/empsit_03082024.htm": "bc0dbef20ea52026c6f87824b98910cadf2fca7ff896e6f878fb775957e7d8e9",
+    "bls/empsit_03102023.htm": "286f7348ee892b9df4911b4df798c1aaad01e82f1956b07769ea97948e2ab40c",
+    "bls/empsit_04042025.htm": "8013d0a806113e475e75d51eae86e58b72a566d7f1360786277886dcf506dbf6",
+    "bls/empsit_04052024.htm": "65cd5279f6dbf8dcf9f80595d9cc292a5b1194df2046ca47cc8a093e361ba122",
+    "bls/empsit_04072023.htm": "8ea760b519588f30a38fd05ee3af637924a3553e44ad497cb4e5c127f612d152",
+    "bls/empsit_05032024.htm": "ca6702b3917834c550dd4e19b9b0dc06ee649074ac582dd94b51378f5959a0be",
+    "bls/empsit_05052023.htm": "d1cfb6ca568c0cd8d6cd2ec762ab231ec300555566dc37d23d51382f10c93759",
+    "bls/empsit_06022023.htm": "dfca3112f87c3ddafa1b903b838011e4b0789c8d8090db6e16baf3e6339e8b99",
+    "bls/empsit_06072024.htm": "7643fb172a0ca045224a41f4f6d8a24f2815cf5589e151a907d889d0ef329cf8",
+    "bls/empsit_07052024.htm": "741127f51b82032563c0344a274e048dbbcab8d136904be6f4e810f76ff69b51",
+    "bls/empsit_07072023.htm": "f97976ce0f0ad9e1a6a4270149fdb67a3f4b73b422d0c6472d4c6e4e2b94d354",
+    "bls/empsit_08022024.htm": "71a2c3159e0c63112e64032a2cfdedb3286c10b6d8ba0c3932cf17456c6a81f1",
+    "bls/empsit_08042023.htm": "3f36c37de3015f6a2d49f1ebaee930f27fcef0bd7e28f54059766c014045be8f",
+    "bls/empsit_09012023.htm": "2618c7dfeecb4f31a8147532ed5020275cba443b4c3d039daca76587a54a0aa1",
+    "bls/empsit_09062024.htm": "a28f52593fd82c6d73ba18af91ccb45edc33a42a5c1346ef99ab0eb142e66a3b",
+    "bls/empsit_10042024.htm": "811f6d5fb21761f5155f5c0996c0ca43e1b2660517e143aaf223bac343d1fbb3",
+    "bls/empsit_10062023.htm": "68810d7e0a038fb97bc60f4ec7b1f822e2acd42d6186517ba9d540e22764fa99",
+    "bls/empsit_11012024.htm": "e7be95481e46399288ded36f98c0232f065a5d4d906595f2ee504f971f569759",
+    "bls/empsit_11032023.htm": "69edb797904369ece72dfab7e2d0378e432c79a6094db0c482ac0fa21a08775e",
+    "bls/empsit_12062024.htm": "70945d6bede209f52cf6b1e6e8ae39af1afe4f826e4d792b167d94651fb18f19",
+    "bls/empsit_12082023.htm": "c9b06738e8ae1599bcf5787eaa95a6918357f4cd15c2d7468e31af98210a0a7c",
+    "forex_factory_cache.csv": "f4e92bca4168cfe6e4598d3d2a69ac933dfd6c7c94550e056498a418e3efaf5e"
+  },
+  "verification": {
+    "cloud_replay_exit": 0,
+    "unit_tests_passed": 56,
+    "mac_v16": "PENDING",
+    "data_integration": "DEFERRED_BY_USER",
+    "daily_schedule": "EXISTING_UNCHANGED_NOT_REVERIFIED",
+    "zqcc_touched": false
+  }
+}

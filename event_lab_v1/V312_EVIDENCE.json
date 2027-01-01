@@ -1,0 +1,25 @@
+{
+  "version": "3.1.2",
+  "owner_mac_v311": {
+    "status": "PASS",
+    "os": "Darwin",
+    "code_release": "5d3bfc0a26745a129c329ce82b395ea8318cd667",
+    "macro_verified": 245,
+    "archive_verified": 33,
+    "rows_reconciled": 32,
+    "checked_rows": 64,
+    "summary": 0,
+    "failed": 0,
+    "at_utc": "2026-12-31T14:41:21.762375+00:00",
+    "source": "owner terminal transcript"
+  },
+  "remote_auth": {
+    "status": "PENDING_OWNER_MAC_AUTHORIZATION",
+    "prior_attempt": "SSH host key verification and HTTPS authentication failed",
+    "daily_check": "IMPLEMENTED",
+    "fallback_and_pin_drift_tests": "PASS"
+  },
+  "tests": 164,
+  "qcc": "UNTOUCHED",
+  "new_recurring_cost_usd": 0
+}
