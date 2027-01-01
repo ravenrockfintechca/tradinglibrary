@@ -38,10 +38,17 @@ def one(state,item,download):
                 if digest(p)!=pin:return {"path":rel,"status":"MISMATCH_EXISTING"}
             return {"path":rel,"status":"MATCH"}
         except Exception as exc:return {"path":rel,"status":"BLOCKED","error":type(exc).__name__}
+VAULT="macro-vintage-v331"
+def macro_root(state):
+    """Frozen vintage, once initialized, is never substituted with mutable live inputs."""
+    p=state/VAULT
+    if p.is_symlink() or (p.exists() and not p.is_dir()):raise ValueError("invalid macro vintage directory")
+    return p if p.exists() else state
 def audit(state,download=False):
     a=archive(state,download)
+    root=macro_root(state)
     with ThreadPoolExecutor(max_workers=6) as pool:
-        rows=list(pool.map(lambda i:one(state,i,download),macro_plan().items()))
+        rows=list(pool.map(lambda i:one(root,i,download),macro_plan().items()))
     return {"archive":a,"macro":rows,"macro_verified":sum(r["status"]=="MATCH" for r in rows),"macro_required":len(rows),"complete":a["complete"] and all(r["status"]=="MATCH" for r in rows)}
 def output_pins(v):
     if v in (17,18,19):
@@ -77,7 +84,7 @@ def replay(state,output):
     for p,_,_ in plan(state):
         q=output/p.relative_to(state);q.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(p,q)
     for rel in macro_plan():
-        q=output/rel;q.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(state/rel,q)
+        q=output/rel;q.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(macro_root(state)/rel,q)
     if not audit(output)["complete"]:raise ValueError("staged inputs changed")
     from backtest_v17 import run as v17
     from backtest_v18 import run as v18

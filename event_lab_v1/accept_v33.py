@@ -3,6 +3,7 @@ import argparse,json,platform,math,datetime as dt
 from pathlib import Path
 from audit_runtime_v313 import dashboard,read
 from strategy_ide_v33 import canonical,digest,record
+from data_gate_v331 import accepted,current_data
 def accept(state):
     api=dashboard(state/"notebook-sync");o=api("overview")
     expected_release=read(state/"notebook-sync/current/release.json").get("commit")
@@ -19,8 +20,12 @@ def accept(state):
             ok=(r["strategy_id"]==sid==digest(canonical(s)) and r["data"]==e["data"] and r["price_basis"]==e["price_basis"] and r["bars"]==e["bars"] and all((v is None and r["metrics"][k] is None) or (v is not None and math.isclose(v,r["metrics"][k],rel_tol=1e-8,abs_tol=1e-8)) for k,v in e["metrics"].items()) and r.get("run_id"))
             out["runs"].append({"ticker":e["ticker"],"phase":e["phase"],"status":"PASS" if ok else "MISMATCH","metrics":r["metrics"],"run_id":r.get("run_id")})
         except Exception as x:out["runs"].append({"ticker":e["ticker"],"phase":e["phase"],"status":"BLOCKED","error":type(x).__name__})
-    out["data_acceptance"]=o.get("data_acceptance",{});out["broker"]=ide.get("broker",{});out["coding"]=ide.get("coding",{})
-    out["status"]="PASS" if platform.system()=="Darwin" and g.get("status")=="SYNCED" and out["legacy_strategies"]==64 and out["data_acceptance"].get("status")=="PASS" and out["data_acceptance"].get("code_release")==expected_release and out["data_acceptance"].get("checked_rows")==64 and out["data_acceptance"].get("failed")==0 and out["data_acceptance"].get("summary")==0 and len(out["runs"])==6 and all(x["status"]=="PASS" for x in out["runs"]) else "UNVERIFIED"
+    # Re-read after all runs, so an earlier PASS cannot mask a blocked input audit.
+    latest=api("overview")
+    ds=current_data(state,latest.get("data_sync",{}),expected_release)
+    out["data_sync"]=ds
+    out["data_acceptance"]=latest.get("data_acceptance",{});out["broker"]=ide.get("broker",{});out["coding"]=ide.get("coding",{})
+    out["status"]="PASS" if platform.system()=="Darwin" and g.get("status")=="SYNCED" and out["legacy_strategies"]==64 and latest.get("release")==expected_release and not latest.get("restart_required") and accepted(ds,out["data_acceptance"],expected_release) and out["data_acceptance"].get("os")=="Darwin" and len(out["runs"])==6 and all(x["status"]=="PASS" for x in out["runs"]) else "UNVERIFIED"
     # Broker and coding are deliberately separate; not hidden in a price-backtest pass.
     out["at"]=dt.datetime.now(dt.timezone.utc).isoformat()
     return out

@@ -19,6 +19,7 @@ class PrivateDataSync(unittest.TestCase):
     def test_cached_state_does_not_fetch(self):
         with tempfile.TemporaryDirectory() as t:
             p=Path(t);c=dict(remote='git@github.com:owner/research.git',branch='data/event-lab-v31-2026-12-31',commit='a'*40)
-            d.atomic(p/d.STATUS,dict(status='VERIFIED',data_commit=c['commit'],code_release='test',fingerprint='same'))
+            (p/d.VAULT).mkdir()
+            d.atomic(p/d.STATUS,dict(macro_vault=d.VAULT,status='VERIFIED',data_commit=c['commit'],code_release='test',fingerprint='same'))
             with patch.object(d,'fingerprint',return_value='same'):
                 self.assertEqual(d.run(p,c,'test',fetch=lambda *a:self.fail('unexpected fetch'))['mode'],'UNCHANGED')

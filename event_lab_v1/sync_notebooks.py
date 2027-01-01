@@ -90,7 +90,7 @@ def sync(repo,base,check_origin=True,floor=FLOOR):
                 try:
                     r=subprocess.run([sys.executable,str(data),"--state",str(state),"--code-release",commit]+(["--check-auth"] if background else []),capture_output=True,text=True,timeout=900)
                     status=json.loads((state/"data-sync-v311.json").read_text())
-                    result["data_sync"]={k:status.get(k) for k in ("status","code_release","data_commit","macro_verified","rows_reconciled","error")}
+                    result["data_sync"]={k:status.get(k) for k in ("status","code_release","data_commit","macro_verified","macro_required","archive_verified","archive_required","rows_reconciled","rows_required","macro_vault","macro_problems","recovery_macro_problems","fingerprint","error")}
                     remote=state/"data-remote-v312.json"
                     if remote.is_file():
                         rr=json.loads(remote.read_text());result["remote_auth"]={k:rr.get(k) for k in ("status","transport","checked_at","commit")}
@@ -111,11 +111,16 @@ def sync(repo,base,check_origin=True,floor=FLOOR):
             try:
                 state=base.parent;gate=state/"accept-data-v311.json";d=json.loads((state/"data-sync-v311.json").read_text())
                 old=json.loads(gate.read_text()) if gate.is_file() else {}
-                if not (old.get("status")=="PASS" and old.get("code_release")==commit and old.get("data_commit")==d["data_commit"] and old.get("fingerprint")==d["fingerprint"]):
-                    subprocess.run([sys.executable,str(target/"event_lab_v1/accept_data_v311.py"),"--state",str(state),"--sync-base",str(base)],capture_output=True,text=True,timeout=900)
+                if not (old.get("status")=="PASS" and old.get("code_release")==commit and old.get("data_commit")==d["data_commit"] and old.get("fingerprint")==d["fingerprint"] and old.get("checked_rows")==64 and old.get("summary")==old.get("failed")==0):
+                    process=subprocess.run([sys.executable,str(target/"event_lab_v1/accept_data_v311.py"),"--state",str(state),"--sync-base",str(base)],capture_output=True,text=True,timeout=900)
                     old=json.loads(gate.read_text()) if gate.is_file() else {}
+                    if process.returncode or old.get("fingerprint")!=d.get("fingerprint") or old.get("code_release")!=commit or old.get("data_commit")!=d.get("data_commit"):
+                        old={"status":"BLOCKED","error":"fresh Dashboard gate unavailable"}
                 result["data_gate"]={k:old.get(k) for k in ("status","checked_rows","summary","failed","code_release","os","error")}
             except (OSError,ValueError,subprocess.TimeoutExpired,KeyError):result["data_gate"]={"status":"BLOCKED","error":"Dashboard acceptance unavailable"}
+            stamp(base/"status.json",result)
+        if result.get("data_sync",{}).get("status")=="BLOCKED":
+            result["data_gate"]={"status":"BLOCKED","error":"current data verification blocked"}
             stamp(base/"status.json",result)
         if background:
             result["invocation"]={"kind":"LAUNCHD","label":LABEL,"pid":os.getpid(),"ppid":os.getppid(),"started_at":started,"finished_at":datetime.now(timezone.utc).isoformat()}

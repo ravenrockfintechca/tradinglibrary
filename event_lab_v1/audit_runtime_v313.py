@@ -63,7 +63,10 @@ def audit(state,model_url=None,model=None):
             ide=api("ide-list");out["strategy_ide"]={"revisions":len(ide.get("revisions",[])),"sync":ide.get("sync"),"paper":ide.get("broker"),"coding":ide.get("coding")}
         except Exception as e:out["strategy_ide"]={"status":"UNAVAILABLE","error":type(e).__name__}
         gate=o.get("data_acceptance",{});strategies=o.get("strategies",[])
-        ok=(o.get("release")==code and not o.get("restart_required") and gate.get("status")=="PASS" and gate.get("code_release")==code and gate.get("data_commit")==data and gate.get("fingerprint")==ds.get("fingerprint") and gate.get("os")=="Darwin" and gate.get("checked_rows")==64 and gate.get("summary")==gate.get("failed")==0 and len(strategies)==len({s["id"] for s in strategies})==64 and all(s.get("available") for s in strategies))
+        from data_gate_v331 import accepted,current_data
+        ds=current_data(state,o.get("data_sync",{}),code)
+        out["historical_inputs"]={**out["historical_inputs"],**{k:ds.get(k) for k in ("status","macro_verified","archive_verified","rows_reconciled","macro_vault","macro_problems","error")}}
+        ok=(accepted(ds,gate,code) and o.get("release")==code and not o.get("restart_required") and gate.get("status")=="PASS" and gate.get("code_release")==code and gate.get("data_commit")==data and gate.get("fingerprint")==ds.get("fingerprint") and gate.get("os")=="Darwin" and gate.get("checked_rows")==64 and gate.get("summary")==gate.get("failed")==0 and len(strategies)==len({s["id"] for s in strategies})==64 and all(s.get("available") for s in strategies))
         out["dashboard"]={"status":"PASS" if ok else "UNVERIFIED","release":o.get("release"),"strategies":len(strategies),"checked":gate.get("checked_rows"),"summary":gate.get("summary"),"failed":gate.get("failed")}
         local=read(state/"catalog.json");refs={}
         try:

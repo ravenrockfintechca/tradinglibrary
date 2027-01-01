@@ -2,13 +2,17 @@
 import argparse,fcntl,hashlib,json,os,re,subprocess,tempfile,time,shutil,shlex
 from pathlib import Path
 from datetime import datetime,timezone
-from integrity_v28 import audit,macro_plan,reconcile
+from integrity_v28 import audit,macro_plan,reconcile,macro_root,VAULT
 from restore_archive_v27 import plan
 from macro_bridge_v29 import import_bundle,safe
 from row_bundle_v31 import install,required
 from shadow_v27 import atomic
 PART=720000
 BUNDLES={"macro":(20396858,"57f7ed34acf50052b8cb8ff561a4ce54a93309394cbccc965840579d0d4651ee"),"rows":(385400,"2900fcf50b5c83de5f486a34e8edd89e4d9a7833f736e3de9299e9614bf95ae7")}
+SUPPLEMENT_BRANCH="data/event-lab-macro-supplement-v331-2027-01-01"
+SUPPLEMENT_COMMIT="7dc41457a7647fe6be88170415ff0b244fbdaa07"
+SUPPLEMENT=(10994587,"568a990f7dfddb5f5b066b7d719510bbbd9e1d3eecf61d3aa9d4b302f8dc5f8d")
+SUPPLEMENT_MEMBERS=frozenset(['raw/USMPD.xlsx', 'raw/v13/ECB.xlsx', 'raw/v13/boj_2011.html', 'raw/v13/boj_2012.html', 'raw/v13/boj_2013.html', 'raw/v13/boj_2014.html', 'raw/v13/boj_2015.html', 'raw/v13/boj_2016.html', 'raw/v13/boj_2017.html', 'raw/v13/boj_2018.html', 'raw/v13/boj_2019.html', 'raw/v13/boj_2020.html', 'raw/v13/boj_2021.html', 'raw/v13/boj_2022.html', 'raw/v13/boj_2023.html', 'raw/v13/boj_2024.html', 'raw/v13/boj_2025.html', 'raw/v13/rates.csv', 'raw/v17_staged/forex_factory_cache.csv', 'raw/v18_staged/DGS10.csv', 'raw/v18_staged/DGS2.csv', 'raw/v18_staged/DGS30.csv', 'raw/v18_staged/DGS5.csv', 'raw/v18_staged/DTWEXBGS.csv', 'raw/v18_staged/XAUUSD.csv', 'raw/v18_staged/gold2025.csv'])
 CONFIG="data-sync-v311.config.json"
 STATUS="data-sync-v311.json"
 REMOTE_STATUS="data-remote-v312.json"
@@ -55,7 +59,7 @@ def probe_remote(state,c,force=False,probe=git):
     result=dict(status=status,commit=c["commit"],branch=c["branch"],remote=remote,transport="SSH" if remote.startswith("git@") else "HTTPS",checked_epoch=time.time(),checked_at=now())
     atomic(target,result);return updated,result
 def fingerprint(state):
-    paths=[safe(state,n) for n in list(macro_plan())+list(required())]+[p for p,_,_ in plan(state)]
+    paths=[safe(macro_root(state),n) for n in macro_plan()]+[safe(state,n) for n in required()]+[p for p,_,_ in plan(state)]
     f=[]
     for p in paths:
         try:
@@ -80,27 +84,75 @@ def fetch_bundles(c,dest):
     commit=git(repo,"rev-parse","FETCH_HEAD").decode().strip()
     if commit!=c["commit"]:raise ValueError("private data branch differs from pinned release")
     return assemble(repo,commit,dest)
+def seed_vault(state):
+    """Copy only exact bytes; do not mutate or hard-link the live source directory."""
+    root=safe(state,VAULT);root.mkdir(exist_ok=True)
+    from backtest_v11 import digest
+    for rel,(_,pin) in macro_plan().items():
+        dest=safe(root,rel)
+        if dest.exists():continue
+        source=safe(state,rel)
+        if not source.is_file() or digest(source)!=pin:continue
+        dest.parent.mkdir(parents=True,exist_ok=True)
+        with tempfile.NamedTemporaryFile(dir=dest.parent,delete=False) as f:
+            tmp=Path(f.name)
+            with source.open("rb") as src:shutil.copyfileobj(src,f)
+        try:
+            if digest(tmp)==pin:os.replace(tmp,dest)
+        finally:tmp.unlink(missing_ok=True)
+    return root
+def fetch_supplement(c,dest):
+    # This private supplement was published from the owner's exact 26-file archive.
+    if c["remote"] not in ("https://github.com/ravenrockfintechca/ztraderresearch.git","git@github.com:ravenrockfintechca/ztraderresearch.git"):
+        raise ValueError("supplement repository not approved")
+    repo=dest/"supplement-git";repo.mkdir();git(repo,"init","--bare")
+    git(repo,"fetch","--depth=1","--no-tags",c["remote"],"refs/heads/"+SUPPLEMENT_BRANCH)
+    if git(repo,"rev-parse","FETCH_HEAD").decode().strip()!=SUPPLEMENT_COMMIT:raise ValueError("supplement commit mismatch")
+    size,pin=SUPPLEMENT;p=dest/"supplement.zip";h=hashlib.sha256();n=0
+    with p.open("xb") as f:
+        for i in range((size+PART-1)//PART):
+            b=git(repo,"show",f"{SUPPLEMENT_COMMIT}:macro-supplement/{i:03d}.part")
+            if len(b)!=min(PART,size-i*PART):raise ValueError("supplement chunk size")
+            f.write(b);h.update(b);n+=len(b)
+    if n!=size or h.hexdigest()!=pin:raise ValueError("supplement SHA mismatch")
+    return p
 def status_from(state,code,c):
+    start=fingerprint(state)
     a=audit(state);atomic(state/"integrity-v30.json",a);rows=reconcile(state)
+    end=fingerprint(state)
     n=sum(r["status"]=="ROW_RECONCILED" for r in rows)
-    return dict(status="VERIFIED" if a["complete"] and n==32 else "BLOCKED",code_release=code,data_commit=c["commit"],macro_verified=a["macro_verified"],macro_required=a["macro_required"],archive_verified=a["archive"]["verified"],archive_required=a["archive"]["files"],rows_reconciled=n,rows_required=32,fingerprint=fingerprint(state),at=now())
-def run(state,c,code,fetch=fetch_bundles):
+    problems=[{"path":x["path"],"status":x["status"]} for x in a["macro"] if x["status"]!="MATCH"]
+    return dict(status="VERIFIED" if a["complete"] and n==32 and start==end else "BLOCKED",code_release=code,data_commit=c["commit"],macro_verified=a["macro_verified"],macro_required=a["macro_required"],archive_verified=a["archive"]["verified"],archive_required=a["archive"]["files"],rows_reconciled=n,rows_required=32,macro_vault=VAULT,macro_problems=problems,fingerprint=end,at=now(),error="inputs changed during audit" if start!=end else ("macro, archive or row gate incomplete" if not a["complete"] or n!=32 else None))
+def run(state,c,code,fetch=fetch_bundles,supplement=fetch_supplement):
     state=state.resolve();state.mkdir(parents=True,exist_ok=True);c=validate(c)
     with (state/"data-sync-v311.lock").open("a") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX)
         target=state/STATUS
         try:
             old=json.loads(target.read_text()) if target.is_file() else {}
-            if old.get("status")=="VERIFIED" and old.get("data_commit")==c["commit"] and old.get("code_release")==code and old.get("fingerprint")==fingerprint(state):
+            if old.get("status")=="VERIFIED" and old.get("macro_vault")==VAULT and (state/VAULT).is_dir() and old.get("data_commit")==c["commit"] and old.get("code_release")==code and old.get("fingerprint")==fingerprint(state):
                 return {**old,"mode":"UNCHANGED"}
             atomic(target,dict(status="VERIFYING",code_release=code,data_commit=c["commit"],at=now()))
+            root=seed_vault(state)
             before=status_from(state,code,c)
             if before["status"]=="VERIFIED":atomic(target,before);return before
             with tempfile.TemporaryDirectory(prefix=".data-v311-",dir=state) as td:
-                paths=fetch(c,Path(td));import_bundle(state,paths["macro"],repair=True);install(state,paths["rows"])
-            result=status_from(state,code,c);atomic(target,result);return result
+                # Recover from the original 219-file data release first. Neither bundle
+                # is allowed to overwrite mutable live inputs.
+                missing={x["path"] for x in before["macro_problems"]}
+                if missing-SUPPLEMENT_MEMBERS or before["rows_reconciled"]!=32:
+                    paths=fetch(c,Path(td))
+                    if missing-SUPPLEMENT_MEMBERS:import_bundle(root,paths["macro"],repair=True)
+                    if before["rows_reconciled"]!=32:install(state,paths["rows"])
+                if missing & SUPPLEMENT_MEMBERS:
+                    import_bundle(root,supplement(c,Path(td)),repair=True)
+            result=status_from(state,code,c);result["recovery_macro_problems"]=before["macro_problems"];atomic(target,result);return result
         except Exception as exc:
-            result=dict(status="BLOCKED",code_release=code,data_commit=c["commit"],error=f"{type(exc).__name__}: {str(exc)[:220]}",at=now());atomic(target,result);return result
+            result=dict(status="BLOCKED",code_release=code,data_commit=c["commit"],error=f"{type(exc).__name__}: {str(exc)[:220]}",at=now())
+            try:
+                result={**status_from(state,code,c),**result}
+            except Exception:pass
+            atomic(target,result);return result
 def main():
     p=argparse.ArgumentParser();p.add_argument("--state",type=Path,default=Path.home()/".ztrader-eventlab");p.add_argument("--code-release");p.add_argument("--check-auth",action="store_true");p.add_argument("--configure",nargs=3,metavar=("REMOTE","BRANCH","COMMIT"));a=p.parse_args();state=a.state.resolve();state.mkdir(parents=True,exist_ok=True)
     if a.configure:

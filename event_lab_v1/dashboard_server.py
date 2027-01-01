@@ -29,7 +29,10 @@ def strategy_state(state,s):
 def overview(state,sync_base):
     sync=safe_read(sync_base/"status.json");catalog=safe_read(state/"catalog.json")
     release=os.environ.get("EVENTLAB_RELEASE_SHA","manual checkout")
-    return {"release":release,"sync":{k:sync.get(k) for k in ("status","commit","at","notebooks")},"restart_required":bool(sync.get("commit") and release!=sync["commit"]),"data_sync":safe_read(state/"data-sync-v311.json"),"remote_auth":{k:v for k,v in safe_read(state/"data-remote-v312.json").items() if k in ("status","transport","checked_at","commit")},"data_acceptance":{k:v for k,v in safe_read(state/"accept-data-v311.json").items() if k!="results"},"catalog":{k:catalog.get(k) for k in ("status","asof_jst","count","main_sha","qsi_sha")},"strategies":[strategy_state(state,s) for s in REGISTRY.values()],"forward":prospective_status(state/"prospective_v26/ledger.jsonl"),"shadow_v27":safe_read(state/"shadow_v27/status.json"),"collector_v28":safe_read(state/"collector_v28/status.json")}
+    from data_gate_v331 import current_data,effective_gate
+    ds=current_data(state,safe_read(state/"data-sync-v311.json"),release)
+    accepted=effective_gate(ds,{k:v for k,v in safe_read(state/"accept-data-v311.json").items() if k!="results"},release)
+    return {"release":release,"sync":{k:sync.get(k) for k in ("status","commit","at","notebooks")},"restart_required":bool(sync.get("commit") and release!=sync["commit"]),"data_sync":ds,"remote_auth":{k:v for k,v in safe_read(state/"data-remote-v312.json").items() if k in ("status","transport","checked_at","commit")},"data_acceptance":accepted,"catalog":{k:catalog.get(k) for k in ("status","asof_jst","count","main_sha","qsi_sha")},"strategies":[strategy_state(state,s) for s in REGISTRY.values()],"forward":prospective_status(state/"prospective_v26/ledger.jsonl"),"shadow_v27":safe_read(state/"shadow_v27/status.json"),"collector_v28":safe_read(state/"collector_v28/status.json")}
 def parse_params(body):
     p=dict(body.get("params",{}))
     if "tickers" in p:p["tickers"]=tuple(p["tickers"])
