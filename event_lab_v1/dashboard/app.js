@@ -72,3 +72,28 @@ $('ide-paper-test').onclick=()=>ideAction($('ide-paper-test'),async()=>{const a=
 document.querySelector('[data-tab="ide"]').addEventListener('click',()=>{ideRefresh();ideDraw()});window.addEventListener('resize',ideDraw);
 
 setInterval(()=>{if(!$('ide').hidden)ideRefresh()},30000);
+let lifecycleResult=null;
+$('life-run').onclick=()=>ideAction($('life-run'),async()=>{
+  lifecycleResult=null;$('life-apply').disabled=true;$('life-paper').disabled=true;
+  $('life-metrics').replaceChildren();$('life-folds').replaceChildren();$('life-qualification').textContent='';$('life-status').textContent='运行有界网格及时间序列验证…';
+  try {
+    const x=await api('lifecycle-run',{strategy:ideSpec(),grid:JSON.parse($('life-grid').value)});lifecycleResult=x;
+    const h=x.historical_test.test,w=x.walk_forward;
+    $('life-metrics').replaceChildren(metric('Walk-Forward 收益',pct(w.total_return)),metric('历史测试收益',pct(h.total_return)),metric('测试 Sharpe',h.sharpe?.toFixed(3)??'—'),metric('测试回撤',pct(h.max_drawdown)),metric('基准',pct(h.benchmark_return)),metric('网格组数',x.candidate_count));
+    dataTable($('life-folds'),['训练截止','测试起止','训练选定参数','测试收益','Sharpe','仓位变化'],[...x.folds,x.historical_test].map(f=>[f.train_end,f.test_start+' → '+f.test_end,JSON.stringify(f.params),pct(f.test.total_return),f.test.sharpe?.toFixed(3)??'—',f.test.position_changes]));
+    $('life-qualification').textContent=JSON.stringify({qualification:x.qualification,stress:x.stress,scope:x.scope},null,2);
+    $('life-status').textContent=x.status+' · '+x.run_id;$('life-apply').disabled=false;$('life-paper').disabled=false;
+  } catch(e) {$('life-status').textContent=e.message;throw e}
+});
+$('life-apply').onclick=()=>{if(lifecycleResult){ideFill({...lifecycleResult.strategy,params:lifecycleResult.historical_test.params});$('ide-message').textContent='已填入训练选定参数；保存/发布需本人确认'}};
+$('life-paper').onclick=()=>ideAction($('life-paper'),async()=>{
+  if(!lifecycleResult)return;const a=$('ide-paper-account');
+  try{const x=await api('lifecycle-paper',{run_id:lifecycleResult.run_id,profile:$('ide-paper-profile').value,account:a.value,confirmed:$('ide-paper-confirm').checked});$('life-paper-result').textContent=JSON.stringify(x,null,2);$('ide-message').textContent=x.status}finally{a.value=''}
+});
+
+$('ide-model-discover').onclick=()=>ideAction($('ide-model-discover'),async()=>{
+  const url=$('ide-model-url').value,x=await api('models',{url});
+  if(url!==$('ide-model-url').value)return;
+  $('ide-model-options').replaceChildren(...x.models.map(m=>{const o=node('option',m);o.value=m;return o}));
+  $('ide-message').textContent=x.models.length?'已发现 '+x.models.length+' 个模型，请选择并确认本机路由':'未发现可用模型';
+});

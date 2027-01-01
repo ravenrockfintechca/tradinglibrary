@@ -14,6 +14,7 @@ from cockpit_core import sha
 from shadow_v27 import atomic
 from alpha_v30 import status as alpha_audit
 ASSETS=APP/"dashboard"
+LIFECYCLE_LOCK=threading.Lock()
 def safe_read(p):
     if not p.is_file():return {}
     if p.stat().st_size>30_000_000:raise ValueError("metadata too large")
@@ -40,6 +41,14 @@ def parse_params(body):
     return Params(**p)
 def dispatch(state,sync_base,path,body):
     if path=="/api/overview":return overview(state,sync_base)
+    if path=="/api/lifecycle-run":
+        from lifecycle_v34 import run
+        if not LIFECYCLE_LOCK.acquire(blocking=False):raise ValueError("lifecycle job already running")
+        try:return run(state,body["strategy"],body["grid"])
+        finally:LIFECYCLE_LOCK.release()
+    if path=="/api/lifecycle-paper":
+        from lifecycle_v34 import paper_rehearsal
+        return paper_rehearsal(state,body["run_id"],body["profile"],body["account"],body.get("confirmed"),os.environ.get("EVENTLAB_RELEASE_SHA","manual checkout"))
     if path=="/api/ide-list":
         from strategy_ide_v33 import list_revisions,TEMPLATE,PHASES
         return {"revisions":list_revisions(state),"template":TEMPLATE,"phases":PHASES,"sync":safe_read(state/"strategy-ide-v33/sync.json"),"broker":safe_read(state/"strategy-ide-v33/paper.json"),"coding":safe_read(state/"strategy-ide-v33/coding.json")}

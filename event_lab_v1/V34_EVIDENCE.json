@@ -1,0 +1,725 @@
+{
+  "scope": "Actual hash-pinned public historical archive replay on Linux, no Mac V3.4 or broker/model acceptance yet",
+  "mac_baseline": {
+    "release": "4366e87c3480cb1d317be9c08eadb6c856bb449e",
+    "macro_verified": 245,
+    "archive_verified": 33,
+    "rows_reconciled": 32,
+    "checked_rows": 64,
+    "summary": 0,
+    "failed": 0,
+    "ide_runs": 6,
+    "private_revisions": 3,
+    "recovered": "raw/v13/rates.csv",
+    "fingerprint": "a1a6c97e60cfe85436f2ae9825c814bcc886c987a6392807b1e830500cf881ab"
+  },
+  "runs": [
+    {
+      "protocol": "V34-wf-v1",
+      "status": "HISTORICAL_RESEARCH_ONLY",
+      "strategy": {
+        "title": "V3.4 MA grid baseline",
+        "source": "def signal():\n    fast = param(\"fast\", 20)\n    slow = param(\"slow\", 100)\n    if sma(fast) > sma(slow):\n        return 1\n    return 0\n",
+        "ticker": "SPY",
+        "params": {
+          "fast": 20.0,
+          "slow": 100.0
+        },
+        "cost_bps": 5.0
+      },
+      "strategy_id": "699fbe49cb9bcce894b6bd7ebb7a7a7f61ad8aa3cdfecd66840fbd908edc29cd",
+      "ticker": "SPY",
+      "data": {
+        "git_blob_sha1": "4c22934a77ba09ced10fd1c413b5d8c9e0cb4a8d",
+        "bytes": 252066
+      },
+      "price_basis": "adjusted_close",
+      "grid": {
+        "fast": [
+          10,
+          20,
+          40
+        ],
+        "slow": [
+          80,
+          100,
+          160
+        ]
+      },
+      "candidate_count": 9,
+      "walk_forward": {
+        "total_return": 0.13299994001735493,
+        "benchmark_return": 0.6324586283564959,
+        "sharpe": 0.29754049276824746,
+        "max_drawdown": -0.2203035391244006,
+        "position_changes": 24,
+        "bars": 1008
+      },
+      "folds": [
+        {
+          "train_start": "2016-01-04",
+          "train_end": "2018-12-21",
+          "test_start": "2019-01-02",
+          "test_end": "2019-12-31",
+          "gap_bars": 5,
+          "params": {
+            "fast": 10.0,
+            "slow": 80.0
+          },
+          "candidate_count": 9,
+          "eligible_count": 9,
+          "training": {
+            "total_return": 0.3224835724480062,
+            "benchmark_return": 0.2707138452827733,
+            "sharpe": 1.0184764385561456,
+            "max_drawdown": -0.101018912694536,
+            "position_changes": 8,
+            "bars": 749
+          },
+          "test": {
+            "total_return": 0.05926304787809045,
+            "benchmark_return": 0.3108535572756783,
+            "sharpe": 0.6229701131406552,
+            "max_drawdown": -0.10553438623285094,
+            "position_changes": 8,
+            "bars": 252
+          }
+        },
+        {
+          "train_start": "2016-01-04",
+          "train_end": "2019-12-23",
+          "test_start": "2020-01-02",
+          "test_end": "2020-12-31",
+          "gap_bars": 5,
+          "params": {
+            "fast": 10.0,
+            "slow": 160.0
+          },
+          "candidate_count": 9,
+          "eligible_count": 9,
+          "training": {
+            "total_return": 0.5776324393688907,
+            "benchmark_return": 0.7278817099963852,
+            "sharpe": 1.1276977283622203,
+            "max_drawdown": -0.101018912694536,
+            "position_changes": 6,
+            "bars": 1001
+          },
+          "test": {
+            "total_return": 0.02186165604195689,
+            "benchmark_return": 0.17276449282195538,
+            "sharpe": 0.20896742485270542,
+            "max_drawdown": -0.22030353912440037,
+            "position_changes": 4,
+            "bars": 253
+          }
+        },
+        {
+          "train_start": "2016-01-04",
+          "train_end": "2020-12-23",
+          "test_start": "2021-01-04",
+          "test_end": "2021-12-31",
+          "gap_bars": 5,
+          "params": {
+            "fast": 10.0,
+            "slow": 100.0
+          },
+          "candidate_count": 9,
+          "eligible_count": 9,
+          "training": {
+            "total_return": 0.7307765300790385,
+            "benchmark_return": 1.0148358566696891,
+            "sharpe": 0.9802257922881765,
+            "max_drawdown": -0.12437193355795939,
+            "position_changes": 14,
+            "bars": 1254
+          },
+          "test": {
+            "total_return": 0.2927576044618381,
+            "benchmark_return": 0.30521147845073693,
+            "sharpe": 2.058122324307491,
+            "max_drawdown": -0.05111138161633744,
+            "position_changes": 4,
+            "bars": 252
+          }
+        },
+        {
+          "train_start": "2016-01-04",
+          "train_end": "2021-12-23",
+          "test_start": "2022-01-03",
+          "test_end": "2022-12-30",
+          "gap_bars": 5,
+          "params": {
+            "fast": 10.0,
+            "slow": 100.0
+          },
+          "candidate_count": 9,
+          "eligible_count": 9,
+          "training": {
+            "total_return": 1.2265193128880982,
+            "benchmark_return": 1.6142945679714717,
+            "sharpe": 1.1639463250861681,
+            "max_drawdown": -0.12437193355795939,
+            "position_changes": 16,
+            "bars": 1506
+          },
+          "test": {
+            "total_return": -0.19031357083715328,
+            "benchmark_return": -0.1864274000522751,
+            "sharpe": -2.174138996883572,
+            "max_drawdown": -0.19602266252745726,
+            "position_changes": 8,
+            "bars": 251
+          }
+        }
+      ],
+      "historical_test": {
+        "train_start": "2016-01-04",
+        "train_end": "2022-12-22",
+        "test_start": "2023-01-03",
+        "test_end": "2025-12-12",
+        "gap_bars": 5,
+        "params": {
+          "fast": 10.0,
+          "slow": 100.0
+        },
+        "candidate_count": 9,
+        "eligible_count": 9,
+        "training": {
+          "total_return": 0.8213739591437392,
+          "benchmark_return": 1.149398701782336,
+          "sharpe": 0.7855593919858541,
+          "max_drawdown": -0.19562047276383987,
+          "position_changes": 22,
+          "bars": 1757
+        },
+        "test": {
+          "total_return": 0.5804159934082413,
+          "benchmark_return": 0.8570617808466063,
+          "sharpe": 1.4087305321359485,
+          "max_drawdown": -0.09125280543196834,
+          "position_changes": 8,
+          "bars": 740
+        }
+      },
+      "stress": [
+        {
+          "extra_bps": 5,
+          "metrics": {
+            "total_return": 0.5741022299319793,
+            "benchmark_return": 0.8570617808466063,
+            "sharpe": 1.396388232254861,
+            "max_drawdown": -0.092161779813278,
+            "position_changes": 8,
+            "bars": 740
+          }
+        },
+        {
+          "extra_bps": 15,
+          "metrics": {
+            "total_return": 0.5615408815096594,
+            "benchmark_return": 0.8570617808466063,
+            "sharpe": 1.3715276756207233,
+            "max_drawdown": -0.09397836409096239,
+            "position_changes": 8,
+            "bars": 740
+          }
+        }
+      ],
+      "qualification": {
+        "status": "NOT_CERTIFIED",
+        "historical_screen": "FAIL",
+        "gates": {
+          "positive_cash_lcb": true,
+          "positive_benchmark_excess_lcb": false,
+          "minimum_20_position_changes": false,
+          "positive_stress_return": true,
+          "walk_forward_positive": true
+        },
+        "cash_mean_daily_lcb": 0.00028790430811645066,
+        "benchmark_excess_mean_daily_lcb": -0.0005695454851611296,
+        "bootstrap": "2000 circular 20-session blocks, 5th percentile, descriptive unadjusted",
+        "prospective": "NOT_AVAILABLE",
+        "multiple_testing": "UNKNOWN_PRIOR_RESEARCH_TRIALS; NO_DSR_OR_PBO_CLAIM"
+      },
+      "scope": "Historical close simulation only; known test period; no independent prospective alpha or execution evidence. IWM raw price basis excludes dividends.",
+      "run_id": "c0b32dec63f2a85e3f233a71700082d879ccda34b5650d06cdad0322bdf5c808"
+    },
+    {
+      "protocol": "V34-wf-v1",
+      "status": "HISTORICAL_RESEARCH_ONLY",
+      "strategy": {
+        "title": "V3.4 MA grid baseline",
+        "source": "def signal():\n    fast = param(\"fast\", 20)\n    slow = param(\"slow\", 100)\n    if sma(fast) > sma(slow):\n        return 1\n    return 0\n",
+        "ticker": "QQQ",
+        "params": {
+          "fast": 20.0,
+          "slow": 100.0
+        },
+        "cost_bps": 5.0
+      },
+      "strategy_id": "ce484bbc4f35853ceb0a6ba54671776aa29446db4b44a156cab79663b0eacc1f",
+      "ticker": "QQQ",
+      "data": {
+        "bytes": 332454,
+        "git_blob_sha1": "f3a892bc4c88c692900b5c0071322c6db408996a"
+      },
+      "price_basis": "adjusted_close",
+      "grid": {
+        "fast": [
+          10,
+          20,
+          40
+        ],
+        "slow": [
+          80,
+          100,
+          160
+        ]
+      },
+      "candidate_count": 9,
+      "walk_forward": {
+        "total_return": 0.5063666221183043,
+        "benchmark_return": 0.7461474395365173,
+        "sharpe": 0.6017306267893322,
+        "max_drawdown": -0.2855937209891124,
+        "position_changes": 16,
+        "bars": 1008
+      },
+      "folds": [
+        {
+          "train_start": "2016-01-04",
+          "train_end": "2018-12-21",
+          "test_start": "2019-01-02",
+          "test_end": "2019-12-31",
+          "gap_bars": 5,
+          "params": {
+            "fast": 40.0,
+            "slow": 100.0
+          },
+          "candidate_count": 9,
+          "eligible_count": 9,
+          "training": {
+            "total_return": 0.45800462274500675,
+            "benchmark_return": 0.38286217677940737,
+            "sharpe": 0.9400472118886785,
+            "max_drawdown": -0.12432953485103682,
+            "position_changes": 6,
+            "bars": 749
+          },
+          "test": {
+            "total_return": 0.22796619115541183,
+            "benchmark_return": 0.38403492907783976,
+            "sharpe": 1.5199096732332165,
+            "max_drawdown": -0.10983203390717389,
+            "position_changes": 2,
+            "bars": 252
+          }
+        },
+        {
+          "train_start": "2016-01-04",
+          "train_end": "2019-12-23",
+          "test_start": "2020-01-02",
+          "test_end": "2020-12-31",
+          "gap_bars": 5,
+          "params": {
+            "fast": 40.0,
+            "slow": 100.0
+          },
+          "candidate_count": 9,
+          "eligible_count": 9,
+          "training": {
+            "total_return": 0.783643614986882,
+            "benchmark_return": 1.0070448352016887,
+            "sharpe": 1.0769678556332931,
+            "max_drawdown": -0.12432953485103682,
+            "position_changes": 8,
+            "bars": 1001
+          },
+          "test": {
+            "total_return": 0.17385254352716495,
+            "benchmark_return": 0.46177998783611285,
+            "sharpe": 0.6518213930649472,
+            "max_drawdown": -0.28559372098911273,
+            "position_changes": 4,
+            "bars": 253
+          }
+        },
+        {
+          "train_start": "2016-01-04",
+          "train_end": "2020-12-23",
+          "test_start": "2021-01-04",
+          "test_end": "2021-12-31",
+          "gap_bars": 5,
+          "params": {
+            "fast": 10.0,
+            "slow": 100.0
+          },
+          "candidate_count": 9,
+          "eligible_count": 9,
+          "training": {
+            "total_return": 1.291810824568036,
+            "benchmark_return": 1.941241600005259,
+            "sharpe": 1.0982165765513456,
+            "max_drawdown": -0.183180015191155,
+            "position_changes": 20,
+            "bars": 1254
+          },
+          "test": {
+            "total_return": 0.23324243306827275,
+            "benchmark_return": 0.29245281007990753,
+            "sharpe": 1.2533279878318313,
+            "max_drawdown": -0.10851538118591153,
+            "position_changes": 6,
+            "bars": 252
+          }
+        },
+        {
+          "train_start": "2016-01-04",
+          "train_end": "2021-12-23",
+          "test_start": "2022-01-03",
+          "test_end": "2022-12-30",
+          "gap_bars": 5,
+          "params": {
+            "fast": 10.0,
+            "slow": 100.0
+          },
+          "candidate_count": 9,
+          "eligible_count": 9,
+          "training": {
+            "total_return": 1.8327390908181518,
+            "benchmark_return": 2.80618893067387,
+            "sharpe": 1.1283037191339746,
+            "max_drawdown": -0.183180015191155,
+            "position_changes": 24,
+            "bars": 1506
+          },
+          "test": {
+            "total_return": -0.15261207815312927,
+            "benchmark_return": -0.332214240142752,
+            "sharpe": -1.7686811844553454,
+            "max_drawdown": -0.16897596372449464,
+            "position_changes": 4,
+            "bars": 251
+          }
+        }
+      ],
+      "historical_test": {
+        "train_start": "2016-01-04",
+        "train_end": "2022-12-22",
+        "test_start": "2023-01-03",
+        "test_end": "2025-12-15",
+        "gap_bars": 5,
+        "params": {
+          "fast": 10.0,
+          "slow": 100.0
+        },
+        "candidate_count": 9,
+        "eligible_count": 9,
+        "training": {
+          "total_return": 1.4316466919559945,
+          "benchmark_return": 1.5768366085351344,
+          "sharpe": 0.8830441640169947,
+          "max_drawdown": -0.183180015191155,
+          "position_changes": 26,
+          "bars": 1757
+        },
+        "test": {
+          "total_return": 0.6683175496871498,
+          "benchmark_return": 1.346875208869426,
+          "sharpe": 1.1767800170529317,
+          "max_drawdown": -0.168527307169143,
+          "position_changes": 12,
+          "bars": 741
+        }
+      },
+      "stress": [
+        {
+          "extra_bps": 5,
+          "metrics": {
+            "total_return": 0.6583301458241768,
+            "benchmark_return": 1.346875208869426,
+            "sharpe": 1.1637388235081947,
+            "max_drawdown": -0.16935898773009528,
+            "position_changes": 12,
+            "bars": 741
+          }
+        },
+        {
+          "extra_bps": 15,
+          "metrics": {
+            "total_return": 0.6385195681041738,
+            "benchmark_return": 1.346875208869426,
+            "sharpe": 1.1375332450486744,
+            "max_drawdown": -0.17102110039481522,
+            "position_changes": 12,
+            "bars": 741
+          }
+        }
+      ],
+      "qualification": {
+        "status": "NOT_CERTIFIED",
+        "historical_screen": "FAIL",
+        "gates": {
+          "positive_cash_lcb": true,
+          "positive_benchmark_excess_lcb": false,
+          "minimum_20_position_changes": false,
+          "positive_stress_return": true,
+          "walk_forward_positive": true
+        },
+        "cash_mean_daily_lcb": 0.00020452116734955448,
+        "benchmark_excess_mean_daily_lcb": -0.0009446847325053612,
+        "bootstrap": "2000 circular 20-session blocks, 5th percentile, descriptive unadjusted",
+        "prospective": "NOT_AVAILABLE",
+        "multiple_testing": "UNKNOWN_PRIOR_RESEARCH_TRIALS; NO_DSR_OR_PBO_CLAIM"
+      },
+      "scope": "Historical close simulation only; known test period; no independent prospective alpha or execution evidence. IWM raw price basis excludes dividends.",
+      "run_id": "0f6844a12b6c55bc73d99f8b383945b233c8b65feda1430e9bb32458bb6b17a4"
+    },
+    {
+      "protocol": "V34-wf-v1",
+      "status": "HISTORICAL_RESEARCH_ONLY",
+      "strategy": {
+        "title": "V3.4 MA grid baseline",
+        "source": "def signal():\n    fast = param(\"fast\", 20)\n    slow = param(\"slow\", 100)\n    if sma(fast) > sma(slow):\n        return 1\n    return 0\n",
+        "ticker": "IWM",
+        "params": {
+          "fast": 20.0,
+          "slow": 100.0
+        },
+        "cost_bps": 5.0
+      },
+      "strategy_id": "c8493e80f5ce5ea9971a03382f1af708ac79927dccdfc72e28699a60fa55a6c1",
+      "ticker": "IWM",
+      "data": {
+        "bytes": 257707,
+        "git_blob_sha1": "669baaa4078bfdc82f94f2178e8c0b215b5afcf9"
+      },
+      "price_basis": "raw_close_PRICE_RETURN_ONLY",
+      "grid": {
+        "fast": [
+          10,
+          20,
+          40
+        ],
+        "slow": [
+          80,
+          100,
+          160
+        ]
+      },
+      "candidate_count": 9,
+      "walk_forward": {
+        "total_return": -0.23271093468773618,
+        "benchmark_return": 0.2943766910524579,
+        "sharpe": -0.330108502779165,
+        "max_drawdown": -0.3596373084919755,
+        "position_changes": 26,
+        "bars": 1008
+      },
+      "folds": [
+        {
+          "train_start": "2016-01-04",
+          "train_end": "2018-12-21",
+          "test_start": "2019-01-02",
+          "test_end": "2019-12-31",
+          "gap_bars": 5,
+          "params": {
+            "fast": 10.0,
+            "slow": 160.0
+          },
+          "candidate_count": 9,
+          "eligible_count": 8,
+          "training": {
+            "total_return": 0.3111947532677306,
+            "benchmark_return": 0.16689391873466142,
+            "sharpe": 0.7727371140140453,
+            "max_drawdown": -0.11268523870072855,
+            "position_changes": 4,
+            "bars": 749
+          },
+          "test": {
+            "total_return": -0.11907760282613089,
+            "benchmark_return": 0.23028367740977052,
+            "sharpe": -1.0499595859389637,
+            "max_drawdown": -0.187674878793469,
+            "position_changes": 10,
+            "bars": 252
+          }
+        },
+        {
+          "train_start": "2016-01-04",
+          "train_end": "2019-12-23",
+          "test_start": "2020-01-02",
+          "test_end": "2020-12-31",
+          "gap_bars": 5,
+          "params": {
+            "fast": 20.0,
+            "slow": 160.0
+          },
+          "candidate_count": 9,
+          "eligible_count": 9,
+          "training": {
+            "total_return": 0.2975418806101633,
+            "benchmark_return": 0.5116807562948826,
+            "sharpe": 0.5781767572331933,
+            "max_drawdown": -0.18743866691558153,
+            "position_changes": 12,
+            "bars": 1001
+          },
+          "test": {
+            "total_return": 0.006603494088988526,
+            "benchmark_return": 0.18265170708167267,
+            "sharpe": 0.1391444136680085,
+            "max_drawdown": -0.2759593196093194,
+            "position_changes": 4,
+            "bars": 253
+          }
+        },
+        {
+          "train_start": "2016-01-04",
+          "train_end": "2020-12-23",
+          "test_start": "2021-01-04",
+          "test_end": "2021-12-31",
+          "gap_bars": 5,
+          "params": {
+            "fast": 10.0,
+            "slow": 80.0
+          },
+          "candidate_count": 9,
+          "eligible_count": 9,
+          "training": {
+            "total_return": 0.4440574026402677,
+            "benchmark_return": 0.8101990728115609,
+            "sharpe": 0.5933084428955223,
+            "max_drawdown": -0.20673367944669874,
+            "position_changes": 28,
+            "bars": 1254
+          },
+          "test": {
+            "total_return": -0.02138621331683266,
+            "benchmark_return": 0.14961240310077506,
+            "sharpe": -0.01857471223830778,
+            "max_drawdown": -0.2126684209715719,
+            "position_changes": 8,
+            "bars": 252
+          }
+        },
+        {
+          "train_start": "2016-01-04",
+          "train_end": "2021-12-23",
+          "test_start": "2022-01-03",
+          "test_end": "2022-12-30",
+          "gap_bars": 5,
+          "params": {
+            "fast": 20.0,
+            "slow": 160.0
+          },
+          "candidate_count": 9,
+          "eligible_count": 9,
+          "training": {
+            "total_return": 0.44417717153183744,
+            "benchmark_return": 1.018361967093898,
+            "sharpe": 0.46611134949637106,
+            "max_drawdown": -0.3463226924648082,
+            "position_changes": 18,
+            "bars": 1506
+          },
+          "test": {
+            "total_return": -0.11579779461845441,
+            "benchmark_return": -0.22616722883010765,
+            "sharpe": -1.2828899782840524,
+            "max_drawdown": -0.13454450706589516,
+            "position_changes": 4,
+            "bars": 251
+          }
+        }
+      ],
+      "historical_test": {
+        "train_start": "2016-01-04",
+        "train_end": "2022-12-22",
+        "test_start": "2023-01-03",
+        "test_end": "2025-12-15",
+        "gap_bars": 5,
+        "params": {
+          "fast": 20.0,
+          "slow": 160.0
+        },
+        "candidate_count": 9,
+        "eligible_count": 9,
+        "training": {
+          "total_return": 0.2797459271979623,
+          "benchmark_return": 0.5780383601490748,
+          "sharpe": 0.3095644640819927,
+          "max_drawdown": -0.3463226924648082,
+          "position_changes": 22,
+          "bars": 1757
+        },
+        "test": {
+          "total_return": 0.043625833487351606,
+          "benchmark_return": 0.4528835063437153,
+          "sharpe": 0.17031366849528687,
+          "max_drawdown": -0.19456003263209598,
+          "position_changes": 8,
+          "bars": 741
+        }
+      },
+      "stress": [
+        {
+          "extra_bps": 5,
+          "metrics": {
+            "total_return": 0.03945654723750902,
+            "benchmark_return": 0.4528835063437153,
+            "sharpe": 0.16222036531080017,
+            "max_drawdown": -0.1961705094439763,
+            "position_changes": 8,
+            "bars": 741
+          }
+        },
+        {
+          "extra_bps": 15,
+          "metrics": {
+            "total_return": 0.03116167565202499,
+            "benchmark_return": 0.4528835063437153,
+            "sharpe": 0.14603053590391368,
+            "max_drawdown": -0.19938421652948957,
+            "position_changes": 8,
+            "bars": 741
+          }
+        }
+      ],
+      "qualification": {
+        "status": "NOT_CERTIFIED",
+        "historical_screen": "FAIL",
+        "gates": {
+          "positive_cash_lcb": false,
+          "positive_benchmark_excess_lcb": false,
+          "minimum_20_position_changes": false,
+          "positive_stress_return": true,
+          "walk_forward_positive": false
+        },
+        "cash_mean_daily_lcb": -0.0004538542341799992,
+        "benchmark_excess_mean_daily_lcb": -0.0009377281432867972,
+        "bootstrap": "2000 circular 20-session blocks, 5th percentile, descriptive unadjusted",
+        "prospective": "NOT_AVAILABLE",
+        "multiple_testing": "UNKNOWN_PRIOR_RESEARCH_TRIALS; NO_DSR_OR_PBO_CLAIM"
+      },
+      "scope": "Historical close simulation only; known test period; no independent prospective alpha or execution evidence. IWM raw price basis excludes dividends.",
+      "run_id": "d780671bac4ca1a387464cdcc64d525cf4d2292b51771217ae08aac19fd534b0"
+    }
+  ],
+  "zqcc_changes": 0,
+  "tests": {
+    "unit_passed": 189,
+    "unit_failed": 0,
+    "node_syntax": "PASS",
+    "http_spy_actual": "PASS",
+    "http_incomplete_data_gate": "BLOCKED_AS_EXPECTED"
+  },
+  "integrations": {
+    "Mac_V34": "PENDING",
+    "IBKR": "NOT_VERIFIED",
+    "RAVEN_Qwen3": "NOT_VERIFIED",
+    "orders_sent": 0
+  }
+}

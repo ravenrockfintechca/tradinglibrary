@@ -8,7 +8,11 @@ async def handshake(port,expected=None):
     try:
         await asyncio.wait_for(ib.connectAsync("127.0.0.1",port,clientId=28732,timeout=8,readonly=True,raiseSyncErrors=True),timeout=15)
         accounts=ib.managedAccounts();n=len(accounts)
-        if expected is not None:return {"status":"PAPER_ACCOUNT_MATCH_READ_ONLY" if ib.isConnected() and expected in accounts else "PAPER_ACCOUNT_MISMATCH","managed_account_count":n,"environment":"OWNER_SUPPLIED_PAPER_ACCOUNT_ID_MATCH; broker portal mode confirmed by owner"}
+        if expected is not None:
+            if not ib.isConnected() or expected not in accounts:return {"status":"PAPER_ACCOUNT_MISMATCH","managed_account_count":n}
+            # Require actual API position response; never retain account IDs, holdings or balances.
+            positions=await asyncio.wait_for(ib.reqPositionsAsync(),timeout=8)
+            return {"status":"PAPER_ACCOUNT_MATCH_READ_ONLY","managed_account_count":n,"positions_read":True,"paper_position_count":sum(x.account==expected for x in positions),"environment":"OWNER_SUPPLIED_PAPER_ACCOUNT_ID_MATCH; broker portal mode confirmed by owner"}
         return {"status":"READ_ONLY_HANDSHAKE_PASS" if ib.isConnected() and n else "UNVERIFIED","managed_account_count":n,"environment":"PAPER_PORT_ONLY_NOT_ACCOUNT_TYPE_PROOF"}
     except Exception as e:return {"status":"CONNECTION_BLOCKED","error":type(e).__name__}
     finally:ib.disconnect()
